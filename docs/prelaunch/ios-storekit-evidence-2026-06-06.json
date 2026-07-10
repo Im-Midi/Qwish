@@ -1,0 +1,618 @@
+{
+  "ok": false,
+  "createdAt": "2026-06-05T21:07:36.876Z",
+  "checklist": {
+    "items": [
+      13,
+      14,
+      15,
+      16,
+      28
+    ],
+    "satisfiedByThisEvidence": false
+  },
+  "operator": "Codex",
+  "device": "iPhone 15 Pro / TestFlight sandbox",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "storeKit2": true,
+  "sandboxPurchase": false,
+  "restorePurchase": false,
+  "backendVerified": false,
+  "productIds": [
+    "com.qwish.membership.v1",
+    "com.qwish.membership.v2",
+    "com.qwish.membership.v3",
+    "com.qwish.coin_pack.100",
+    "com.qwish.starshop.set.common",
+    "com.qwish.item.rename_card"
+  ],
+  "missingProductIds": [],
+  "operatorChecklist": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-operator-checklist-2026-06-06.md",
+  "reviewed": {
+    "productFetch": false,
+    "membershipPurchase": false,
+    "coinPackPurchase": false,
+    "starShopPurchase": false,
+    "renameCardPurchase": false,
+    "restorePurchase": false,
+    "backendVerification": false
+  },
+  "reviewDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-06",
+  "reviewFiles": [
+    {
+      "review": "productFetch",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-06/ios-storekit-product-fetch.json",
+      "present": true,
+      "parsedJson": true,
+      "ok": false,
+      "extension": ".json",
+      "bytes": 877,
+      "sha256": "2a1c52fe7a3ba7f1a82ab1d2bd037ef345fc06b9dde950c191ab8aba2307914e",
+      "productIds": [
+        "com.qwish.membership.v1",
+        "com.qwish.membership.v2",
+        "com.qwish.membership.v3",
+        "com.qwish.coin_pack.100",
+        "com.qwish.starshop.set.common",
+        "com.qwish.item.rename_card"
+      ],
+      "transactionId": null,
+      "orderId": null,
+      "validationErrors": [
+        "ok must be true"
+      ],
+      "error": "ok must be true"
+    },
+    {
+      "review": "membershipPurchase",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-06/ios-storekit-membership-purchase.json",
+      "present": true,
+      "parsedJson": true,
+      "ok": false,
+      "extension": ".json",
+      "bytes": 2559,
+      "sha256": "b9830e96a09bd59f7d735d5d7a2b81565ec98cc092a5c34a22a89907dce9d7db",
+      "productIds": [
+        "com.qwish.membership.v1",
+        "com.qwish.membership.v2",
+        "com.qwish.membership.v3"
+      ],
+      "transactionId": null,
+      "orderId": null,
+      "validationErrors": [
+        "ok must be true",
+        "membership purchase JSON must include transactionId or orderId",
+        "com.qwish.membership.v1 fulfillment must be fulfilled or delivered",
+        "com.qwish.membership.v1 idempotencyReviewed or idempotent must be true",
+        "com.qwish.membership.v1 fulfillment proof missing transactionId",
+        "com.qwish.membership.v1 fulfillment proof missing orderId",
+        "com.qwish.membership.v1 fulfillment proof missing membershipExpiresAt",
+        "com.qwish.membership.v2 fulfillment must be fulfilled or delivered",
+        "com.qwish.membership.v2 idempotencyReviewed or idempotent must be true",
+        "com.qwish.membership.v2 fulfillment proof missing transactionId",
+        "com.qwish.membership.v2 fulfillment proof missing orderId",
+        "com.qwish.membership.v2 fulfillment proof missing membershipExpiresAt",
+        "com.qwish.membership.v3 fulfillment must be fulfilled or delivered",
+        "com.qwish.membership.v3 idempotencyReviewed or idempotent must be true",
+        "com.qwish.membership.v3 fulfillment proof missing transactionId",
+        "com.qwish.membership.v3 fulfillment proof missing orderId",
+        "com.qwish.membership.v3 fulfillment proof missing membershipExpiresAt"
+      ],
+      "error": "ok must be true; membership purchase JSON must include transactionId or orderId; com.qwish.membership.v1 fulfillment must be fulfilled or delivered; com.qwish.membership.v1 idempotencyReviewed or idempotent must be true; com.qwish.membership.v1 fulfillment proof missing transactionId; com.qwish.membership.v1 fulfillment proof missing orderId; com.qwish.membership.v1 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v2 fulfillment must be fulfilled or delivered; com.qwish.membership.v2 idempotencyReviewed or idempotent must be true; com.qwish.membership.v2 fulfillment proof missing transactionId; com.qwish.membership.v2 fulfillment proof missing orderId; com.qwish.membership.v2 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v3 fulfillment must be fulfilled or delivered; com.qwish.membership.v3 idempotencyReviewed or idempotent must be true; com.qwish.membership.v3 fulfillment proof missing transactionId; com.qwish.membership.v3 fulfillment proof missing orderId; com.qwish.membership.v3 fulfillment proof missing membershipExpiresAt"
+    },
+    {
+      "review": "coinPackPurchase",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-06/ios-storekit-coin-pack-purchase.json",
+      "present": true,
+      "parsedJson": true,
+      "ok": false,
+      "extension": ".json",
+      "bytes": 1362,
+      "sha256": "bae3257688ad68334c89dd63248c962a6f2b880b3bcefbf8bc77a9a9e53f02a2",
+      "productIds": [
+        "com.qwish.coin_pack.100",
+        "com.qwish.coin_pack.100"
+      ],
+      "transactionId": null,
+      "orderId": null,
+      "validationErrors": [
+        "ok must be true",
+        "coin pack purchase JSON must include transactionId or orderId",
+        "com.qwish.coin_pack.100 fulfillment must be fulfilled or delivered",
+        "com.qwish.coin_pack.100 idempotencyReviewed or idempotent must be true",
+        "com.qwish.coin_pack.100 fulfillment proof missing transactionId",
+        "com.qwish.coin_pack.100 fulfillment proof missing orderId",
+        "com.qwish.coin_pack.100 fulfillment proof missing balanceAfter"
+      ],
+      "error": "ok must be true; coin pack purchase JSON must include transactionId or orderId; com.qwish.coin_pack.100 fulfillment must be fulfilled or delivered; com.qwish.coin_pack.100 idempotencyReviewed or idempotent must be true; com.qwish.coin_pack.100 fulfillment proof missing transactionId; com.qwish.coin_pack.100 fulfillment proof missing orderId; com.qwish.coin_pack.100 fulfillment proof missing balanceAfter"
+    },
+    {
+      "review": "starShopPurchase",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-06/ios-storekit-starshop-purchase.json",
+      "present": true,
+      "parsedJson": true,
+      "ok": false,
+      "extension": ".json",
+      "bytes": 1407,
+      "sha256": "a28a89dfc51e6d32e1bf708a177b99821fa3dc620a46fefc02874af462ec6826",
+      "productIds": [
+        "com.qwish.starshop.set.common",
+        "com.qwish.starshop.set.common"
+      ],
+      "transactionId": null,
+      "orderId": null,
+      "validationErrors": [
+        "ok must be true",
+        "star shop purchase JSON must include transactionId or orderId",
+        "com.qwish.starshop.set.common fulfillment must be fulfilled or delivered",
+        "com.qwish.starshop.set.common idempotencyReviewed or idempotent must be true",
+        "com.qwish.starshop.set.common fulfillment proof missing transactionId",
+        "com.qwish.starshop.set.common fulfillment proof missing orderId",
+        "com.qwish.starshop.set.common fulfillment proof missing inventoryItemIds"
+      ],
+      "error": "ok must be true; star shop purchase JSON must include transactionId or orderId; com.qwish.starshop.set.common fulfillment must be fulfilled or delivered; com.qwish.starshop.set.common idempotencyReviewed or idempotent must be true; com.qwish.starshop.set.common fulfillment proof missing transactionId; com.qwish.starshop.set.common fulfillment proof missing orderId; com.qwish.starshop.set.common fulfillment proof missing inventoryItemIds"
+    },
+    {
+      "review": "renameCardPurchase",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-06/ios-storekit-rename-card-purchase.json",
+      "present": true,
+      "parsedJson": true,
+      "ok": false,
+      "extension": ".json",
+      "bytes": 1403,
+      "sha256": "3651bc0aa0d7b9f40dd732d4cdfcf6fc465ea31cb17ee43f8e1af8eecb3960bd",
+      "productIds": [
+        "com.qwish.item.rename_card",
+        "com.qwish.item.rename_card"
+      ],
+      "transactionId": null,
+      "orderId": null,
+      "validationErrors": [
+        "ok must be true",
+        "rename card purchase JSON must include transactionId or orderId",
+        "com.qwish.item.rename_card fulfillment must be fulfilled or delivered",
+        "com.qwish.item.rename_card idempotencyReviewed or idempotent must be true",
+        "com.qwish.item.rename_card fulfillment proof missing transactionId",
+        "com.qwish.item.rename_card fulfillment proof missing orderId"
+      ],
+      "error": "ok must be true; rename card purchase JSON must include transactionId or orderId; com.qwish.item.rename_card fulfillment must be fulfilled or delivered; com.qwish.item.rename_card idempotencyReviewed or idempotent must be true; com.qwish.item.rename_card fulfillment proof missing transactionId; com.qwish.item.rename_card fulfillment proof missing orderId"
+    },
+    {
+      "review": "restorePurchase",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-06/ios-storekit-restore-purchase.json",
+      "present": true,
+      "parsedJson": true,
+      "ok": false,
+      "extension": ".json",
+      "bytes": 698,
+      "sha256": "87d423e856a64282a7214774b2ac1cb183e69db1a20e1cefec9b0be453b6ccb7",
+      "productIds": [],
+      "transactionId": null,
+      "orderId": null,
+      "validationErrors": [
+        "ok must be true",
+        "restore purchase JSON must include restoredProductIds or productIds"
+      ],
+      "error": "ok must be true; restore purchase JSON must include restoredProductIds or productIds"
+    },
+    {
+      "review": "backendVerification",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-06/ios-storekit-backend-verification.json",
+      "present": true,
+      "parsedJson": true,
+      "ok": false,
+      "extension": ".json",
+      "bytes": 957,
+      "sha256": "50f70cc2bc497c2074436c8748bc5316ddb70f3a61546023d3f40da1382c9345",
+      "productIds": [],
+      "transactionId": null,
+      "orderId": null,
+      "validationErrors": [
+        "ok must be true",
+        "backend verification JSON must include a launch productId",
+        "backend verification JSON must include transactionId",
+        "backend verification JSON must include orderId",
+        "backend verification JSON must include backendVerified=true, verified=true, or receiptVerified=true",
+        "backend verification JSON must include fulfilled=true or fulfillment=\"fulfilled\"",
+        "backend verification JSON must include idempotencyReviewed=true, idempotent=true, alreadyPaid=true, or duplicate=true"
+      ],
+      "error": "ok must be true; backend verification JSON must include a launch productId; backend verification JSON must include transactionId; backend verification JSON must include orderId; backend verification JSON must include backendVerified=true, verified=true, or receiptVerified=true; backend verification JSON must include fulfilled=true or fulfillment=\"fulfilled\"; backend verification JSON must include idempotencyReviewed=true, idempotent=true, alreadyPaid=true, or duplicate=true"
+    }
+  ],
+  "storeKitReadiness": {
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-06/ios-storekit-launch-readiness.json",
+    "present": true,
+    "ok": false,
+    "reviewer": "Codex",
+    "device": "iPhone 15 Pro / TestFlight sandbox",
+    "backendUrl": "https://metal-ways-hunt.loca.lt",
+    "reviewedAt": null,
+    "productIds": [
+      "com.qwish.membership.v1",
+      "com.qwish.membership.v2",
+      "com.qwish.membership.v3",
+      "com.qwish.coin_pack.100",
+      "com.qwish.starshop.set.common",
+      "com.qwish.item.rename_card"
+    ],
+    "reviewedFiles": {
+      "productFetch": "ios-storekit-product-fetch",
+      "membershipPurchase": "ios-storekit-membership-purchase",
+      "coinPackPurchase": "ios-storekit-coin-pack-purchase",
+      "starShopPurchase": "ios-storekit-starshop-purchase",
+      "renameCardPurchase": "ios-storekit-rename-card-purchase",
+      "restorePurchase": "ios-storekit-restore-purchase",
+      "backendVerification": "ios-storekit-backend-verification"
+    },
+    "fileReviews": {
+      "productFetch": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed StoreKit file>",
+        "operatorNote": ""
+      },
+      "membershipPurchase": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed StoreKit file>",
+        "operatorNote": ""
+      },
+      "coinPackPurchase": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed StoreKit file>",
+        "operatorNote": ""
+      },
+      "starShopPurchase": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed StoreKit file>",
+        "operatorNote": ""
+      },
+      "renameCardPurchase": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed StoreKit file>",
+        "operatorNote": ""
+      },
+      "restorePurchase": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed StoreKit file>",
+        "operatorNote": ""
+      },
+      "backendVerification": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed StoreKit file>",
+        "operatorNote": ""
+      }
+    },
+    "checks": {
+      "appleIapOnlyConfirmed": false,
+      "noThirdPartyPaymentEntry": false,
+      "productFetchAllLaunchIdsConfirmed": false,
+      "membershipV1V2V3Purchased": false,
+      "coinPackDelivered": false,
+      "starShopSetDelivered": false,
+      "renameCardDelivered": false,
+      "restorePurchaseConfirmed": false,
+      "backendReceiptVerified": false,
+      "appStorePriceSourceConfirmed": false,
+      "minorPaymentLimitsVisible": false,
+      "fulfillmentIdempotencyReviewed": false
+    },
+    "defects": {
+      "thirdPartyPaymentEntry": null,
+      "walletOrTestPaymentEntry": null,
+      "missingMembershipTierPurchase": null,
+      "missingRestoreEvidence": null,
+      "receiptNotVerified": null,
+      "fulfillmentMismatch": null,
+      "duplicateFulfillment": null,
+      "priceSourceMismatch": null,
+      "missingMinorPaymentDisclosure": null
+    },
+    "errors": [
+      "StoreKit readiness ok must be true",
+      "StoreKit readiness reviewedAt must be an ISO timestamp",
+      "StoreKit readiness fileReviews invalid: productFetch fileReview.reviewed must be true; productFetch fileReview.sha256 must match; productFetch fileReview.operatorNote must describe the StoreKit observation; membershipPurchase fileReview.reviewed must be true; membershipPurchase fileReview.sha256 must match; membershipPurchase fileReview.operatorNote must describe the StoreKit observation; coinPackPurchase fileReview.reviewed must be true; coinPackPurchase fileReview.sha256 must match; coinPackPurchase fileReview.operatorNote must describe the StoreKit observation; starShopPurchase fileReview.reviewed must be true; starShopPurchase fileReview.sha256 must match; starShopPurchase fileReview.operatorNote must describe the StoreKit observation; renameCardPurchase fileReview.reviewed must be true; renameCardPurchase fileReview.sha256 must match; renameCardPurchase fileReview.operatorNote must describe the StoreKit observation; restorePurchase fileReview.reviewed must be true; restorePurchase fileReview.sha256 must match; restorePurchase fileReview.operatorNote must describe the StoreKit observation; backendVerification fileReview.reviewed must be true; backendVerification fileReview.sha256 must match; backendVerification fileReview.operatorNote must describe the StoreKit observation",
+      "StoreKit readiness checks must be true: appleIapOnlyConfirmed, noThirdPartyPaymentEntry, productFetchAllLaunchIdsConfirmed, membershipV1V2V3Purchased, coinPackDelivered, starShopSetDelivered, renameCardDelivered, restorePurchaseConfirmed, backendReceiptVerified, appStorePriceSourceConfirmed, minorPaymentLimitsVisible, fulfillmentIdempotencyReviewed",
+      "StoreKit readiness defects must be false: thirdPartyPaymentEntry, walletOrTestPaymentEntry, missingMembershipTierPurchase, missingRestoreEvidence, receiptNotVerified, fulfillmentMismatch, duplicateFulfillment, priceSourceMismatch, missingMinorPaymentDisclosure"
+    ]
+  },
+  "source": {
+    "files": {
+      "storeKit": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishStoreKitService.swift",
+      "storeKitViewModel": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishStoreKitViewModel.swift",
+      "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCoreSmoke/main.swift",
+      "uiSmoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+      "backend": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/server/routes/payment-callbacks.mjs",
+      "readme": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/README.md",
+      "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+      "productCatalog": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+      "localStoreKitConfig": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+      "xcodeStoreKitConfig": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/StoreKit/QwishLaunch.storekit"
+    },
+    "productCatalog": {
+      "ok": true,
+      "bundleIdentifier": "com.qwish.petparadise",
+      "requiredProductIds": [
+        "com.qwish.membership.v1",
+        "com.qwish.membership.v2",
+        "com.qwish.membership.v3",
+        "com.qwish.coin_pack.100",
+        "com.qwish.starshop.set.common",
+        "com.qwish.item.rename_card"
+      ],
+      "requiredReviewFiles": [
+        "ios-storekit-product-fetch",
+        "ios-storekit-membership-purchase",
+        "ios-storekit-coin-pack-purchase",
+        "ios-storekit-starshop-purchase",
+        "ios-storekit-rename-card-purchase",
+        "ios-storekit-restore-purchase",
+        "ios-storekit-backend-verification"
+      ]
+    },
+    "localStoreKitConfig": {
+      "ok": true,
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+      "bundleIdentifier": "com.qwish.petparadise",
+      "backendVerificationEndpoint": "/api/payment/callback/apple-iap",
+      "currency": "USD",
+      "productIds": [
+        "com.qwish.membership.v1",
+        "com.qwish.membership.v2",
+        "com.qwish.membership.v3",
+        "com.qwish.coin_pack.100",
+        "com.qwish.starshop.set.common",
+        "com.qwish.item.rename_card"
+      ],
+      "missingProductIds": [],
+      "mismatchedProducts": []
+    },
+    "xcodeStoreKitConfig": {
+      "ok": true,
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/StoreKit/QwishLaunch.storekit",
+      "identifier": "QWISHLAUNCH20260605",
+      "version": {
+        "major": 4,
+        "minor": 0
+      },
+      "productIds": [
+        "com.qwish.coin_pack.100",
+        "com.qwish.starshop.set.common",
+        "com.qwish.item.rename_card",
+        "com.qwish.membership.v1",
+        "com.qwish.membership.v2",
+        "com.qwish.membership.v3"
+      ],
+      "missingProductIds": [],
+      "mismatchedProducts": [],
+      "nonRenewingSubscriptionIds": [
+        "com.qwish.membership.v1",
+        "com.qwish.membership.v2",
+        "com.qwish.membership.v3"
+      ],
+      "localProductIds": [
+        "com.qwish.membership.v1",
+        "com.qwish.membership.v2",
+        "com.qwish.membership.v3",
+        "com.qwish.coin_pack.100",
+        "com.qwish.starshop.set.common",
+        "com.qwish.item.rename_card"
+      ]
+    },
+    "fulfillmentContract": {
+      "ok": true,
+      "requiredProductIds": [
+        "com.qwish.membership.v1",
+        "com.qwish.membership.v2",
+        "com.qwish.membership.v3",
+        "com.qwish.coin_pack.100",
+        "com.qwish.starshop.set.common",
+        "com.qwish.item.rename_card"
+      ],
+      "products": [
+        {
+          "productId": "com.qwish.membership.v1",
+          "ok": true,
+          "catalogFulfillment": {
+            "kind": "membership",
+            "tier": "v1",
+            "months": 1,
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "membershipTier",
+              "membershipExpiresAt"
+            ]
+          },
+          "localFulfillment": {
+            "kind": "membership",
+            "tier": "v1",
+            "months": 1,
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "membershipTier",
+              "membershipExpiresAt"
+            ]
+          },
+          "missingProofFields": [],
+          "mismatches": []
+        },
+        {
+          "productId": "com.qwish.membership.v2",
+          "ok": true,
+          "catalogFulfillment": {
+            "kind": "membership",
+            "tier": "v2",
+            "months": 1,
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "membershipTier",
+              "membershipExpiresAt"
+            ]
+          },
+          "localFulfillment": {
+            "kind": "membership",
+            "tier": "v2",
+            "months": 1,
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "membershipTier",
+              "membershipExpiresAt"
+            ]
+          },
+          "missingProofFields": [],
+          "mismatches": []
+        },
+        {
+          "productId": "com.qwish.membership.v3",
+          "ok": true,
+          "catalogFulfillment": {
+            "kind": "membership",
+            "tier": "v3",
+            "months": 1,
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "membershipTier",
+              "membershipExpiresAt"
+            ]
+          },
+          "localFulfillment": {
+            "kind": "membership",
+            "tier": "v3",
+            "months": 1,
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "membershipTier",
+              "membershipExpiresAt"
+            ]
+          },
+          "missingProofFields": [],
+          "mismatches": []
+        },
+        {
+          "productId": "com.qwish.coin_pack.100",
+          "ok": true,
+          "catalogFulfillment": {
+            "kind": "coinPack",
+            "quantity": 100,
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "coinDelta",
+              "balanceAfter"
+            ]
+          },
+          "localFulfillment": {
+            "kind": "coinPack",
+            "quantity": 100,
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "coinDelta",
+              "balanceAfter"
+            ]
+          },
+          "missingProofFields": [],
+          "mismatches": []
+        },
+        {
+          "productId": "com.qwish.starshop.set.common",
+          "ok": true,
+          "catalogFulfillment": {
+            "kind": "starShopSet",
+            "setId": "star-shop-common",
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "setId",
+              "inventoryItemIds"
+            ]
+          },
+          "localFulfillment": {
+            "kind": "starShopSet",
+            "setId": "star-shop-common",
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "setId",
+              "inventoryItemIds"
+            ]
+          },
+          "missingProofFields": [],
+          "mismatches": []
+        },
+        {
+          "productId": "com.qwish.item.rename_card",
+          "ok": true,
+          "catalogFulfillment": {
+            "kind": "renameCard",
+            "itemId": "rename-card",
+            "quantity": 1,
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "itemId",
+              "itemQuantity"
+            ]
+          },
+          "localFulfillment": {
+            "kind": "renameCard",
+            "itemId": "rename-card",
+            "quantity": 1,
+            "idempotencyRequired": true,
+            "proofFields": [
+              "transactionId",
+              "orderId",
+              "itemId",
+              "itemQuantity"
+            ]
+          },
+          "missingProofFields": [],
+          "mismatches": []
+        }
+      ],
+      "errors": []
+    },
+    "storeKit2": true,
+    "appleIapOrderCreation": true,
+    "backendAppleIap": true,
+    "uiAppleOnly": true,
+    "nativeStoreKitUi": true,
+    "readmeDocumentsStoreKit": true,
+    "smokeCoversIap": true,
+    "productIds": [
+      "com.qwish.membership.v1",
+      "com.qwish.membership.v2",
+      "com.qwish.membership.v3",
+      "com.qwish.coin_pack.100",
+      "com.qwish.starshop.set.common",
+      "com.qwish.item.rename_card"
+    ],
+    "missingProductIds": []
+  },
+  "smoke": {
+    "ok": true,
+    "skipped": false,
+    "stdoutTail": "QwishCoreSmoke passed\n",
+    "stderrTail": "[0/1] Planning build\nBuilding for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\nBuild of product 'QwishCoreSmoke' complete! (1.27s)\n",
+    "error": null
+  },
+  "errors": [
+    "invalid StoreKit review files: ios-storekit-product-fetch: ok must be true; ios-storekit-membership-purchase: ok must be true; membership purchase JSON must include transactionId or orderId; com.qwish.membership.v1 fulfillment must be fulfilled or delivered; com.qwish.membership.v1 idempotencyReviewed or idempotent must be true; com.qwish.membership.v1 fulfillment proof missing transactionId; com.qwish.membership.v1 fulfillment proof missing orderId; com.qwish.membership.v1 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v2 fulfillment must be fulfilled or delivered; com.qwish.membership.v2 idempotencyReviewed or idempotent must be true; com.qwish.membership.v2 fulfillment proof missing transactionId; com.qwish.membership.v2 fulfillment proof missing orderId; com.qwish.membership.v2 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v3 fulfillment must be fulfilled or delivered; com.qwish.membership.v3 idempotencyReviewed or idempotent must be true; com.qwish.membership.v3 fulfillment proof missing transactionId; com.qwish.membership.v3 fulfillment proof missing orderId; com.qwish.membership.v3 fulfillment proof missing membershipExpiresAt; ios-storekit-coin-pack-purchase: ok must be true; coin pack purchase JSON must include transactionId or orderId; com.qwish.coin_pack.100 fulfillment must be fulfilled or delivered; com.qwish.coin_pack.100 idempotencyReviewed or idempotent must be true; com.qwish.coin_pack.100 fulfillment proof missing transactionId; com.qwish.coin_pack.100 fulfillment proof missing orderId; com.qwish.coin_pack.100 fulfillment proof missing balanceAfter; ios-storekit-starshop-purchase: ok must be true; star shop purchase JSON must include transactionId or orderId; com.qwish.starshop.set.common fulfillment must be fulfilled or delivered; com.qwish.starshop.set.common idempotencyReviewed or idempotent must be true; com.qwish.starshop.set.common fulfillment proof missing transactionId; com.qwish.starshop.set.common fulfillment proof missing orderId; com.qwish.starshop.set.common fulfillment proof missing inventoryItemIds; ios-storekit-rename-card-purchase: ok must be true; rename card purchase JSON must include transactionId or orderId; com.qwish.item.rename_card fulfillment must be fulfilled or delivered; com.qwish.item.rename_card idempotencyReviewed or idempotent must be true; com.qwish.item.rename_card fulfillment proof missing transactionId; com.qwish.item.rename_card fulfillment proof missing orderId; ios-storekit-restore-purchase: ok must be true; restore purchase JSON must include restoredProductIds or productIds; ios-storekit-backend-verification: ok must be true; backend verification JSON must include a launch productId; backend verification JSON must include transactionId; backend verification JSON must include orderId; backend verification JSON must include backendVerified=true, verified=true, or receiptVerified=true; backend verification JSON must include fulfilled=true or fulfillment=\"fulfilled\"; backend verification JSON must include idempotencyReviewed=true, idempotent=true, alreadyPaid=true, or duplicate=true",
+    "StoreKit readiness attestation failed: StoreKit readiness ok must be true; StoreKit readiness reviewedAt must be an ISO timestamp; StoreKit readiness fileReviews invalid: productFetch fileReview.reviewed must be true; productFetch fileReview.sha256 must match; productFetch fileReview.operatorNote must describe the StoreKit observation; membershipPurchase fileReview.reviewed must be true; membershipPurchase fileReview.sha256 must match; membershipPurchase fileReview.operatorNote must describe the StoreKit observation; coinPackPurchase fileReview.reviewed must be true; coinPackPurchase fileReview.sha256 must match; coinPackPurchase fileReview.operatorNote must describe the StoreKit observation; starShopPurchase fileReview.reviewed must be true; starShopPurchase fileReview.sha256 must match; starShopPurchase fileReview.operatorNote must describe the StoreKit observation; renameCardPurchase fileReview.reviewed must be true; renameCardPurchase fileReview.sha256 must match; renameCardPurchase fileReview.operatorNote must describe the StoreKit observation; restorePurchase fileReview.reviewed must be true; restorePurchase fileReview.sha256 must match; restorePurchase fileReview.operatorNote must describe the StoreKit observation; backendVerification fileReview.reviewed must be true; backendVerification fileReview.sha256 must match; backendVerification fileReview.operatorNote must describe the StoreKit observation; StoreKit readiness checks must be true: appleIapOnlyConfirmed, noThirdPartyPaymentEntry, productFetchAllLaunchIdsConfirmed, membershipV1V2V3Purchased, coinPackDelivered, starShopSetDelivered, renameCardDelivered, restorePurchaseConfirmed, backendReceiptVerified, appStorePriceSourceConfirmed, minorPaymentLimitsVisible, fulfillmentIdempotencyReviewed; StoreKit readiness defects must be false: thirdPartyPaymentEntry, walletOrTestPaymentEntry, missingMembershipTierPurchase, missingRestoreEvidence, receiptNotVerified, fulfillmentMismatch, duplicateFulfillment, priceSourceMismatch, missingMinorPaymentDisclosure"
+  ]
+}

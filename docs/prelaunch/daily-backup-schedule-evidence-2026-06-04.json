@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "createdAt": "2026-06-04T13:44:17.222Z",
+  "checklist": {
+    "items": [
+      7
+    ],
+    "satisfiedByThisEvidence": true
+  },
+  "scheduleInstalled": true,
+  "schedule": {
+    "ok": true,
+    "kind": "launchd",
+    "evidence": "LaunchAgent=com.qwish.pet-paradise.daily-backup; plist=/Users/ng/Library/LaunchAgents/com.qwish.pet-paradise.daily-backup.plist; StartCalendarInterval Hour=3 Minute=15; Action=/opt/homebrew/bin/node scripts/backup-daily.mjs --backup-root /Users/ng/pet-paradise-daily-backups --json; launchctl print gui/501/com.qwish.pet-paradise.daily-backup verified 2026-06-04",
+    "allowedKinds": [
+      "cron",
+      "systemd-timer",
+      "windows-task-scheduler",
+      "launchd",
+      "other"
+    ],
+    "error": null
+  },
+  "firstRun": {
+    "ok": true,
+    "dryRun": false,
+    "backupDir": "/Users/ng/pet-paradise-daily-backups/daily-20260604-214417",
+    "latest": "/Users/ng/pet-paradise-daily-backups/latest-daily-backup.json",
+    "db": {
+      "bytes": 313059,
+      "users": 23,
+      "audit": 286,
+      "clientErrors": 0,
+      "keys": 25,
+      "sha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+      "file": "db.json"
+    },
+    "included": {
+      "questionBank": true,
+      "learningPaths": true,
+      "prompts": true,
+      "creatures": true,
+      "creatureMoves": true,
+      "starShopSets": true
+    },
+    "retention": {
+      "retentionDays": 30,
+      "keepMin": 3,
+      "pruned": []
+    },
+    "error": null
+  },
+  "errors": []
+}

@@ -1,0 +1,57 @@
+{
+  "ok": false,
+  "createdAt": "2026-06-04T15:08:48.843Z",
+  "checklist": {
+    "items": [
+      17,
+      18,
+      19
+    ],
+    "satisfiedByThisEvidence": false
+  },
+  "operator": "Codex",
+  "device": "MacBook SwiftUI animation smoke; simulator visual review pending",
+  "renderer": "SwiftUI Canvas",
+  "spriteSheet": true,
+  "noGifInBundle": true,
+  "reviewed": {
+    "movement": false,
+    "capture": false,
+    "battle": false,
+    "gacha": false
+  },
+  "reviewFiles": {
+    "movement": null,
+    "capture": null,
+    "battle": null,
+    "gacha": null
+  },
+  "reviewDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-04",
+  "smoke": {
+    "ok": true,
+    "skipped": false,
+    "stdoutTail": "QwishAnimationSmoke passed\n",
+    "stderrTail": "[0/1] Planning build\nBuilding for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\nBuild of product 'QwishAnimationSmoke' complete! (0.22s)\n",
+    "error": null
+  },
+  "source": {
+    "files": {
+      "animation": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+      "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAnimationSmoke/main.swift",
+      "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift"
+    },
+    "hasManifest": true,
+    "hasAnimator": true,
+    "hasCanvas": true,
+    "hasTimeline": true,
+    "hasFrameRect": true,
+    "hasPadding": true,
+    "hasReducedMotion": true,
+    "smokeSource": true,
+    "wiredInUi": true
+  },
+  "gifFiles": [],
+  "errors": [
+    "missing visual review files: movement, capture, battle, gacha"
+  ]
+}

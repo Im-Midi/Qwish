@@ -1,0 +1,29 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "kind": "ios-storekit-product-fetch",
+  "operator": "Codex",
+  "device": "iPhone 15 Pro / TestFlight sandbox",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "createdAt": "2026-06-05T21:07:13.854Z",
+  "sourceOfTruth": "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+  "localStoreKit": "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+  "productIds": [
+    "com.qwish.membership.v1",
+    "com.qwish.membership.v2",
+    "com.qwish.membership.v3",
+    "com.qwish.coin_pack.100",
+    "com.qwish.starshop.set.common",
+    "com.qwish.item.rename_card"
+  ],
+  "requiredFields": [
+    "ok=true",
+    "reviewedAt",
+    "productIds includes every launch Product ID"
+  ],
+  "notes": [
+    "Record StoreKit Product.products result for all launch Product IDs."
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "version": "v1.9.0",
+  "description": "v1.9.0 星辉商城 5 套 9 槽位装备 seed（共 45 件，10/25/50/75/100 元）。",
+  "sets": [
+    {
+      "setId": "star-shop-common",
+      "name": "新星·普通套",
+      "rarity": "common",
+      "priceCNY": 10,
+      "description": "入门 9 件套，全槽位平衡 +3，初识星辰。",
+      "color": "#9ca3af",
+      "colorGradient": "linear-gradient(135deg, #e5e7eb, #9ca3af)",
+      "items": [
+        {
+          "slot": "helmet",
+          "name": "星辰·普通盔",
+          "baseStats": {
+            "hp": 3,
+            "defense": 3
+          }
+        },
+        {
+          "slot": "armor",
+          "name": "星辰·普通甲",
+          "baseStats": {
+            "hp": 3,
+            "defense": 3
+          }
+        },
+        {
+          "slot": "greaves",
+          "name": "新星·普通护胫",
+          "baseStats": {
+            "speed": 3,
+            "defense": 2
+          }
+        },
+        {
+          "slot": "boots",
+          "name": "星辰·普通靴",
+          "baseStats": {
+            "speed": 3,
+            "defense": 1
+          }
+        },
+        {
+          "slot": "gloves",
+          "name": "星辰·普通手",
+          "baseStats": {
+            "attack": 3,
+            "speed": 1
+          }
+        },
+        {
+          "slot": "pauldrons",
+          "name": "新星·普通护肩",
+          "baseStats": {
+            "attack": 3,
+            "defense": 2
+          }
+        },
+        {
+          "slot": "necklace",
+          "name": "星辰·普通链",
+          "baseStats": {
+            "specialAttack": 3,
+            "hp": 1
+          }
+        },
+        {
+          "slot": "ring",
+          "name": "星辰·普通戒",
+          "baseStats": {
+            "specialDefense": 3,
+            "hp": 1
+          }
+        },
+        {
+          "slot": "mask",
+          "name": "新星·普通面具",
+          "baseStats": {
+            "specialAttack": 3,
+            "specialDefense": 2
+          }
+        }
+      ],
+      "setBonus": {
+        "3": {
+          "description": "3 件套：攻击 +5%",
+          "allPct": 0.05
+        },
+        "6": {
+          "description": "6 件套：HP +10%",
+          "hp": 10
+        },
+        "9": {
+          "description": "9 件套：全属性 +10%，HP +16",
+          "allPct": 0.1,
+          "hp": 16
+        }
+      }
+    },
+    {
+      "setId": "star-shop-uncommon",
+      "name": "翠光·优品套",
+      "rarity": "uncommon",
+      "priceCNY": 25,
+      "description": "进阶 9 件套，全槽位成长 +5，翠绿熠熠。",
+      "color": "#34d399",
+      "colorGradient": "linear-gradient(135deg, #d1fae5, #34d399)",
+      "items": [
+        {
+          "slot": "helmet",
+          "name": "翠光·优品盔",
+          "baseStats": {
+            "hp": 5,
+            "defense": 5
+          }
+        },
+        {
+          "slot": "armor",
+          "name": "翠光·优品甲",
+          "baseStats": {
+            "hp": 5,
+            "defense": 5
+          }
+        },
+        {
+          "slot": "greaves",
+          "name": "翠光·优品护胫",
+          "baseStats": {
+            "speed": 5,
+            "defense": 3
+          }
+        },
+        {
+          "slot": "boots",
+          "name": "翠光·优品靴",
+          "baseStats": {
+            "speed": 5,
+            "defense": 2
+          }
+        },
+        {
+          "slot": "gloves",
+          "name": "翠光·优品手",
+          "baseStats": {
+            "attack": 5,
+            "speed": 2
+          }
+        },
+        {
+          "slot": "pauldrons",
+          "name": "翠光·优品护肩",
+          "baseStats": {
+            "attack": 5,
+            "defense": 3
+          }
+        },
+        {
+          "slot": "necklace",
+          "name": "翠光·优品链",
+          "baseStats": {
+            "specialAttack": 5,
+            "hp": 2
+          }
+        },
+        {
+          "slot": "ring",
+          "name": "翠光·优品戒",
+          "baseStats": {
+            "specialDefense": 5,
+            "hp": 2
+          }
+        },
+        {
+          "slot": "mask",
+          "name": "翠光·优品面具",
+          "baseStats": {
+            "specialAttack": 5,
+            "specialDefense": 3
+          }
+        }
+      ],
+      "setBonus": {
+        "3": {
+          "description": "3 件套：攻击 +6%",
+          "allPct": 0.06
+        },
+        "6": {
+          "description": "6 件套：HP +15%",
+          "hp": 15
+        },
+        "9": {
+          "description": "9 件套：全属性 +13%，攻击 +10，特攻 +10",
+          "allPct": 0.13,
+          "atk": 10,
+          "spAtk": 10
+        }
+      }
+    },
+    {
+      "setId": "star-shop-rare",
+      "name": "深海·稀有套",
+      "rarity": "rare",
+      "priceCNY": 50,
+      "description": "精英 9 件套，全槽位增幅 +8，碧蓝如海。",
+      "color": "#3b82f6",
+      "colorGradient": "linear-gradient(135deg, #bfdbfe, #3b82f6)",
+      "items": [
+        {
+          "slot": "helmet",
+          "name": "深海·稀有盔",
+          "baseStats": {
+            "hp": 8,
+            "defense": 8
+          }
+        },
+        {
+          "slot": "armor",
+          "name": "深海·稀有甲",
+          "baseStats": {
+            "hp": 8,
+            "defense": 8
+          }
+        },
+        {
+          "slot": "greaves",
+          "name": "深海·稀有护胫",
+          "baseStats": {
+            "speed": 8,
+            "defense": 4
+          }
+        },
+        {
+          "slot": "boots",
+          "name": "深海·稀有靴",
+          "baseStats": {
+            "speed": 8,
+            "defense": 3
+          }
+        },
+        {
+          "slot": "gloves",
+          "name": "深海·稀有手",
+          "baseStats": {
+            "attack": 8,
+            "speed": 3
+          }
+        },
+        {
+          "slot": "pauldrons",
+          "name": "深海·稀有护肩",
+          "baseStats": {
+            "attack": 8,
+            "defense": 4
+          }
+        },
+        {
+          "slot": "necklace",
+          "name": "深海·稀有链",
+          "baseStats": {
+            "specialAttack": 8,
+            "hp": 3
+          }
+        },
+        {
+          "slot": "ring",
+          "name": "深海·稀有戒",
+          "baseStats": {
+            "specialDefense": 8,
+            "hp": 3
+          }
+        },
+        {
+          "slot": "mask",
+          "name": "深海·稀有面具",
+          "baseStats": {
+            "specialAttack": 8,
+            "specialDefense": 4
+          }
+        }
+      ],
+      "setBonus": {
+        "3": {
+          "description": "3 件套：攻击 +8%",
+          "allPct": 0.08
+        },
+        "6": {
+          "description": "6 件套：HP +20%",
+          "hp": 20
+        },
+        "9": {
+          "description": "9 件套：全属性 +17%，HP +30，特攻 +18",
+          "allPct": 0.17,
+          "hp": 30,
+          "spAtk": 18
+        }
+      }
+    },
+    {
+      "setId": "star-shop-epic",
+      "name": "魔焰·史诗套",
+      "rarity": "epic",
+      "priceCNY": 75,
+      "description": "史诗 9 件套，全槽位爆发 +12，紫粉幻彩。",
+      "color": "#a855f7",
+      "colorGradient": "linear-gradient(135deg, #e9d5ff, #a855f7, #ec4899)",
+      "items": [
+        {
+          "slot": "helmet",
+          "name": "魔焰·史诗盔",
+          "baseStats": {
+            "hp": 12,
+            "defense": 12
+          }
+        },
+        {
+          "slot": "armor",
+          "name": "魔焰·史诗甲",
+          "baseStats": {
+            "hp": 12,
+            "defense": 12
+          }
+        },
+        {
+          "slot": "greaves",
+          "name": "魔焰·史诗护胫",
+          "baseStats": {
+            "speed": 12,
+            "defense": 6
+          }
+        },
+        {
+          "slot": "boots",
+          "name": "魔焰·史诗靴",
+          "baseStats": {
+            "speed": 12,
+            "defense": 5
+          }
+        },
+        {
+          "slot": "gloves",
+          "name": "魔焰·史诗手",
+          "baseStats": {
+            "attack": 12,
+            "speed": 5
+          }
+        },
+        {
+          "slot": "pauldrons",
+          "name": "魔焰·史诗护肩",
+          "baseStats": {
+            "attack": 12,
+            "defense": 6
+          }
+        },
+        {
+          "slot": "necklace",
+          "name": "魔焰·史诗链",
+          "baseStats": {
+            "specialAttack": 12,
+            "hp": 5
+          }
+        },
+        {
+          "slot": "ring",
+          "name": "魔焰·史诗戒",
+          "baseStats": {
+            "specialDefense": 12,
+            "hp": 5
+          }
+        },
+        {
+          "slot": "mask",
+          "name": "魔焰·史诗面具",
+          "baseStats": {
+            "specialAttack": 12,
+            "specialDefense": 6
+          }
+        }
+      ],
+      "setBonus": {
+        "3": {
+          "description": "3 件套：攻击 +10%",
+          "allPct": 0.1
+        },
+        "6": {
+          "description": "6 件套：HP +25%",
+          "hp": 30
+        },
+        "9": {
+          "description": "9 件套：全属性 +22%，HP +42，攻击 +26，特攻 +26，暴击 +8%",
+          "allPct": 0.22,
+          "hp": 42,
+          "atk": 26,
+          "spAtk": 26,
+          "critRate": 0.08
+        }
+      }
+    },
+    {
+      "setId": "star-shop-legendary",
+      "name": "神火·传说套",
+      "rarity": "legendary",
+      "priceCNY": 100,
+      "description": "传说 9 件套，全槽位炽热 +18，金红炽热，仅供至尊。",
+      "color": "#f59e0b",
+      "colorGradient": "linear-gradient(135deg, #fef3c7, #f59e0b, #ef4444)",
+      "items": [
+        {
+          "slot": "helmet",
+          "name": "神火·传说盔",
+          "baseStats": {
+            "hp": 18,
+            "defense": 18
+          }
+        },
+        {
+          "slot": "armor",
+          "name": "神火·传说甲",
+          "baseStats": {
+            "hp": 18,
+            "defense": 18
+          }
+        },
+        {
+          "slot": "greaves",
+          "name": "神火·传说护胫",
+          "baseStats": {
+            "speed": 18,
+            "defense": 9
+          }
+        },
+        {
+          "slot": "boots",
+          "name": "神火·传说靴",
+          "baseStats": {
+            "speed": 18,
+            "defense": 8
+          }
+        },
+        {
+          "slot": "gloves",
+          "name": "神火·传说手",
+          "baseStats": {
+            "attack": 18,
+            "speed": 8
+          }
+        },
+        {
+          "slot": "pauldrons",
+          "name": "神火·传说护肩",
+          "baseStats": {
+            "attack": 18,
+            "defense": 9
+          }
+        },
+        {
+          "slot": "necklace",
+          "name": "神火·传说链",
+          "baseStats": {
+            "specialAttack": 18,
+            "hp": 8
+          }
+        },
+        {
+          "slot": "ring",
+          "name": "神火·传说戒",
+          "baseStats": {
+            "specialDefense": 18,
+            "hp": 8
+          }
+        },
+        {
+          "slot": "mask",
+          "name": "神火·传说面具",
+          "baseStats": {
+            "specialAttack": 18,
+            "specialDefense": 9
+          }
+        }
+      ],
+      "setBonus": {
+        "3": {
+          "description": "3 件套：攻击 +12%",
+          "allPct": 0.12
+        },
+        "6": {
+          "description": "6 件套：HP +35%",
+          "hp": 50
+        },
+        "9": {
+          "description": "9 件套：全属性 +30%，HP +70，攻防特攻特防 +36，速度 +24，暴击 +15%",
+          "allPct": 0.3,
+          "hp": 70,
+          "atk": 36,
+          "def": 36,
+          "spAtk": 36,
+          "spDef": 36,
+          "spd": 24,
+          "critRate": 0.15,
+          "specialEffect": "学习试炼与战斗中获得星辉守护"
+        }
+      }
+    }
+  ]
+}

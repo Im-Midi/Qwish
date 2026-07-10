@@ -1,0 +1,416 @@
+{
+  "ok": false,
+  "createdAt": "2026-06-05T20:54:04.437Z",
+  "checklist": {
+    "items": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "satisfiedByThisEvidence": false
+  },
+  "operator": "Codex",
+  "device": "iPhone 15 Pro",
+  "baseUrl": "https://metal-ways-hunt.loca.lt",
+  "noWebViewWrapper": true,
+  "nativeDeliveryAudit": {
+    "ok": true,
+    "checks": {
+      "xcodeNativeApplicationTarget": true,
+      "swiftUiMainEntry": true,
+      "localSwiftPackageLinked": true,
+      "nativeBundleConfiguration": true,
+      "noBundledWebEntry": true,
+      "noWrapperMarkersInNativeSources": true,
+      "requiredNativeScreensRegistered": true,
+      "requiredNativeCaptureTargetsRegistered": true,
+      "nativeCaptureTargetLaunchSupported": true,
+      "workspacePresent": true
+    },
+    "scannedFiles": [
+      "ios-native/Animation/QwishAnimationReviewManifest.json",
+      "ios-native/Package.swift",
+      "ios-native/QwishNative.xcodeproj/project.pbxproj",
+      "ios-native/QwishNative.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+      "ios-native/Sources/QwishAnimation/Resources/CreatureSheets/QwishNativeCreatureSheets.json",
+      "ios-native/Sources/QwishAnimationSmoke/main.swift",
+      "ios-native/Sources/QwishApp/QwishApp.swift",
+      "ios-native/Sources/QwishAppSmoke/main.swift",
+      "ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift",
+      "ios-native/Sources/QwishCore/QwishAPIClient.swift",
+      "ios-native/Sources/QwishCore/QwishAuthService.swift",
+      "ios-native/Sources/QwishCore/QwishDiagnosticsService.swift",
+      "ios-native/Sources/QwishCore/QwishGameService.swift",
+      "ios-native/Sources/QwishCore/QwishKeychainTokenStore.swift",
+      "ios-native/Sources/QwishCore/QwishModels.swift",
+      "ios-native/Sources/QwishCore/QwishStoreKitService.swift",
+      "ios-native/Sources/QwishCoreSmoke/main.swift",
+      "ios-native/Sources/QwishUI/QwishGameDashboardViewModel.swift",
+      "ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+      "ios-native/Sources/QwishUI/QwishSessionViewModel.swift",
+      "ios-native/Sources/QwishUI/QwishStoreKitViewModel.swift",
+      "ios-native/Sources/QwishUISmoke/main.swift",
+      "ios-native/StoreKit/QwishLaunch.storekit",
+      "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+      "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+      "ios-native/Xcode/Config/Debug.xcconfig",
+      "ios-native/Xcode/Config/Release.xcconfig",
+      "ios-native/Xcode/QwishApp/Info.plist",
+      "ios-native/Xcode/QwishApp/QwishApp.entitlements"
+    ],
+    "forbiddenWrapperMatches": [],
+    "evidenceFiles": {
+      "project": "ios-native/QwishNative.xcodeproj/project.pbxproj",
+      "workspace": "ios-native/QwishNative.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "infoPlist": "ios-native/Xcode/QwishApp/Info.plist",
+      "entitlements": "ios-native/Xcode/QwishApp/QwishApp.entitlements",
+      "debugConfig": "ios-native/Xcode/Config/Debug.xcconfig",
+      "releaseConfig": "ios-native/Xcode/Config/Release.xcconfig",
+      "appEntry": "ios-native/Sources/QwishApp/QwishApp.swift",
+      "uiScreens": "ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+      "appSupport": "ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift"
+    },
+    "errors": []
+  },
+  "appEntry": {
+    "hasMainApp": true,
+    "hasWindowGroup": true,
+    "hasRootView": true,
+    "hasBundleIdentifier": true,
+    "hasLaunchConfiguration": true,
+    "hasCaptureTargetEnvironment": true,
+    "hasCaptureTargetRouting": true
+  },
+  "screens": {
+    "login": true,
+    "home": true,
+    "warehouse": true,
+    "wild": true,
+    "gacha": true,
+    "gacha-single": true,
+    "gacha-ten": true,
+    "shop": true,
+    "shop-membership": true,
+    "shop-coins": true,
+    "shop-starshop": true,
+    "profile": true
+  },
+  "appSmoke": {
+    "ok": true,
+    "skipped": false,
+    "stdoutTail": "QwishAppSmoke passed\n",
+    "stderrTail": "[0/1] Planning build\nBuilding for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\nBuild of product 'QwishAppSmoke' complete! (0.74s)\n",
+    "error": null
+  },
+  "smoke": {
+    "ok": true,
+    "skipped": false,
+    "stdoutTail": "QwishUISmoke passed\n",
+    "stderrTail": "Another instance of SwiftPM (PID: 48199) is already running using '/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/.build', waiting until that process has finished execution...Building for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\nBuild of product 'QwishUISmoke' complete! (0.40s)\n",
+    "error": null
+  },
+  "xcodeProject": {
+    "ok": false,
+    "skipped": true,
+    "version": null,
+    "developerDir": null,
+    "schemes": [],
+    "targets": [],
+    "configurations": [],
+    "stdoutTail": "",
+    "stderrTail": "",
+    "error": "xcodebuild project readiness check was skipped"
+  },
+  "screenshotsDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06",
+  "operatorChecklist": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-operator-checklist-2026-06-06.md",
+  "screenshots": [
+    {
+      "screen": "login",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-login.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "home",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-home.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "warehouse",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-warehouse.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "wild",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-wild.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "gacha",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-gacha.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "gacha-single",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-gacha-single.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "gacha-ten",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-gacha-ten.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "shop",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-shop.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "shop-membership",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-shop-membership.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "shop-coins",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-shop-coins.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "shop-starshop",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-shop-starshop.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "screen": "profile",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-profile.png",
+      "present": false,
+      "bytes": 0,
+      "sha256": null,
+      "validSignature": false,
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "ok": false,
+      "error": null
+    }
+  ],
+  "nativeUiReadiness": {
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-launch-readiness.json",
+    "present": true,
+    "ok": false,
+    "reviewer": "Codex",
+    "device": "iPhone 15 Pro",
+    "baseUrl": "https://metal-ways-hunt.loca.lt",
+    "reviewedAt": null,
+    "screenshots": {
+      "login": "ios-native-ui-login.png",
+      "home": "ios-native-ui-home.png",
+      "warehouse": "ios-native-ui-warehouse.png",
+      "wild": "ios-native-ui-wild.png",
+      "gacha": "ios-native-ui-gacha.png",
+      "gacha-single": "ios-native-ui-gacha-single.png",
+      "gacha-ten": "ios-native-ui-gacha-ten.png",
+      "shop": "ios-native-ui-shop.png",
+      "shop-membership": "ios-native-ui-shop-membership.png",
+      "shop-coins": "ios-native-ui-shop-coins.png",
+      "shop-starshop": "ios-native-ui-shop-starshop.png",
+      "profile": "ios-native-ui-profile.png"
+    },
+    "checks": {
+      "nativeSwiftUiConfirmed": false,
+      "noWebViewWrapperConfirmed": false,
+      "safeAreaAndNavigationConfirmed": false,
+      "loginSessionFlowConfirmed": false,
+      "apiBackedDataConfirmed": false,
+      "zodiacWildCaptureRuleVisible": false,
+      "gachaProbabilityDisclosureVisible": false,
+      "shopAppleIapDisclosureVisible": false,
+      "minorPaymentLimitVisible": false,
+      "shopGachaControlsVisible": false,
+      "screenshotsMatchNativeRun": false
+    },
+    "defects": {
+      "webViewOrBrowserPreview": null,
+      "croppedOrOverflowingLayout": null,
+      "missingCommerceDisclosure": null,
+      "missingZodiacRule": null,
+      "brokenImages": null,
+      "blurredWarehouseSprite": null,
+      "thirdPartyPaymentEntry": null,
+      "deadNavigationOrBackStack": null
+    },
+    "screenReviews": {
+      "login": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "home": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "warehouse": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "wild": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "gacha": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "gacha-single": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "gacha-ten": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "shop": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "shop-membership": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "shop-coins": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "shop-starshop": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      },
+      "profile": {
+        "reviewed": false,
+        "screenshotSha256": "<sha256 of the reviewed PNG>",
+        "operatorNote": ""
+      }
+    },
+    "errors": [
+      "native UI readiness ok must be true",
+      "native UI readiness reviewedAt must be an ISO timestamp",
+      "native UI readiness checks must be true: nativeSwiftUiConfirmed, noWebViewWrapperConfirmed, safeAreaAndNavigationConfirmed, loginSessionFlowConfirmed, apiBackedDataConfirmed, zodiacWildCaptureRuleVisible, gachaProbabilityDisclosureVisible, shopAppleIapDisclosureVisible, minorPaymentLimitVisible, shopGachaControlsVisible, screenshotsMatchNativeRun",
+      "native UI readiness defects must be false: webViewOrBrowserPreview, croppedOrOverflowingLayout, missingCommerceDisclosure, missingZodiacRule, brokenImages, blurredWarehouseSprite, thirdPartyPaymentEntry, deadNavigationOrBackStack",
+      "native UI readiness screenReviews invalid: login screenReview.reviewed must be true; login screenshot sha256 is unavailable for screenReview binding; login screenReview.operatorNote must describe the native UI observation; home screenReview.reviewed must be true; home screenshot sha256 is unavailable for screenReview binding; home screenReview.operatorNote must describe the native UI observation; warehouse screenReview.reviewed must be true; warehouse screenshot sha256 is unavailable for screenReview binding; warehouse screenReview.operatorNote must describe the native UI observation; wild screenReview.reviewed must be true; wild screenshot sha256 is unavailable for screenReview binding; wild screenReview.operatorNote must describe the native UI observation; gacha screenReview.reviewed must be true; gacha screenshot sha256 is unavailable for screenReview binding; gacha screenReview.operatorNote must describe the native UI observation; gacha-single screenReview.reviewed must be true; gacha-single screenshot sha256 is unavailable for screenReview binding; gacha-single screenReview.operatorNote must describe the native UI observation; gacha-ten screenReview.reviewed must be true; gacha-ten screenshot sha256 is unavailable for screenReview binding; gacha-ten screenReview.operatorNote must describe the native UI observation; shop screenReview.reviewed must be true; shop screenshot sha256 is unavailable for screenReview binding; shop screenReview.operatorNote must describe the native UI observation; shop-membership screenReview.reviewed must be true; shop-membership screenshot sha256 is unavailable for screenReview binding; shop-membership screenReview.operatorNote must describe the native UI observation; shop-coins screenReview.reviewed must be true; shop-coins screenshot sha256 is unavailable for screenReview binding; shop-coins screenReview.operatorNote must describe the native UI observation; shop-starshop screenReview.reviewed must be true; shop-starshop screenshot sha256 is unavailable for screenReview binding; shop-starshop screenReview.operatorNote must describe the native UI observation; profile screenReview.reviewed must be true; profile screenshot sha256 is unavailable for screenReview binding; profile screenReview.operatorNote must describe the native UI observation"
+    ]
+  },
+  "sourceFiles": {
+    "app": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishApp/QwishApp.swift",
+    "appSupport": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift",
+    "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+    "appSmoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAppSmoke/main.swift",
+    "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+    "package": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Package.swift"
+  },
+  "wrapperMatches": [],
+  "errors": [
+    "xcodebuild project readiness did not pass: xcodebuild project readiness check was skipped",
+    "missing simulator/device screenshots: login, home, warehouse, wild, gacha, gacha-single, gacha-ten, shop, shop-membership, shop-coins, shop-starshop, profile",
+    "native UI readiness attestation failed: native UI readiness ok must be true; native UI readiness reviewedAt must be an ISO timestamp; native UI readiness checks must be true: nativeSwiftUiConfirmed, noWebViewWrapperConfirmed, safeAreaAndNavigationConfirmed, loginSessionFlowConfirmed, apiBackedDataConfirmed, zodiacWildCaptureRuleVisible, gachaProbabilityDisclosureVisible, shopAppleIapDisclosureVisible, minorPaymentLimitVisible, shopGachaControlsVisible, screenshotsMatchNativeRun; native UI readiness defects must be false: webViewOrBrowserPreview, croppedOrOverflowingLayout, missingCommerceDisclosure, missingZodiacRule, brokenImages, blurredWarehouseSprite, thirdPartyPaymentEntry, deadNavigationOrBackStack; native UI readiness screenReviews invalid: login screenReview.reviewed must be true; login screenshot sha256 is unavailable for screenReview binding; login screenReview.operatorNote must describe the native UI observation; home screenReview.reviewed must be true; home screenshot sha256 is unavailable for screenReview binding; home screenReview.operatorNote must describe the native UI observation; warehouse screenReview.reviewed must be true; warehouse screenshot sha256 is unavailable for screenReview binding; warehouse screenReview.operatorNote must describe the native UI observation; wild screenReview.reviewed must be true; wild screenshot sha256 is unavailable for screenReview binding; wild screenReview.operatorNote must describe the native UI observation; gacha screenReview.reviewed must be true; gacha screenshot sha256 is unavailable for screenReview binding; gacha screenReview.operatorNote must describe the native UI observation; gacha-single screenReview.reviewed must be true; gacha-single screenshot sha256 is unavailable for screenReview binding; gacha-single screenReview.operatorNote must describe the native UI observation; gacha-ten screenReview.reviewed must be true; gacha-ten screenshot sha256 is unavailable for screenReview binding; gacha-ten screenReview.operatorNote must describe the native UI observation; shop screenReview.reviewed must be true; shop screenshot sha256 is unavailable for screenReview binding; shop screenReview.operatorNote must describe the native UI observation; shop-membership screenReview.reviewed must be true; shop-membership screenshot sha256 is unavailable for screenReview binding; shop-membership screenReview.operatorNote must describe the native UI observation; shop-coins screenReview.reviewed must be true; shop-coins screenshot sha256 is unavailable for screenReview binding; shop-coins screenReview.operatorNote must describe the native UI observation; shop-starshop screenReview.reviewed must be true; shop-starshop screenshot sha256 is unavailable for screenReview binding; shop-starshop screenReview.operatorNote must describe the native UI observation; profile screenReview.reviewed must be true; profile screenshot sha256 is unavailable for screenReview binding; profile screenReview.operatorNote must describe the native UI observation"
+  ]
+}

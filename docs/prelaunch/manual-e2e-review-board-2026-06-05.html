@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manual E2E Review Board 2026-06-05</title>
+  <style>
+    :root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f6f7f9; color: #18202a; }
+    body { margin: 0; }
+    main { max-width: 1180px; margin: 0 auto; padding: 24px; }
+    .hero { display: grid; gap: 12px; padding: 20px 0 18px; border-bottom: 1px solid #d7dde6; }
+    h1 { font-size: 28px; line-height: 1.15; margin: 0; letter-spacing: 0; }
+    h2 { font-size: 17px; line-height: 1.3; margin: 2px 0 0; letter-spacing: 0; }
+    p { line-height: 1.55; }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { background: #ffffff; border: 1px solid #d7dde6; border-radius: 6px; padding: 7px 10px; font-size: 13px; }
+    .warning { background: #fff5d6; border: 1px solid #e0bd4f; border-radius: 6px; padding: 12px 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-top: 18px; }
+    .case { background: #fff; border: 1px solid #d9e0e8; border-radius: 8px; padding: 12px; display: grid; gap: 10px; }
+    .case header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; min-height: 52px; }
+    .case-id { margin: 0; color: #5e6b7c; font-size: 12px; font-weight: 700; }
+    .badge { flex: 0 0 auto; border-radius: 999px; padding: 5px 8px; font-size: 12px; font-weight: 700; }
+    .badge.ok { background: #ddf8e7; color: #176536; }
+    .badge.candidate { background: #e2edff; color: #245699; }
+    .badge.missing { background: #ffe3df; color: #9a2d20; }
+    img, .empty { width: 100%; aspect-ratio: 16 / 9; border: 1px solid #e1e6ee; border-radius: 6px; background: #eef2f6; object-fit: contain; display: grid; place-items: center; color: #6d7887; }
+    .checks { display: grid; gap: 7px; font-size: 14px; }
+    label { display: flex; gap: 8px; align-items: center; }
+    input { width: 16px; height: 16px; }
+    .path { margin: 0; color: #536273; font-size: 12px; word-break: break-word; }
+    .panel { background: #fff; border: 1px solid #d9e0e8; border-radius: 8px; padding: 14px; margin-top: 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th { text-align: left; color: #627083; font-size: 12px; text-transform: uppercase; border-bottom: 1px solid #d9e0e8; padding: 8px; }
+    td { border-bottom: 1px solid #edf1f5; padding: 8px; vertical-align: top; }
+    pre { white-space: pre-wrap; word-break: break-word; background: #18202a; color: #eef5ff; border-radius: 6px; padding: 12px; overflow: auto; }
+    @media (max-width: 640px) { main { padding: 14px; } .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <h1>Manual E2E Review Board</h1>
+      <div class="meta">
+        <span class="pill">Date: 2026-06-05</span>
+        <span class="pill">Operator: Codex</span>
+        <span class="pill">Formal artifacts: 0/15</span>
+        <span class="pill">Candidate previews: 15/15</span>
+      </div>
+      <p class="warning">This page is operator guidance only. Candidate previews are not launch evidence. The gate can pass only after a human run creates formal artifacts, fills <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/manual-e2e-launch-readiness.json</code>, and runs the final evidence command.</p>
+    </section>
+    <section class="grid">
+      <article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-01</p>
+      <h2>新用户注册直接进首页（不绑定）</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-01.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-01.png" alt="E2E-PP-HP-01 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-01.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-02</p>
+      <h2>onboardingPrimary 开新手球</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-02.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-02.png" alt="E2E-PP-HP-02 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-02.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-03</p>
+      <h2>学习训练 10 题 → 升级</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-03.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-03.png" alt="E2E-PP-HP-03 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-03.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-04</p>
+      <h2>答错题 → 错题本复习</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-04.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-04.png" alt="E2E-PP-HP-04 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-04.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-05</p>
+      <h2>学习副本&quot;语文书院&quot;自动滚动 + 通关</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-05.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-05.png" alt="E2E-PP-HP-05 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-05.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-06</p>
+      <h2>野外初心草地 → PK 赢 → 捕捉</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-06.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-06.png" alt="E2E-PP-HP-06 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-06.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-07</p>
+      <h2>古代遗迹 → 寻找已进化 → 失败 → 剩余次数</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-07.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-07.png" alt="E2E-PP-HP-07 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-07.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-08</p>
+      <h2>失败 3 次 → 三按钮全锁</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-08.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-08.png" alt="E2E-PP-HP-08 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-08.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-09</p>
+      <h2>仓库切换 active → 学习用新 active</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-09.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-09.png" alt="E2E-PP-HP-09 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-09.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-10</p>
+      <h2>sidebar 改用户名 + 重名 409</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-10.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-10.png" alt="E2E-PP-HP-10 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-10.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-11</p>
+      <h2>图鉴 438 原创精灵 + 18 type 分组</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-11.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-11.png" alt="E2E-PP-HP-11 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-11.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-12</p>
+      <h2>每日签到 + 连胜阶梯</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-12.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-12.png" alt="E2E-PP-HP-12 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-12.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-13</p>
+      <h2>周末双倍 banner</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-13.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-13.png" alt="E2E-PP-HP-13 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-13.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-14</p>
+      <h2>view 切换保持 PC 布局</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-14.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-14.png" alt="E2E-PP-HP-14 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-14.png</code></p>
+</article>
+<article class="case">
+  <header>
+    <div>
+      <p class="case-id">E2E-PP-HP-15</p>
+      <h2>注销 → 重登 → state 恢复</h2>
+    </div>
+    <span class="badge candidate">candidate preview</span>
+  </header>
+  <a href="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-15.png" target="_blank" rel="noreferrer"><img src="manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-15.png" alt="E2E-PP-HP-15 artifact preview"></a>
+  <div class="checks">
+    <label><input type="checkbox"> Human run matched this case</label>
+    <label><input type="checkbox"> UI/artifacts readable</label>
+    <label><input type="checkbox"> Rewards/rules/animation acceptable</label>
+  </div>
+  <p class="path">Required: <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-15.png</code></p>
+</article>
+    </section>
+    <section class="panel">
+      <h2>Launch Readiness Coverage Matrix</h2>
+      <p>Every field in <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/manual-e2e-launch-readiness.json</code> must be backed by matching Happy Path artifacts and operator notes.</p>
+      <table>
+        <thead><tr><th>Field</th><th>Type</th><th>Happy Path coverage</th><th>Evidence note</th></tr></thead>
+        <tbody><tr>
+    <td><code>zodiacWildCaptureBlocked</code></td>
+    <td>check</td>
+    <td>E2E-PP-HP-06, E2E-PP-HP-07</td>
+    <td>Wild encounter/catch review confirms the 12 zodiac pets never appear as catchable wild targets.</td>
+  </tr>
+<tr>
+    <td><code>wildCaptureUsesUnifiedRules</code></td>
+    <td>check</td>
+    <td>E2E-PP-HP-06, E2E-PP-HP-08</td>
+    <td>Wild catch and quota behavior use the unified post-v1 rules with no legacy v1 branch.</td>
+  </tr>
+<tr>
+    <td><code>zeroGifRuntimeConfirmed</code></td>
+    <td>check</td>
+    <td>E2E-PP-HP-02, E2E-PP-HP-06, E2E-PP-HP-11</td>
+    <td>Onboarding, battle/catch, and pokedex animation review show WebP sheet/CSS step runtime with no GIF dependency.</td>
+  </tr>
+<tr>
+    <td><code>webpSheetCssStepsConfirmed</code></td>
+    <td>check</td>
+    <td>E2E-PP-HP-02, E2E-PP-HP-06, E2E-PP-HP-11</td>
+    <td>Motion uses snapped WebP sheet frames instead of fake rotating-layer WebP or GIF playback.</td>
+  </tr>
+<tr>
+    <td><code>shopGachaMacBookAirFitConfirmed</code></td>
+    <td>check</td>
+    <td>E2E-PP-HP-14</td>
+    <td>MacBook Air 1440x800 run confirms shop and gacha primary controls, images, and disclosures remain visible.</td>
+  </tr>
+<tr>
+    <td><code>gachaUiQualityReviewed</code></td>
+    <td>check</td>
+    <td>E2E-PP-HP-14</td>
+    <td>Gacha screen visual hierarchy, draw controls, result reveal, and probability copy are readable and not confusing.</td>
+  </tr>
+<tr>
+    <td><code>assetLinksRendered</code></td>
+    <td>check</td>
+    <td>E2E-PP-HP-02, E2E-PP-HP-09, E2E-PP-HP-11, E2E-PP-HP-14</td>
+    <td>Starter, warehouse, pokedex, shop, and gacha assets render from valid local links without broken images.</td>
+  </tr>
+<tr>
+    <td><code>animationVisualQualityReviewed</code></td>
+    <td>check</td>
+    <td>E2E-PP-HP-02, E2E-PP-HP-06, E2E-PP-HP-11, E2E-PP-HP-14</td>
+    <td>Movement, capture, battle, pokedex, and gacha animation quality has no ghosting, black-line artifact, blur, or jitter.</td>
+  </tr>
+<tr>
+    <td><code>rewardQuotaMathReviewed</code></td>
+    <td>check</td>
+    <td>E2E-PP-HP-03, E2E-PP-HP-05, E2E-PP-HP-07, E2E-PP-HP-08, E2E-PP-HP-12, E2E-PP-HP-13</td>
+    <td>Exp, coins, item rewards, daily quota, streak, and weekend multiplier numbers match the expected product rules.</td>
+  </tr>
+<tr>
+    <td><code>brokenImages</code></td>
+    <td>defect</td>
+    <td>E2E-PP-HP-02, E2E-PP-HP-09, E2E-PP-HP-11, E2E-PP-HP-14</td>
+    <td>Must remain false after checking starter, warehouse, pokedex, shop, and gacha images.</td>
+  </tr>
+<tr>
+    <td><code>oversizedShopOrGachaLayout</code></td>
+    <td>defect</td>
+    <td>E2E-PP-HP-14</td>
+    <td>Must remain false after MacBook Air 1440x800 shop/gacha review.</td>
+  </tr>
+<tr>
+    <td><code>gachaUiConfusing</code></td>
+    <td>defect</td>
+    <td>E2E-PP-HP-14</td>
+    <td>Must remain false after checking draw entry, probability text, result state, and post-draw recovery.</td>
+  </tr>
+<tr>
+    <td><code>gifRuntimeDependency</code></td>
+    <td>defect</td>
+    <td>E2E-PP-HP-02, E2E-PP-HP-06, E2E-PP-HP-11</td>
+    <td>Must remain false after confirming no runtime GIF use in visible pet animation paths.</td>
+  </tr>
+<tr>
+    <td><code>zodiacWildCaptureAllowed</code></td>
+    <td>defect</td>
+    <td>E2E-PP-HP-06, E2E-PP-HP-07</td>
+    <td>Must remain false after wild encounter/catch review.</td>
+  </tr>
+<tr>
+    <td><code>animationGhostingOrBlackLine</code></td>
+    <td>defect</td>
+    <td>E2E-PP-HP-02, E2E-PP-HP-06, E2E-PP-HP-09, E2E-PP-HP-11, E2E-PP-HP-14</td>
+    <td>Must remain false after checking sprite eyes/edges, catch effects, battle effects, and gacha reveal frames.</td>
+  </tr>
+<tr>
+    <td><code>rewardOrQuotaMismatch</code></td>
+    <td>defect</td>
+    <td>E2E-PP-HP-03, E2E-PP-HP-05, E2E-PP-HP-07, E2E-PP-HP-08, E2E-PP-HP-12, E2E-PP-HP-13</td>
+    <td>Must remain false after reward and quota math review.</td>
+  </tr></tbody>
+      </table>
+    </section>
+    <section class="panel">
+      <h2>Fail-Closed Readiness Draft</h2>
+      <p>Write this JSON to <code>docs/prelaunch/manual-e2e-artifacts-2026-06-05/manual-e2e-launch-readiness.json</code> after the real review, then change only the fields that the human run proves.</p>
+      <pre>{
+  &quot;ok&quot;: false,
+  &quot;template&quot;: true,
+  &quot;notLaunchEvidence&quot;: true,
+  &quot;replacesManualEvidence&quot;: false,
+  &quot;reviewer&quot;: &quot;Codex&quot;,
+  &quot;url&quot;: &quot;https://metal-ways-hunt.loca.lt&quot;,
+  &quot;browser&quot;: &quot;Chrome headless / MacBook Air candidate&quot;,
+  &quot;reviewedAt&quot;: null,
+  &quot;instructions&quot;: [
+    &quot;Set ok=true only after a human has run all 15 Happy Paths from docs/E2E_TEST_PLAN.md.&quot;,
+    &quot;Every formal artifact must exist in the artifact directory and match the reviewed run.&quot;,
+    &quot;Every check must be true and every defect must be false before running prelaunch:manual-e2e-evidence.&quot;
+  ],
+  &quot;checks&quot;: {
+    &quot;zodiacWildCaptureBlocked&quot;: false,
+    &quot;wildCaptureUsesUnifiedRules&quot;: false,
+    &quot;zeroGifRuntimeConfirmed&quot;: false,
+    &quot;webpSheetCssStepsConfirmed&quot;: false,
+    &quot;shopGachaMacBookAirFitConfirmed&quot;: false,
+    &quot;gachaUiQualityReviewed&quot;: false,
+    &quot;assetLinksRendered&quot;: false,
+    &quot;animationVisualQualityReviewed&quot;: false,
+    &quot;rewardQuotaMathReviewed&quot;: false
+  },
+  &quot;defects&quot;: {
+    &quot;brokenImages&quot;: null,
+    &quot;oversizedShopOrGachaLayout&quot;: null,
+    &quot;gachaUiConfusing&quot;: null,
+    &quot;gifRuntimeDependency&quot;: null,
+    &quot;zodiacWildCaptureAllowed&quot;: null,
+    &quot;animationGhostingOrBlackLine&quot;: null,
+    &quot;rewardOrQuotaMismatch&quot;: null
+  },
+  &quot;caseReviews&quot;: {
+    &quot;E2E-PP-HP-01&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-02&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-03&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-04&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-05&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-06&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-07&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-08&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-09&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-10&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-11&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-12&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-13&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-14&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    },
+    &quot;E2E-PP-HP-15&quot;: {
+      &quot;passed&quot;: false,
+      &quot;artifactReviewed&quot;: false,
+      &quot;artifactSha256&quot;: &quot;&lt;sha256 of the reviewed artifact&gt;&quot;,
+      &quot;operatorNote&quot;: &quot;&quot;
+    }
+  },
+  &quot;source&quot;: &quot;manual-e2e-review-board&quot;
+}</pre>
+    </section>
+    <section class="panel">
+      <h2>SHA256 Binding Helper</h2>
+      <p>Run this after the formal artifacts are real and reviewed, then paste each hash into the matching <code>caseReviews.E2E-PP-HP-xx.artifactSha256</code> field.</p>
+      <pre>for f in \
+  E2E-PP-HP-01.png \
+  E2E-PP-HP-02.png \
+  E2E-PP-HP-03.png \
+  E2E-PP-HP-04.png \
+  E2E-PP-HP-05.png \
+  E2E-PP-HP-06.png \
+  E2E-PP-HP-07.png \
+  E2E-PP-HP-08.png \
+  E2E-PP-HP-09.png \
+  E2E-PP-HP-10.png \
+  E2E-PP-HP-11.png \
+  E2E-PP-HP-12.png \
+  E2E-PP-HP-13.png \
+  E2E-PP-HP-14.png \
+  E2E-PP-HP-15.png
+do
+  shasum -a 256 &quot;docs/prelaunch/manual-e2e-artifacts-2026-06-05/$f&quot;
+done</pre>
+    </section>
+    <section class="panel">
+      <h2>Final Evidence Command</h2>
+      <pre>npm run prelaunch:manual-e2e-evidence -- --operator &quot;Codex&quot; --url https://metal-ways-hunt.loca.lt --browser &quot;Chrome headless / MacBook Air candidate&quot; --operator-checklist docs/prelaunch/manual-e2e-operator-checklist-2026-06-05.md --all-pass --animation-reviewed --rewards-reviewed --feel-reviewed --artifact-dir docs/prelaunch/manual-e2e-artifacts-2026-06-05 --require-artifacts --notes &quot;artifacts: docs/prelaunch/manual-e2e-artifacts-2026-06-05/; launch readiness: manual-e2e-launch-readiness.json&quot; --report docs/prelaunch/manual-e2e-evidence-2026-06-05.json --json</pre>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,159 @@
+{
+  "id": "starfall-reserve",
+  "name": "星辉野外保护区",
+  "image": "/assets/wild/maps/starfall-reserve-map.png",
+  "width": 1254,
+  "height": 1254,
+  "tileSize": 32,
+  "playerStart": { "x": 0.23, "y": 0.72 },
+  "walkable": [
+    { "x": 0.04, "y": 0.05, "w": 0.92, "h": 0.9 },
+    { "x": 0.18, "y": 0.18, "w": 0.64, "h": 0.64 }
+  ],
+  "blocked": [
+    { "x": 0.44, "y": 0.43, "w": 0.12, "h": 0.12, "label": "星辉水晶池" },
+    { "x": 0.39, "y": 0.08, "w": 0.18, "h": 0.1, "label": "山脊" }
+  ],
+  "zones": [
+    {
+      "id": "grassland",
+      "name": "晨露草坡",
+      "regionId": "grassland",
+      "className": "zone-grassland",
+      "types": ["grass", "normal", "bug"],
+      "rect": { "x": 0.06, "y": 0.48, "w": 0.36, "h": 0.4 },
+      "spawn": { "x": 0.23, "y": 0.72 },
+      "encounterWeight": 1.0,
+      "ambientFx": "grass-rustle"
+    },
+    {
+      "id": "coast",
+      "name": "月潮浅滩",
+      "regionId": "coast",
+      "className": "zone-coast",
+      "types": ["water", "ice", "flying"],
+      "rect": { "x": 0.55, "y": 0.54, "w": 0.36, "h": 0.34 },
+      "spawn": { "x": 0.72, "y": 0.72 },
+      "encounterWeight": 0.95,
+      "ambientFx": "water-splash"
+    },
+    {
+      "id": "cavern",
+      "name": "晶岩洞口",
+      "regionId": "volcano",
+      "className": "zone-cavern",
+      "types": ["rock", "ground", "fire"],
+      "rect": { "x": 0.08, "y": 0.08, "w": 0.34, "h": 0.34 },
+      "spawn": { "x": 0.24, "y": 0.25 },
+      "encounterWeight": 0.72,
+      "ambientFx": "crystal-sparkle"
+    },
+    {
+      "id": "ruins",
+      "name": "古星遗迹",
+      "regionId": "ruins",
+      "className": "zone-ruins",
+      "types": ["psychic", "ghost", "dragon"],
+      "rect": { "x": 0.55, "y": 0.09, "w": 0.36, "h": 0.36 },
+      "spawn": { "x": 0.72, "y": 0.27 },
+      "encounterWeight": 0.42,
+      "ambientFx": "rare-glimmer"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "grassland-meadow",
+      "regionId": "grassland",
+      "name": "新手草丛",
+      "x": 0.23,
+      "y": 0.72,
+      "unlockedByDefault": true,
+      "eventWeights": {
+        "wildEncounter": 45,
+        "emptyStep": 20,
+        "itemFind": 15,
+        "knowledgeSpark": 10,
+        "rareTrace": 8,
+        "eliteWarning": 2
+      }
+    },
+    {
+      "id": "grassland-flowerfield",
+      "regionId": "grassland",
+      "name": "微光花田",
+      "x": 0.34,
+      "y": 0.59,
+      "unlockedByDefault": true,
+      "eventWeights": {
+        "wildEncounter": 44,
+        "emptyStep": 18,
+        "itemFind": 13,
+        "knowledgeSpark": 10,
+        "rareTrace": 12,
+        "eliteWarning": 3
+      }
+    },
+    {
+      "id": "coast-shallows",
+      "regionId": "coast",
+      "name": "月潮浅滩",
+      "x": 0.72,
+      "y": 0.72,
+      "unlockedByDefault": true,
+      "eventWeights": {
+        "wildEncounter": 42,
+        "emptyStep": 18,
+        "itemFind": 14,
+        "knowledgeSpark": 9,
+        "rareTrace": 12,
+        "eliteWarning": 5
+      }
+    },
+    {
+      "id": "cavern-vein",
+      "regionId": "volcano",
+      "name": "晶岩矿脉",
+      "x": 0.24,
+      "y": 0.25,
+      "unlockedByDefault": true,
+      "eventWeights": {
+        "wildEncounter": 38,
+        "emptyStep": 18,
+        "itemFind": 14,
+        "knowledgeSpark": 8,
+        "rareTrace": 15,
+        "eliteWarning": 7
+      }
+    },
+    {
+      "id": "ruins-staraltar",
+      "regionId": "ruins",
+      "name": "古星石台",
+      "x": 0.72,
+      "y": 0.27,
+      "unlockedByDefault": true,
+      "eventWeights": {
+        "wildEncounter": 36,
+        "emptyStep": 16,
+        "itemFind": 10,
+        "knowledgeSpark": 8,
+        "rareTrace": 20,
+        "eliteWarning": 10
+      }
+    }
+  ],
+  "fx": {
+    "grass-rustle": "/assets/wild/fx/grass-rustle.png",
+    "rare-glimmer": "/assets/wild/fx/rare-glimmer.png",
+    "crystal-sparkle": "/assets/wild/fx/crystal-sparkle.png",
+    "water-splash": "/assets/wild/fx/water-splash.png",
+    "seal-basic": "/assets/wild/fx/seal-basic.png",
+    "seal-super": "/assets/wild/fx/seal-super.png",
+    "seal-advanced": "/assets/wild/fx/seal-advanced.png",
+    "seal-master": "/assets/wild/fx/seal-master.png",
+    "hit-spark": "/assets/wild/fx/hit-spark.png",
+    "critical-burst": "/assets/wild/fx/critical-burst.png",
+    "victory-pulse": "/assets/wild/fx/victory-pulse.png",
+    "capture-fail": "/assets/wild/fx/capture-fail.png"
+  }
+}

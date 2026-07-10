@@ -1,0 +1,474 @@
+{
+  "ok": true,
+  "createdAt": "2026-06-05T05:16:56.572Z",
+  "mode": "dry-run",
+  "dbFile": "server/data/db.json",
+  "reportFile": "docs/prelaunch/manual-e2e-fixtures-2026-06-05.json",
+  "writesDb": false,
+  "reservedNewUserPhone": "13800000001",
+  "reservedNewUserPhoneAbsentAfterPrepare": true,
+  "removedReservedQaUsers": 0,
+  "qaPasswordRedacted": true,
+  "qaPasswordSource": "docs/E2E_TEST_PLAN.md documents the shared QA password; this report intentionally redacts it.",
+  "usersBefore": 23,
+  "usersAfter": 28,
+  "changes": [
+    {
+      "username": "qa_new_001",
+      "phone": null,
+      "purpose": "Reserved baseline account; HP-01 uses 13800000001 as a phone that must not exist yet.",
+      "action": "created",
+      "pokemonCount": 0,
+      "activePetLevel": null,
+      "bagItems": [],
+      "password": "redacted; shared QA password is documented in docs/E2E_TEST_PLAN.md"
+    },
+    {
+      "username": "qa_bound_001",
+      "phone": "13800000002",
+      "purpose": "Bound account with five regular pets, capture items, wrongbook, signin and full state for HP-03..HP-15.",
+      "action": "created",
+      "pokemonCount": 5,
+      "activePetLevel": 1,
+      "bagItems": [
+        {
+          "name": "poke-ball",
+          "qty": 8
+        },
+        {
+          "name": "great-ball",
+          "qty": 4
+        },
+        {
+          "name": "ultra-ball",
+          "qty": 2
+        },
+        {
+          "name": "potion",
+          "qty": 8
+        },
+        {
+          "name": "rare-candy",
+          "qty": 5
+        },
+        {
+          "name": "exp-candy-s",
+          "qty": 5
+        },
+        {
+          "name": "rename-card",
+          "qty": 2
+        }
+      ],
+      "password": "redacted; shared QA password is documented in docs/E2E_TEST_PLAN.md"
+    },
+    {
+      "username": "qa_endgame_001",
+      "phone": "13800000003",
+      "purpose": "High-level account for ancient ruins and evolved challenge Happy Paths.",
+      "action": "created",
+      "pokemonCount": 3,
+      "activePetLevel": 55,
+      "bagItems": [
+        {
+          "name": "poke-ball",
+          "qty": 12
+        },
+        {
+          "name": "great-ball",
+          "qty": 8
+        },
+        {
+          "name": "ultra-ball",
+          "qty": 5
+        },
+        {
+          "name": "potion",
+          "qty": 8
+        },
+        {
+          "name": "rare-candy",
+          "qty": 5
+        },
+        {
+          "name": "exp-candy-s",
+          "qty": 5
+        },
+        {
+          "name": "rename-card",
+          "qty": 2
+        }
+      ],
+      "password": "redacted; shared QA password is documented in docs/E2E_TEST_PLAN.md"
+    },
+    {
+      "username": "qa_teacher_001",
+      "phone": "13800000005",
+      "purpose": "Teacher-position account for role/binding regression checks.",
+      "action": "created",
+      "pokemonCount": 1,
+      "activePetLevel": 6,
+      "bagItems": [
+        {
+          "name": "poke-ball",
+          "qty": 8
+        },
+        {
+          "name": "great-ball",
+          "qty": 4
+        },
+        {
+          "name": "ultra-ball",
+          "qty": 2
+        },
+        {
+          "name": "potion",
+          "qty": 8
+        },
+        {
+          "name": "rare-candy",
+          "qty": 5
+        },
+        {
+          "name": "exp-candy-s",
+          "qty": 5
+        },
+        {
+          "name": "rename-card",
+          "qty": 2
+        }
+      ],
+      "password": "redacted; shared QA password is documented in docs/E2E_TEST_PLAN.md"
+    },
+    {
+      "username": "小明",
+      "phone": "13800000004",
+      "purpose": "Name collision fixture for HP-10 username_taken.",
+      "action": "created",
+      "pokemonCount": 1,
+      "activePetLevel": 3,
+      "bagItems": [
+        {
+          "name": "poke-ball",
+          "qty": 8
+        },
+        {
+          "name": "great-ball",
+          "qty": 4
+        },
+        {
+          "name": "ultra-ball",
+          "qty": 2
+        },
+        {
+          "name": "potion",
+          "qty": 8
+        },
+        {
+          "name": "rare-candy",
+          "qty": 5
+        },
+        {
+          "name": "exp-candy-s",
+          "qty": 5
+        },
+        {
+          "name": "rename-card",
+          "qty": 2
+        }
+      ],
+      "password": "redacted; shared QA password is documented in docs/E2E_TEST_PLAN.md"
+    }
+  ],
+  "hpCoverage": [
+    {
+      "id": "E2E-PP-HP-01",
+      "fixture": "Ensures phone 13800000001 is absent before registration."
+    },
+    {
+      "id": "E2E-PP-HP-02",
+      "fixture": "qa_new_001 remains unopened for onboarding reference; HP-01 registered user performs the actual starter-ball flow."
+    },
+    {
+      "id": "E2E-PP-HP-03",
+      "fixture": "qa_bound_001 has an active level 1 pet with exp 0."
+    },
+    {
+      "id": "E2E-PP-HP-04",
+      "fixture": "qa_bound_001 includes three wrongbook entries."
+    },
+    {
+      "id": "E2E-PP-HP-05",
+      "fixture": "qa_bound_001 includes a level 5 active-ready pet and uncleared pathProgress."
+    },
+    {
+      "id": "E2E-PP-HP-06",
+      "fixture": "qa_bound_001 has regular capture balls and level 5+ pets."
+    },
+    {
+      "id": "E2E-PP-HP-07",
+      "fixture": "qa_endgame_001 has an active level 55 pet and evolvedChallenge failCount 0."
+    },
+    {
+      "id": "E2E-PP-HP-08",
+      "fixture": "qa_endgame_001 starts before the three-failure lock so the operator can observe the full transition."
+    },
+    {
+      "id": "E2E-PP-HP-09",
+      "fixture": "qa_bound_001 has at least five warehouse pets for active switching."
+    },
+    {
+      "id": "E2E-PP-HP-10",
+      "fixture": "qa_bound_001 exists and username 小明 is occupied by another user."
+    },
+    {
+      "id": "E2E-PP-HP-11",
+      "fixture": "qa_bound_001 has caught regular pets and a pokedex object."
+    },
+    {
+      "id": "E2E-PP-HP-12",
+      "fixture": "qa_bound_001 signin and streak reward state is reset for operator/mock-time checks."
+    },
+    {
+      "id": "E2E-PP-HP-13",
+      "fixture": "qa_bound_001 has stable state for weekend-banner checks."
+    },
+    {
+      "id": "E2E-PP-HP-14",
+      "fixture": "qa_bound_001 has full desktop-state data for layout switching."
+    },
+    {
+      "id": "E2E-PP-HP-15",
+      "fixture": "qa_bound_001 has active pet, warehouse, learning state and bag data for logout/login recovery."
+    }
+  ],
+  "hpReadinessSummary": {
+    "total": 17,
+    "passed": 17,
+    "failed": 0,
+    "failedIds": []
+  },
+  "hpReadinessChecks": [
+    {
+      "id": "E2E-PP-HP-01",
+      "description": "Reserved registration phone is absent and fresh QA account stays unopened.",
+      "ok": true,
+      "details": {
+        "reservedPhone": "13800000001",
+        "freshUser": {
+          "username": "qa_new_001",
+          "openedStarterBall": false,
+          "bound": true
+        }
+      }
+    },
+    {
+      "id": "E2E-PP-HP-02",
+      "description": "Onboarding can be reviewed from an unopened fresh fixture.",
+      "ok": true,
+      "details": {
+        "pokemonCount": 0
+      }
+    },
+    {
+      "id": "E2E-PP-HP-03",
+      "description": "Training starts from a level 1 active pet with zero exp.",
+      "ok": true,
+      "details": {
+        "activePet": {
+          "instanceId": "qa-1-bound-a",
+          "level": 1,
+          "exp": 0
+        }
+      }
+    },
+    {
+      "id": "E2E-PP-HP-04",
+      "description": "Wrongbook fixture has three unmastered review items.",
+      "ok": true,
+      "details": {
+        "wrongBookCount": 3
+      }
+    },
+    {
+      "id": "E2E-PP-HP-05",
+      "description": "Dungeon review has a level 5+ pet and uncleared Chinese academy progress.",
+      "ok": true,
+      "details": {
+        "level5PlusPets": 4,
+        "chineseAcademy": {
+          "cleared": false
+        }
+      }
+    },
+    {
+      "id": "E2E-PP-HP-06",
+      "description": "Wild beginner capture has capture cards and level 5+ pets.",
+      "ok": true,
+      "details": {
+        "captureItems": [
+          {
+            "name": "poke-ball",
+            "qty": 8
+          },
+          {
+            "name": "great-ball",
+            "qty": 4
+          },
+          {
+            "name": "ultra-ball",
+            "qty": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "E2E-PP-HP-07",
+      "description": "Ancient ruins failure review has a level 50+ active pet and unlocked ruins.",
+      "ok": true,
+      "details": {
+        "activePet": {
+          "instanceId": "qa-21-endgame-a",
+          "level": 55
+        },
+        "ruins": {
+          "unlocked": true,
+          "cleared": false,
+          "lastVisitedAt": null
+        },
+        "evolvedChallenge": {
+          "date": "2026-06-05",
+          "failCount": 0
+        }
+      }
+    },
+    {
+      "id": "E2E-PP-HP-08",
+      "description": "Three-failure lock review starts before lockout so the transition can be observed.",
+      "ok": true,
+      "details": {
+        "failCount": 0
+      }
+    },
+    {
+      "id": "E2E-PP-HP-09",
+      "description": "Warehouse active switch has at least five pets and exactly one active pet.",
+      "ok": true,
+      "details": {
+        "pokemonCount": 5,
+        "activeCount": 1
+      }
+    },
+    {
+      "id": "E2E-PP-HP-10",
+      "description": "Username collision and rename-card prerequisites are present.",
+      "ok": true,
+      "details": {
+        "collisionUsername": "小明",
+        "renameCards": [
+          {
+            "qty": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "E2E-PP-HP-11",
+      "description": "Pokedex review has 438 original creatures, 18 types and captured entries.",
+      "ok": true,
+      "details": {
+        "creatureTotal": 438,
+        "typeCount": 18,
+        "caughtEntries": 5
+      }
+    },
+    {
+      "id": "E2E-PP-HP-12",
+      "description": "Signin and streak reward state starts reset for controlled-time review.",
+      "ok": true,
+      "details": {
+        "signin": {
+          "lastDay": null,
+          "streak": 0,
+          "totalSignIns": 0,
+          "claimed": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "streakRewards": {
+          "3": false,
+          "7": false,
+          "14": false,
+          "30": false
+        }
+      }
+    },
+    {
+      "id": "E2E-PP-HP-13",
+      "description": "Weekend banner review has stable logged-in state and no user-scoped banner completion flag.",
+      "ok": true,
+      "details": {
+        "user": {
+          "username": "qa_bound_001",
+          "weekendBannerSeen": false
+        }
+      }
+    },
+    {
+      "id": "E2E-PP-HP-14",
+      "description": "Desktop layout switching has full state: pets, bag, pokedex and learning progress.",
+      "ok": true,
+      "details": {
+        "pokemonCount": 5,
+        "bagCount": 7,
+        "pokedexCount": 5,
+        "totalAnswered": 20
+      }
+    },
+    {
+      "id": "E2E-PP-HP-15",
+      "description": "Logout/login state recovery has phone login, active pet, warehouse, bag and learning data.",
+      "ok": true,
+      "details": {
+        "phone": "13800000002",
+        "activePet": {
+          "instanceId": "qa-1-bound-a",
+          "pokemonId": 1
+        }
+      }
+    },
+    {
+      "id": "cross-cutting-zodiac",
+      "description": "Manual fixtures never seed 12 zodiac/fusion-only pets into catch or warehouse state.",
+      "ok": true,
+      "details": {
+        "zodiacFusionOnlyCount": 12,
+        "violations": []
+      }
+    },
+    {
+      "id": "cross-cutting-regular-pool",
+      "description": "Regular creature pool is large enough for repeat manual runs without touching fusion-only specials.",
+      "ok": true,
+      "details": {
+        "regularCreaturePool": 426
+      }
+    }
+  ],
+  "invariants": {
+    "creatureTotal": 438,
+    "regularCreaturePool": 426,
+    "zodiacFusionOnlyCount": 12,
+    "zodiacPetsInFixtures": 0,
+    "noGifRuntimeAssetsRequired": true,
+    "replacesManualEvidence": false,
+    "replacesManualSignoff": false
+  },
+  "errors": []
+}

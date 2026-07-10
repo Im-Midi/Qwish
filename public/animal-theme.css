@@ -1,0 +1,81 @@
+/* =========================================================================
+   Pet Paradise · animal-theme.css
+   原 "动森暖白覆盖层"，因 styles.css v2 已经吸收了暖色 token，本层减薄到只剩
+   极少补充/修正。不使用任何 !important，依靠 CSS 自然层级生效。
+   2026-05-22 重写 — 叶澜
+   ========================================================================= */
+
+/* 全局选中色 */
+::selection{
+  background:var(--pp-mint-soft);
+  color:var(--pp-mint-dark);
+}
+
+/* 让所有详情卡片的 hero 在 pokedex-panel 内部时保持暖系，不复制旧暗色覆盖 */
+.pokedex-panel .dex-card-hero{
+  background:linear-gradient(180deg,#fff,var(--pp-sun-soft));
+  color:var(--pp-ink);
+}
+.pokedex-panel .dex-card-hero h1,
+.pokedex-panel .dex-card-hero h2,
+.pokedex-panel .dex-card-hero h3{
+  color:var(--pp-ink);
+}
+.pokedex-panel .dex-card-hero p,
+.pokedex-panel .dex-card-hero small{
+  color:var(--pp-muted);
+}
+
+/* detail-section 在 pokedex-panel 中也保持白底 */
+.pokedex-panel .detail-section{
+  background:#fff;
+  color:var(--pp-body);
+}
+.pokedex-panel .detail-section h2,
+.pokedex-panel .detail-section h3{
+  color:var(--pp-mint-dark);
+}
+
+/* 微调进化树在 detail 内的间距 */
+.pokedex-panel .evo.tree{
+  background:var(--pp-card-2);
+}
+
+/* 提升 evo-sprite-node 颗粒度 */
+.evo-sprite-node{
+  display:grid; place-items:center;
+  gap:4px;
+  padding:8px;
+  border:1px solid var(--pp-line);
+  border-radius:var(--r-2);
+  background:#fff;
+  font-size:11px;
+  color:var(--pp-ink);
+}
+.evo-sprite-node span{ color:var(--pp-muted); }
+
+/* 学习地图节点细分 */
+.learning-node-focus{
+  display:grid; gap:6px;
+  background:#fff;
+  border:1px solid var(--pp-line);
+  border-radius:var(--r-3);
+  padding:var(--sp-3);
+}
+.learning-node-focus em{ font-style:normal; color:var(--pp-mint-dark); font-weight:600; }
+.learning-node-focus small{ color:var(--pp-muted); }
+.learning-node-focus.locked small,
+.learning-node-focus.locked em{ color:var(--pp-muted); }
+
+/* 让首页过渡更柔和 */
+.home-dashboard{ align-items:start; }
+.home-rewards-card{ align-self:start; }
+.home-more-card h2{ max-width:none; text-wrap:balance; }
+
+/* 微补 mobile（≤820）—— styles.css 已经处理大部分，这里只做小补丁 */
+@media(max-width:820px){
+  /* iOS safe-area 顶部留白避免 hero 被刘海遮挡 */
+  main{ padding-top:max(var(--sp-4),env(safe-area-inset-top)); }
+}
+
+/* end */

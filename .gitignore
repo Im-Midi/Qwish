@@ -1,0 +1,64 @@
+# dependencies
+node_modules/
+
+# build outputs and packaged artifacts
+dist/
+ios-native/.build/
+*.zip
+
+# runtime data and local probes
+server/data/db.json
+server/data/db.json.*
+server/data/*.bak*
+server/data/_probe.txt
+server/.tmp-uploads/
+server/.sync_probe
+
+# local backup / asset workbench / temporary output
+backups/
+New_pet/
+logs/
+tmp/
+.tmp/
+.superpowers/
+spaces/
+mp3/
+package.zip
+
+# generated test artifacts
+test/_*.log
+test/_*.png
+test/_edge-*/
+test/_chrome-*/
+
+# local handoff scratch files
+HANDOFF_NEW_SESSION*.md
+MORNING_REPORT_*.md
+NG_VERIFY_*.md
+night-hermes-*.log
+night-hermes-session-id*.txt
+NIGHT_WORK_PLAN*.md
+NIGHT_WORK_REPORT*.md
+早上看我*.md
+
+# env / OS / editor
+.env
+.env.*
+!.env.example
+.DS_Store
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+!.gitkeep
+
+# v1.4.32 柯林（支付对接）：支付凭证 / 证书绝不入库
+certs/
+*.pem
+*.p12
+*.pfx
+apiclient_*
+alipay_app_private_key*
+wechat_apiv3_key*

@@ -1,0 +1,82 @@
+<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <!-- 焰焰兽·火 重制版 火焰小鸡风格 32x32 栅格 每块 3x3 -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" dur="2s" repeatCount="indefinite"/>
+    <!-- 火焰羽冠：深橙底 -->
+    <rect x="36" y="12" width="3" height="6" fill="#c04010"/>
+    <rect x="45" y="6" width="3" height="9" fill="#c04010"/>
+    <rect x="54" y="9" width="3" height="6" fill="#c04010"/>
+    <!-- 火焰中橙 -->
+    <rect x="39" y="9" width="3" height="9" fill="#ff7030"/>
+    <rect x="48" y="3" width="3" height="12" fill="#ff7030"/>
+    <rect x="57" y="6" width="3" height="9" fill="#ff7030"/>
+    <!-- 火焰浅橙 -->
+    <rect x="42" y="6" width="3" height="9" fill="#ffa850"/>
+    <rect x="51" y="6" width="3" height="9" fill="#ffa850"/>
+    <!-- 火焰黄芯 -->
+    <rect x="42" y="12" width="3" height="3" fill="#ffd060"/>
+    <rect x="51" y="12" width="3" height="3" fill="#ffd060"/>
+    <rect x="48" y="9" width="3" height="6" fill="#fff080"/>
+    <!-- 头部深橙轮廓 -->
+    <rect x="24" y="21" width="3" height="24" fill="#c04010"/>
+    <rect x="69" y="21" width="3" height="24" fill="#c04010"/>
+    <rect x="27" y="18" width="42" height="3" fill="#c04010"/>
+    <rect x="27" y="45" width="42" height="3" fill="#c04010"/>
+    <!-- 头主体橙 -->
+    <rect x="27" y="21" width="42" height="24" fill="#ff7030"/>
+    <!-- 头部浅橙高光 -->
+    <rect x="30" y="21" width="36" height="3" fill="#ffa850"/>
+    <rect x="33" y="24" width="6" height="3" fill="#ffa850"/>
+    <!-- 头黄色腹色 -->
+    <rect x="36" y="33" width="24" height="9" fill="#ffd060"/>
+    <rect x="39" y="36" width="18" height="3" fill="#fff080"/>
+    <!-- 左眼眶 -->
+    <rect x="33" y="27" width="9" height="9" fill="#1a0808"/>
+    <rect x="36" y="30" width="6" height="6" fill="#ffffff"/>
+    <rect x="36" y="30" width="6" height="6" fill="#3060c0"/>
+    <rect x="36" y="30" width="3" height="3" fill="#ffffff"/>
+    <rect x="39" y="33" width="3" height="3" fill="#0a1a40"/>
+    <!-- 右眼眶 -->
+    <rect x="54" y="27" width="9" height="9" fill="#1a0808"/>
+    <rect x="54" y="30" width="6" height="6" fill="#3060c0"/>
+    <rect x="54" y="30" width="3" height="3" fill="#ffffff"/>
+    <rect x="57" y="33" width="3" height="3" fill="#0a1a40"/>
+    <!-- 嘴 小三角 -->
+    <rect x="45" y="39" width="6" height="3" fill="#ffd060"/>
+    <rect x="48" y="42" width="3" height="3" fill="#c04010"/>
+    <!-- 腮红 -->
+    <rect x="27" y="36" width="6" height="3" fill="#ff80a0"/>
+    <rect x="63" y="36" width="6" height="3" fill="#ff80a0"/>
+    <!-- 身体小 chibi -->
+    <rect x="33" y="48" width="3" height="18" fill="#c04010"/>
+    <rect x="60" y="48" width="3" height="18" fill="#c04010"/>
+    <rect x="36" y="66" width="24" height="3" fill="#c04010"/>
+    <rect x="36" y="48" width="24" height="18" fill="#ff7030"/>
+    <rect x="39" y="51" width="18" height="9" fill="#ffa850"/>
+    <rect x="42" y="54" width="12" height="3" fill="#ffd060"/>
+    <!-- 翅膀 -->
+    <rect x="30" y="51" width="3" height="9" fill="#c04010"/>
+    <rect x="63" y="51" width="3" height="9" fill="#c04010"/>
+    <!-- 脚 橙黄 -->
+    <rect x="36" y="69" width="6" height="3" fill="#c04010"/>
+    <rect x="54" y="69" width="6" height="3" fill="#c04010"/>
+    <rect x="39" y="69" width="3" height="3" fill="#ffd060"/>
+    <rect x="57" y="69" width="3" height="3" fill="#ffd060"/>
+    <!-- 火焰尾 -->
+    <rect x="15" y="51" width="3" height="6" fill="#c04010"/>
+    <rect x="12" y="48" width="3" height="6" fill="#ff7030"/>
+    <rect x="9" y="45" width="3" height="6" fill="#ffa850"/>
+    <rect x="12" y="42" width="3" height="3" fill="#ffd060"/>
+    <rect x="15" y="45" width="3" height="6" fill="#fff080"/>
+    <!-- 爱心装饰 1 -->
+    <rect x="78" y="36" width="3" height="3" fill="#ff80a0"/>
+    <rect x="84" y="36" width="3" height="3" fill="#ff80a0"/>
+    <rect x="78" y="39" width="9" height="3" fill="#ff80a0"/>
+    <rect x="81" y="42" width="3" height="3" fill="#ff80a0"/>
+    <!-- 爱心装饰 2 -->
+    <rect x="6" y="66" width="3" height="3" fill="#ff80a0"/>
+    <rect x="9" y="66" width="3" height="3" fill="#ff80a0"/>
+    <rect x="6" y="69" width="6" height="3" fill="#ff80a0"/>
+    <rect x="9" y="72" width="3" height="3" fill="#ff80a0"/>
+  </g>
+</svg>

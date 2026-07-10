@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- 9: 家长男 白衬衫、商务、温和 -->
+  <rect width="64" height="64" fill="#f5fff8"/>
+  <!-- 短发 微侧分 -->
+  <rect x="18" y="12" width="28" height="4" fill="#2a1a10"/>
+  <rect x="16" y="16" width="32" height="6" fill="#2a1a10"/>
+  <rect x="16" y="22" width="6" height="3" fill="#2a1a10"/>
+  <rect x="42" y="22" width="6" height="3" fill="#2a1a10"/>
+  <!-- 侧分缝 -->
+  <rect x="30" y="14" width="2" height="6" fill="#1a1008"/>
+  <!-- 脸 (成年肤色稍深) -->
+  <rect x="20" y="22" width="24" height="18" fill="#f5d6b0"/>
+  <!-- 眼 温和 -->
+  <rect x="24" y="28" width="4" height="3" fill="#222"/>
+  <rect x="36" y="28" width="4" height="3" fill="#222"/>
+  <!-- 微笑 -->
+  <rect x="28" y="36" width="8" height="2" fill="#a04040"/>
+  <rect x="26" y="35" width="2" height="2" fill="#a04040"/>
+  <rect x="36" y="35" width="2" height="2" fill="#a04040"/>
+  <!-- 脖子 -->
+  <rect x="28" y="40" width="8" height="4" fill="#f5d6b0"/>
+  <!-- 白衬衫 -->
+  <rect x="16" y="44" width="32" height="20" fill="#ffffff"/>
+  <rect x="12" y="44" width="4" height="10" fill="#ffffff"/>
+  <rect x="48" y="44" width="4" height="10" fill="#ffffff"/>
+  <!-- 领口 -->
+  <rect x="28" y="44" width="2" height="4" fill="#e0e0e0"/>
+  <rect x="34" y="44" width="2" height="4" fill="#e0e0e0"/>
+  <!-- 领带（蓝） -->
+  <rect x="30" y="46" width="4" height="14" fill="#3a78c2"/>
+  <rect x="29" y="46" width="6" height="2" fill="#3a78c2"/>
+</svg>

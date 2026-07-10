@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- 12: 班主任女 浅紫衣、温和稳重 -->
+  <rect width="64" height="64" fill="#f5fff8"/>
+  <!-- 盘发 / 中长发 -->
+  <rect x="14" y="22" width="6" height="14" fill="#3a2a1a"/>
+  <rect x="44" y="22" width="6" height="14" fill="#3a2a1a"/>
+  <rect x="18" y="10" width="28" height="4" fill="#3a2a1a"/>
+  <rect x="16" y="14" width="32" height="8" fill="#3a2a1a"/>
+  <rect x="20" y="22" width="6" height="4" fill="#3a2a1a"/>
+  <rect x="38" y="22" width="6" height="4" fill="#3a2a1a"/>
+  <!-- 发饰 -->
+  <rect x="40" y="14" width="4" height="2" fill="#b890d8"/>
+  <!-- 脸 -->
+  <rect x="20" y="22" width="24" height="18" fill="#f5d6b0"/>
+  <rect x="26" y="22" width="12" height="4" fill="#f5d6b0"/>
+  <!-- 眼 温和 -->
+  <rect x="24" y="28" width="4" height="3" fill="#222"/>
+  <rect x="36" y="28" width="4" height="3" fill="#222"/>
+  <!-- 微笑 -->
+  <rect x="28" y="36" width="8" height="2" fill="#c85060"/>
+  <rect x="26" y="35" width="2" height="2" fill="#c85060"/>
+  <rect x="36" y="35" width="2" height="2" fill="#c85060"/>
+  <!-- 脖子 -->
+  <rect x="28" y="40" width="8" height="4" fill="#f5d6b0"/>
+  <!-- 浅紫衣 -->
+  <rect x="16" y="44" width="32" height="20" fill="#c8a8d8"/>
+  <rect x="12" y="44" width="4" height="10" fill="#c8a8d8"/>
+  <rect x="48" y="44" width="4" height="10" fill="#c8a8d8"/>
+  <!-- 领口 -->
+  <rect x="28" y="44" width="8" height="2" fill="#a888b8"/>
+  <!-- 胸章 -->
+  <rect x="20" y="48" width="3" height="4" fill="#f0d050"/>
+</svg>

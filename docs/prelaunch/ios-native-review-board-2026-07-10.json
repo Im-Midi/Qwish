@@ -1,0 +1,385 @@
+{
+  "ok": true,
+  "status": "review-board-ready",
+  "createdAt": "2026-07-10T00:54:09.221Z",
+  "notLaunchEvidence": true,
+  "replacesNativeEvidence": false,
+  "replacesStoreKitEvidence": false,
+  "replacesAnimationEvidence": false,
+  "requiresFullXcode": true,
+  "requiresHumanReview": true,
+  "operator": "NG",
+  "device": "Pending Xcode 26 iPhone and iPad simulators",
+  "backendUrl": "https://qwish.example.com",
+  "renderer": "SwiftUI Canvas",
+  "dateLabel": "2026-07-10",
+  "reportFile": "docs/prelaunch/ios-native-review-board-2026-07-10.json",
+  "htmlFile": "docs/prelaunch/ios-native-review-board-2026-07-10.html",
+  "nativeUiDir": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10",
+  "storekitDir": "docs/prelaunch/ios-storekit-review-2026-07-10",
+  "animationDir": "docs/prelaunch/ios-animation-review-2026-07-10",
+  "requiredArtifacts": {
+    "total": 29,
+    "present": 0,
+    "missing": 29
+  },
+  "evidence": [
+    {
+      "label": "Native UI evidence",
+      "file": "docs/prelaunch/ios-native-ui-evidence-2026-07-10.json",
+      "present": true,
+      "ok": false,
+      "status": "no-go",
+      "errors": [
+        "xcodebuild project readiness did not pass: Command failed: xcodebuild -version\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n",
+        "missing simulator/device screenshots: ios-native-ui-login.png, ios-native-ui-home.png, ios-native-ui-warehouse.png, ios-native-ui-wild.png, ios-native-ui-gacha.png, ios-native-ui-gacha-single.png, ios-native-ui-gacha-ten.png, ios-native-ui-shop.png, ios-native-ui-shop-membership.png, ios-native-ui-shop-coins.png, ios-native-ui-shop-starshop.png, ios-native-ui-profile.png, ios-native-ui-ipad-home.png, ios-native-ui-ipad-gacha.png, ios-native-ui-ipad-shop.png",
+        "native UI readiness attestation failed: native UI readiness ok must be true; native UI readiness device must match --device iPhone simulator pending Xcode 26; native UI readiness reviewedAt must be an ISO timestamp; native UI readiness nativeRun metadata invalid: nativeRun.nativeRunSessionId must be a real stable id; nativeRun.device must match --device iPhone simulator pending Xcode 26; nativeRun.appBuild must identify the reviewed native build; nativeRun.appCommit must be a git commit hash; nativeRun.startedAt must be an ISO timestamp; nativeRun.completedAt must be an ISO timestamp; nativeRun.sameNativeRunConfirmed must be true; nativeRun.allScreenshotsFromSameRunConfirmed must be true; native UI readiness checks must be true: nativeSwiftUiConfirmed, noWebViewWrapperConfirmed, safeAreaAndNavigationConfirmed, loginSessionFlowConfirmed, apiBackedDataConfirmed, zodiacWildCaptureRuleVisible, gachaProbabilityDisclosureVisible, shopAppleIapDisclosureVisible, minorPaymentLimitVisible, shopGachaControlsVisible, ipadRegularSidebarConfirmed, screenshotsMatchNativeRun; native UI readiness defects must be false: webViewOrBrowserPreview, croppedOrOverflowingLayout, missingCommerceDisclosure, missingZodiacRule, brokenImages, blurredWarehouseSprite, thirdPartyPaymentEntry, ipadPhoneScaledLayout, deadNavigationOrBackStack; native UI readiness screenReviews invalid: login screenReview.reviewed must be true; login screenshot sha256 is unavailable for screenReview binding; login screenReview.operatorNote must describe the native UI observation; home screenReview.reviewed must be true; home screenshot sha256 is unavailable for screenReview binding; home screenReview.operatorNote must describe the native UI observation; warehouse screenReview.reviewed must be true; warehouse screenshot sha256 is unavailable for screenReview binding; warehouse screenReview.operatorNote must describe the native UI observation; wild screenReview.reviewed must be true; wild screenshot sha256 is unavailable for screenReview binding; wild screenReview.operatorNote must describe the native UI observation; gacha screenReview.reviewed must be true; gacha screenshot sha256 is unavailable for screenReview binding; gacha screenReview.operatorNote must describe the native UI observation; gacha-single screenReview.reviewed must be true; gacha-single screenshot sha256 is unavailable for screenReview binding; gacha-single screenReview.operatorNote must describe the native UI observation; gacha-ten screenReview.reviewed must be true; gacha-ten screenshot sha256 is unavailable for screenReview binding; gacha-ten screenReview.operatorNote must describe the native UI observation; shop screenReview.reviewed must be true; shop screenshot sha256 is unavailable for screenReview binding; shop screenReview.operatorNote must describe the native UI observation; shop-membership screenReview.reviewed must be true; shop-membership screenshot sha256 is unavailable for screenReview binding; shop-membership screenReview.operatorNote must describe the native UI observation; shop-coins screenReview.reviewed must be true; shop-coins screenshot sha256 is unavailable for screenReview binding; shop-coins screenReview.operatorNote must describe the native UI observation; shop-starshop screenReview.reviewed must be true; shop-starshop screenshot sha256 is unavailable for screenReview binding; shop-starshop screenReview.operatorNote must describe the native UI observation; profile screenReview.reviewed must be true; profile screenshot sha256 is unavailable for screenReview binding; profile screenReview.operatorNote must describe the native UI observation; native UI readiness ipadScreenReviews invalid: home ipadScreenReview.reviewed must be true; home iPad screenshot sha256 is unavailable for ipadScreenReview binding; home ipadScreenReview.operatorNote must describe the iPad regular UI observation; gacha ipadScreenReview.reviewed must be true; gacha iPad screenshot sha256 is unavailable for ipadScreenReview binding; gacha ipadScreenReview.operatorNote must describe the iPad regular UI observation; shop ipadScreenReview.reviewed must be true; shop iPad screenshot sha256 is unavailable for ipadScreenReview binding; shop ipadScreenReview.operatorNote must describe the iPad regular UI observation"
+      ]
+    },
+    {
+      "label": "StoreKit evidence",
+      "file": "docs/prelaunch/ios-storekit-evidence-2026-07-10.json",
+      "present": true,
+      "ok": false,
+      "status": "no-go",
+      "errors": [
+        "invalid StoreKit review files: ios-storekit-product-fetch: ok must be true; ios-storekit-membership-purchase: ok must be true; membership purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.membership.v1 fulfillment must be fulfilled or delivered; com.qwish.membership.v1 idempotencyReviewed or idempotent must be true; com.qwish.membership.v1 fulfillment proof missing transactionId; com.qwish.membership.v1 fulfillment proof missing originalTransactionId; com.qwish.membership.v1 fulfillment proof missing orderId; com.qwish.membership.v1 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v1 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v2 fulfillment must be fulfilled or delivered; com.qwish.membership.v2 idempotencyReviewed or idempotent must be true; com.qwish.membership.v2 fulfillment proof missing transactionId; com.qwish.membership.v2 fulfillment proof missing originalTransactionId; com.qwish.membership.v2 fulfillment proof missing orderId; com.qwish.membership.v2 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v2 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v3 fulfillment must be fulfilled or delivered; com.qwish.membership.v3 idempotencyReviewed or idempotent must be true; com.qwish.membership.v3 fulfillment proof missing transactionId; com.qwish.membership.v3 fulfillment proof missing originalTransactionId; com.qwish.membership.v3 fulfillment proof missing orderId; com.qwish.membership.v3 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v3 fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-coin-pack-purchase: ok must be true; coin pack purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.coin_pack.100 fulfillment must be fulfilled or delivered; com.qwish.coin_pack.100 idempotencyReviewed or idempotent must be true; com.qwish.coin_pack.100 fulfillment proof missing transactionId; com.qwish.coin_pack.100 fulfillment proof missing originalTransactionId; com.qwish.coin_pack.100 fulfillment proof missing orderId; com.qwish.coin_pack.100 fulfillment proof missing balanceAfter; com.qwish.coin_pack.100 fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-starshop-purchase: ok must be true; star shop purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.starshop.set.common fulfillment must be fulfilled or delivered; com.qwish.starshop.set.common idempotencyReviewed or idempotent must be true; com.qwish.starshop.set.common fulfillment proof missing transactionId; com.qwish.starshop.set.common fulfillment proof missing originalTransactionId; com.qwish.starshop.set.common fulfillment proof missing orderId; com.qwish.starshop.set.common fulfillment proof missing inventoryItemIds; com.qwish.starshop.set.common fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-rename-card-purchase: ok must be true; rename card purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.item.rename_card fulfillment must be fulfilled or delivered; com.qwish.item.rename_card idempotencyReviewed or idempotent must be true; com.qwish.item.rename_card fulfillment proof missing transactionId; com.qwish.item.rename_card fulfillment proof missing originalTransactionId; com.qwish.item.rename_card fulfillment proof missing orderId; com.qwish.item.rename_card fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-restore-purchase: ok must be true; restore purchase JSON must include restoredProductIds or productIds; ios-storekit-backend-verification: ok must be true; backend verification JSON must include a launch productId; backend verification JSON must include transactionId; backend verification JSON must include originalTransactionId; backend verification JSON must include orderId; backend verification JSON must confirm signedTransactionInfo was submitted; backend verification JSON must confirm productIdMatched=true; backend verification JSON must confirm transactionIdMatched=true; backend verification JSON must confirm originalTransactionIdMatched=true; backend verification JSON must include backendVerified=true, verified=true, or legacy receiptVerified=true; backend verification JSON must include signedTransactionVerified=true; backend verification JSON must include appAccountTokenMatched=true; backend verification JSON must include nativeBearerOwnerMatched=true; backend verification JSON must include serverNotificationsV2Reviewed=true; backend verification JSON must include fulfilled=true or fulfillment=\"fulfilled\"; backend verification JSON must include idempotencyReviewed=true, idempotent=true, alreadyPaid=true, or duplicate=true",
+        "StoreKit readiness attestation failed: StoreKit readiness ok must be true; StoreKit readiness device must match --device iPhone simulator pending Xcode 26; StoreKit readiness reviewedAt must be an ISO timestamp; StoreKit readiness storekitRun metadata invalid: storekitRun.storekitRunSessionId must be a real stable id with at least 8 characters; storekitRun.device must match --device iPhone simulator pending Xcode 26; storekitRun.sandboxAccount must identify the sandbox/TestFlight account used for the run; storekitRun.storekitEnvironment must be one of: local-storekit, sandbox, testflight-sandbox; storekitRun.appBuild must identify the reviewed native build; storekitRun.appCommit must be a real git commit hash for the reviewed native build; storekitRun.backendRunId must identify the backend deployment/run/log set used for verification; storekitRun.startedAt must be an ISO timestamp; storekitRun.completedAt must be an ISO timestamp; storekitRun.sameStoreKitRunConfirmed must be true; storekitRun.allTransactionsFromSameAccount must be true; StoreKit readiness fileReviews invalid: productFetch fileReview.reviewed must be true; productFetch fileReview.sha256 must match; productFetch fileReview.operatorNote must describe the StoreKit observation; membershipPurchase fileReview.reviewed must be true; membershipPurchase fileReview.sha256 must match; membershipPurchase fileReview.operatorNote must describe the StoreKit observation; coinPackPurchase fileReview.reviewed must be true; coinPackPurchase fileReview.sha256 must match; coinPackPurchase fileReview.operatorNote must describe the StoreKit observation; starShopPurchase fileReview.reviewed must be true; starShopPurchase fileReview.sha256 must match; starShopPurchase fileReview.operatorNote must describe the StoreKit observation; renameCardPurchase fileReview.reviewed must be true; renameCardPurchase fileReview.sha256 must match; renameCardPurchase fileReview.operatorNote must describe the StoreKit observation; restorePurchase fileReview.reviewed must be true; restorePurchase fileReview.sha256 must match; restorePurchase fileReview.operatorNote must describe the StoreKit observation; backendVerification fileReview.reviewed must be true; backendVerification fileReview.sha256 must match; backendVerification fileReview.operatorNote must describe the StoreKit observation; StoreKit readiness checks must be true: appleIapOnlyConfirmed, noThirdPartyPaymentEntry, productFetchAllLaunchIdsConfirmed, membershipV1V2V3Purchased, coinPackDelivered, starShopSetDelivered, renameCardDelivered, restorePurchaseConfirmed, backendReceiptVerified, appStorePriceSourceConfirmed, minorPaymentLimitsVisible, fulfillmentIdempotencyReviewed; StoreKit readiness defects must be false: thirdPartyPaymentEntry, walletOrTestPaymentEntry, missingMembershipTierPurchase, missingRestoreEvidence, receiptNotVerified, fulfillmentMismatch, duplicateFulfillment, priceSourceMismatch, missingMinorPaymentDisclosure"
+      ]
+    },
+    {
+      "label": "Native animation evidence",
+      "file": "docs/prelaunch/ios-animation-evidence-2026-07-10.json",
+      "present": true,
+      "ok": false,
+      "status": "no-go",
+      "errors": [
+        "missing visual review files: movement, capture, battle, gacha",
+        "visual quality attestation failed: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.device must match --device iPhone simulator pending Xcode 26; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true; visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact"
+      ]
+    },
+    {
+      "label": "App Store assets evidence",
+      "file": "docs/prelaunch/ios-app-store-evidence-2026-07-10.json",
+      "present": true,
+      "ok": false,
+      "status": "no-go",
+      "errors": [
+        "5 generated 1290x2796 screenshot PNGs are missing",
+        "5 generated 2064x2752 iPad screenshot PNGs are missing",
+        "private/local/reserved reviewer backend hosts are not App Store review evidence",
+        "Review Notes evidence is incomplete",
+        "App Store submission readiness is incomplete: submission readiness ok must be true; submission readiness template must be filled by a human; submission readiness reviewedAt must be an ISO timestamp; submissionRun.submissionRunSessionId must be a real stable id; submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS; submissionRun.appBuild must be the reviewed native build; submissionRun.appCommit must be a git commit hash; submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes; submissionRun.startedAt must be an ISO timestamp; submissionRun.completedAt must be an ISO timestamp; submissionRun.appStoreConnectDraftConfirmed must be true; submissionRun.screenshotsFromSameBuildConfirmed must be true; submissionRun.reviewNotesMatchBackendConfirmed must be true; submissionRun.privacyLabelsReviewedForThisSubmission must be true; screenshotReviews.1.reviewed must be true; screenshotReviews.1.operatorNote must describe the reviewed screenshot; screenshotReviews.1 cannot pass because the screenshot file is invalid; screenshotReviews.2.reviewed must be true; screenshotReviews.2.operatorNote must describe the reviewed screenshot; screenshotReviews.2 cannot pass because the screenshot file is invalid; screenshotReviews.3.reviewed must be true; screenshotReviews.3.operatorNote must describe the reviewed screenshot; screenshotReviews.3 cannot pass because the screenshot file is invalid; screenshotReviews.4.reviewed must be true; screenshotReviews.4.operatorNote must describe the reviewed screenshot; screenshotReviews.4 cannot pass because the screenshot file is invalid; screenshotReviews.5.reviewed must be true; screenshotReviews.5.operatorNote must describe the reviewed screenshot; screenshotReviews.5 cannot pass because the screenshot file is invalid; ipadScreenshotReviews.1.reviewed must be true; ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.1 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.2.reviewed must be true; ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.2 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.3.reviewed must be true; ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.3 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.4.reviewed must be true; ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.4 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.5.reviewed must be true; ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.5 cannot pass because the iPad screenshot file is invalid"
+      ]
+    },
+    {
+      "label": "SwiftPM smoke evidence",
+      "file": "docs/prelaunch/ios-swiftpm-smoke-2026-07-10.json",
+      "present": true,
+      "ok": true,
+      "status": "pass",
+      "errors": []
+    }
+  ],
+  "sections": [
+    {
+      "id": "ios-native-ui",
+      "label": "Native UI",
+      "required": 16,
+      "present": 0,
+      "missing": 16,
+      "items": [
+        {
+          "id": "ios-native-ui-login",
+          "label": "login",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-login.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-home",
+          "label": "home",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-home.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-warehouse",
+          "label": "warehouse",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-warehouse.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-wild",
+          "label": "wild",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-wild.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-gacha",
+          "label": "gacha",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-gacha.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-gacha-single",
+          "label": "gacha-single",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-gacha-single.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-gacha-ten",
+          "label": "gacha-ten",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-gacha-ten.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-shop",
+          "label": "shop",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-shop.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-shop-membership",
+          "label": "shop-membership",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-shop-membership.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-shop-coins",
+          "label": "shop-coins",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-shop-coins.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-shop-starshop",
+          "label": "shop-starshop",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-shop-starshop.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-profile",
+          "label": "profile",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-profile.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-ipad-home",
+          "label": "iPad home",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-ipad-home.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real iPad regular native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-ipad-gacha",
+          "label": "iPad gacha",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-ipad-gacha.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real iPad regular native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-ipad-shop",
+          "label": "iPad shop",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-ipad-shop.png",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "note": "real iPad regular native SwiftUI screenshot"
+        },
+        {
+          "id": "ios-native-ui-launch-readiness",
+          "label": "launch readiness",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-launch-readiness.json",
+          "present": true,
+          "bytes": 4928,
+          "ok": false,
+          "note": "passing native UI readiness JSON; existing JSON is fail-closed or not ok=true"
+        }
+      ]
+    },
+    {
+      "id": "ios-storekit",
+      "label": "StoreKit 2",
+      "required": 8,
+      "present": 0,
+      "missing": 8,
+      "items": [
+        {
+          "id": "ios-storekit-product-fetch",
+          "label": "ios-storekit-product-fetch",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-product-fetch.json",
+          "present": true,
+          "bytes": 867,
+          "ok": false,
+          "note": "real StoreKit sandbox/TestFlight review JSON; existing JSON is fail-closed or not ok=true"
+        },
+        {
+          "id": "ios-storekit-membership-purchase",
+          "label": "ios-storekit-membership-purchase",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-membership-purchase.json",
+          "present": true,
+          "bytes": 3037,
+          "ok": false,
+          "note": "real StoreKit sandbox/TestFlight review JSON; existing JSON is fail-closed or not ok=true"
+        },
+        {
+          "id": "ios-storekit-coin-pack-purchase",
+          "label": "ios-storekit-coin-pack-purchase",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-coin-pack-purchase.json",
+          "present": true,
+          "bytes": 1611,
+          "ok": false,
+          "note": "real StoreKit sandbox/TestFlight review JSON; existing JSON is fail-closed or not ok=true"
+        },
+        {
+          "id": "ios-storekit-starshop-purchase",
+          "label": "ios-storekit-starshop-purchase",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-starshop-purchase.json",
+          "present": true,
+          "bytes": 1656,
+          "ok": false,
+          "note": "real StoreKit sandbox/TestFlight review JSON; existing JSON is fail-closed or not ok=true"
+        },
+        {
+          "id": "ios-storekit-rename-card-purchase",
+          "label": "ios-storekit-rename-card-purchase",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-rename-card-purchase.json",
+          "present": true,
+          "bytes": 1652,
+          "ok": false,
+          "note": "real StoreKit sandbox/TestFlight review JSON; existing JSON is fail-closed or not ok=true"
+        },
+        {
+          "id": "ios-storekit-restore-purchase",
+          "label": "ios-storekit-restore-purchase",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-restore-purchase.json",
+          "present": true,
+          "bytes": 688,
+          "ok": false,
+          "note": "real StoreKit sandbox/TestFlight review JSON; existing JSON is fail-closed or not ok=true"
+        },
+        {
+          "id": "ios-storekit-backend-verification",
+          "label": "ios-storekit-backend-verification",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-backend-verification.json",
+          "present": true,
+          "bytes": 1667,
+          "ok": false,
+          "note": "real StoreKit sandbox/TestFlight review JSON; existing JSON is fail-closed or not ok=true"
+        },
+        {
+          "id": "ios-storekit-launch-readiness",
+          "label": "ios-storekit-launch-readiness",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-launch-readiness.json",
+          "present": true,
+          "bytes": 4072,
+          "ok": false,
+          "note": "real StoreKit sandbox/TestFlight review JSON; existing JSON is fail-closed or not ok=true"
+        }
+      ]
+    },
+    {
+      "id": "ios-native-animation",
+      "label": "Native Animation",
+      "required": 5,
+      "present": 0,
+      "missing": 5,
+      "items": [
+        {
+          "id": "ios-animation-movement",
+          "label": "ios-animation-movement",
+          "expected": "docs/prelaunch/ios-animation-review-2026-07-10/ios-animation-movement{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "matches": [],
+          "note": "real native screenshot or video"
+        },
+        {
+          "id": "ios-animation-capture",
+          "label": "ios-animation-capture",
+          "expected": "docs/prelaunch/ios-animation-review-2026-07-10/ios-animation-capture{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "matches": [],
+          "note": "real native screenshot or video"
+        },
+        {
+          "id": "ios-animation-battle",
+          "label": "ios-animation-battle",
+          "expected": "docs/prelaunch/ios-animation-review-2026-07-10/ios-animation-battle{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "matches": [],
+          "note": "real native screenshot or video"
+        },
+        {
+          "id": "ios-animation-gacha",
+          "label": "ios-animation-gacha",
+          "expected": "docs/prelaunch/ios-animation-review-2026-07-10/ios-animation-gacha{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "bytes": 0,
+          "ok": false,
+          "matches": [],
+          "note": "real native screenshot or video"
+        },
+        {
+          "id": "ios-animation-visual-quality",
+          "label": "ios-animation-visual-quality",
+          "expected": "docs/prelaunch/ios-animation-review-2026-07-10/ios-animation-visual-quality.json",
+          "present": true,
+          "bytes": 2685,
+          "ok": false,
+          "note": "passing native animation visual-quality JSON; existing JSON is fail-closed or not ok=true"
+        }
+      ]
+    }
+  ],
+  "commands": {
+    "nativeUiCapture": "npm run ios:native-ui-capture-pack -- \\\n  --operator \"NG\" \\\n  --device \"Pending Xcode 26 iPhone and iPad simulators\" \\\n  --ipad-device \"iPad Pro 13-inch (M4)\" \\\n  --backend-url https://qwish.example.com \\\n  --output-dir docs/prelaunch \\\n  --json",
+    "storekitReview": "npm run ios:storekit-review-pack -- \\\n  --operator \"NG\" \\\n  --device \"Pending Xcode 26 iPhone and iPad simulators\" \\\n  --backend-url https://qwish.example.com \\\n  --review-dir docs/prelaunch/ios-storekit-review-2026-07-10 \\\n  --output-dir docs/prelaunch \\\n  --json",
+    "animationReview": "npm run ios:animation-review-pack -- \\\n  --operator \"NG\" \\\n  --device \"Pending Xcode 26 iPhone and iPad simulators\" \\\n  --backend-url https://qwish.example.com \\\n  --renderer \"SwiftUI Canvas\" \\\n  --review-dir docs/prelaunch/ios-animation-review-2026-07-10 \\\n  --output-dir docs/prelaunch \\\n  --json",
+    "evidence": "npm run ios:native-ui-evidence -- \\\n  --operator \"NG\" \\\n  --device \"Pending Xcode 26 iPhone and iPad simulators\" \\\n  --base-url https://qwish.example.com \\\n  --screenshots-dir docs/prelaunch/ios-native-ui-screenshots-2026-07-10 \\\n  --operator-checklist docs/prelaunch/ios-native-ui-operator-checklist-2026-07-10.md \\\n  --report docs/prelaunch/ios-native-ui-evidence-2026-07-10.json \\\n  --json\n\nnpm run ios:storekit-evidence -- \\\n  --operator \"NG\" \\\n  --device \"Pending Xcode 26 iPhone and iPad simulators\" \\\n  --backend-url https://qwish.example.com \\\n  --review-dir docs/prelaunch/ios-storekit-review-2026-07-10 \\\n  --operator-checklist docs/prelaunch/ios-storekit-operator-checklist-2026-07-10.md \\\n  --report docs/prelaunch/ios-storekit-evidence-2026-07-10.json \\\n  --json\n\nnpm run ios:animation-evidence -- \\\n  --operator \"NG\" \\\n  --device \"Pending Xcode 26 iPhone and iPad simulators\" \\\n  --renderer \"SwiftUI Canvas\" \\\n  --review-dir docs/prelaunch/ios-animation-review-2026-07-10 \\\n  --operator-checklist docs/prelaunch/ios-animation-operator-checklist-2026-07-10.md \\\n  --report docs/prelaunch/ios-animation-evidence-2026-07-10.json \\\n  --json",
+    "gate": "npm run ios:gate -- --json"
+  }
+}

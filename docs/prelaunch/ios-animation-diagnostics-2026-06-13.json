@@ -1,0 +1,137 @@
+{
+  "ok": false,
+  "status": "blocked",
+  "checkedAt": "2026-06-13T10:47:56.934Z",
+  "reviewManifest": {
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Animation/QwishAnimationReviewManifest.json",
+    "exists": true,
+    "ok": true,
+    "bundleIdentifier": "com.qwish.petparadise",
+    "renderer": "SwiftUI Canvas",
+    "requiresSpriteSheet": true,
+    "requiresZeroGif": true,
+    "renderQualityContract": {
+      "minFramePaddingPixels": 2,
+      "maxSpritePointSize": 112,
+      "maxSpriteScale": 1.12,
+      "sourceRectPixelSnapping": true,
+      "nearestNeighborInterpolation": true,
+      "canvasClearsEveryFrame": true,
+      "textureBleedGuard": true,
+      "reducedMotionRequired": true
+    },
+    "renderQualityErrors": [],
+    "requiredReviewFiles": [
+      "ios-animation-movement",
+      "ios-animation-capture",
+      "ios-animation-battle",
+      "ios-animation-gacha"
+    ],
+    "missingReviewKeys": [],
+    "missingFiles": []
+  },
+  "source": {
+    "spriteSheet": true,
+    "noGifInBundle": true,
+    "wiredInUi": true,
+    "nativeAssetQualityOk": true,
+    "nativeAssetQualityErrors": [],
+    "renderer": "SwiftUI Canvas",
+    "device": "iPhone simulator/device",
+    "reviewManifestOk": true,
+    "gifFiles": [],
+    "errors": [
+      "QwishAnimationSmoke did not pass: QwishAnimationSmoke was skipped",
+      "missing visual review files: movement, capture, battle, gacha",
+      "visual quality attestation failed: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true; visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact"
+    ]
+  },
+  "reviewValidation": {
+    "ok": false,
+    "valid": 0,
+    "total": 4,
+    "missing": [
+      "ios-animation-movement",
+      "ios-animation-capture",
+      "ios-animation-battle",
+      "ios-animation-gacha"
+    ],
+    "invalidReviewFiles": []
+  },
+  "readiness": {
+    "ok": false,
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-13/ios-animation-visual-quality.json",
+    "present": true,
+    "errors": [
+      "visual quality attestation ok must be true",
+      "visual quality reviewedAt must be an ISO timestamp",
+      "visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true",
+      "visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation",
+      "visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun",
+      "visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact"
+    ]
+  },
+  "reviews": {
+    "directory": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-13",
+    "directoryExists": true,
+    "required": [
+      "ios-animation-movement",
+      "ios-animation-capture",
+      "ios-animation-battle",
+      "ios-animation-gacha"
+    ],
+    "missing": [
+      "ios-animation-movement",
+      "ios-animation-capture",
+      "ios-animation-battle",
+      "ios-animation-gacha"
+    ],
+    "items": [
+      {
+        "baseName": "ios-animation-movement",
+        "expectedMp4": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-13/ios-animation-movement.mp4",
+        "file": null,
+        "exists": false
+      },
+      {
+        "baseName": "ios-animation-capture",
+        "expectedMp4": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-13/ios-animation-capture.mp4",
+        "file": null,
+        "exists": false
+      },
+      {
+        "baseName": "ios-animation-battle",
+        "expectedMp4": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-13/ios-animation-battle.mp4",
+        "file": null,
+        "exists": false
+      },
+      {
+        "baseName": "ios-animation-gacha",
+        "expectedMp4": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-13/ios-animation-gacha.mp4",
+        "file": null,
+        "exists": false
+      }
+    ]
+  },
+  "animationEvidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-evidence-2026-06-13.json",
+  "animationEvidenceErrors": [
+    "missing visual review files: movement, capture, battle, gacha",
+    "visual quality attestation failed: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true; visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact"
+  ],
+  "recommendations": [
+    "Create missing native animation visual review files in docs/prelaunch/ios-animation-review-2026-06-13: ios-animation-movement, ios-animation-capture, ios-animation-battle, ios-animation-gacha",
+    "Fix ios-animation-visual-quality.json: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true; visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact",
+    "Latest animation evidence errors: missing visual review files: movement, capture, battle, gacha; visual quality attestation failed: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true; visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact",
+    "After native visual review files are saved, rerun ios:animation-evidence and then ios:gate."
+  ],
+  "nextCommand": [
+    "npm run ios:animation-evidence -- \\",
+    "  --operator \"NG\" \\",
+    "  --device \"iPhone simulator or real iPhone\" \\",
+    "  --renderer \"SwiftUI Canvas\" \\",
+    "  --review-dir docs/prelaunch/ios-animation-review-YYYY-MM-DD \\",
+    "  --operator-checklist docs/prelaunch/ios-animation-operator-checklist-YYYY-MM-DD.md \\",
+    "  --report docs/prelaunch/ios-animation-evidence-YYYY-MM-DD.json \\",
+    "  --json"
+  ]
+}

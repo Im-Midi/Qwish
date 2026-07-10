@@ -1,0 +1,175 @@
+{
+  "ok": true,
+  "status": "ready-for-manual-artifact-capture",
+  "createdAt": "2026-06-13T12:08:47.013Z",
+  "reportFile": "docs/prelaunch/manual-e2e-artifact-pack-2026-06-13.json",
+  "markdownFile": "docs/prelaunch/manual-e2e-artifact-pack-2026-06-13.md",
+  "captureShell": "docs/prelaunch/manual-e2e-artifact-capture-2026-06-13.sh",
+  "readinessBindingHelper": "docs/prelaunch/manual-e2e-bind-readiness-2026-06-13.mjs",
+  "artifactGuide": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/manual-e2e-artifact-guide.md",
+  "artifactDir": "docs/prelaunch/manual-e2e-artifacts-2026-06-13",
+  "launchReadinessFile": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/manual-e2e-launch-readiness.json",
+  "sessionManifest": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/manual-e2e-run-session.json",
+  "notLaunchEvidence": true,
+  "replacesManualEvidence": false,
+  "replacesManualSignoff": false,
+  "requiresHumanRun": true,
+  "requiresLaunchReadiness": true,
+  "operator": "Codex",
+  "url": "https://metal-ways-hunt.loca.lt",
+  "urlOk": true,
+  "browser": "Chrome / MacBook Air",
+  "dateLabel": "2026-06-13",
+  "artifactManifest": {
+    "ok": true,
+    "file": "docs/E2E_ARTIFACT_MANIFEST.json",
+    "requiredCases": 15,
+    "requiredExtensions": [
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".mp4",
+      ".mov"
+    ],
+    "errors": []
+  },
+  "requiredArtifacts": [
+    {
+      "id": "E2E-PP-HP-01",
+      "title": "新用户注册直接进首页（不绑定）",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-01.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-02",
+      "title": "onboardingPrimary 开新手球",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-02.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-03",
+      "title": "学习训练 10 题 → 升级",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-03.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-04",
+      "title": "答错题 → 错题本复习",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-04.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-05",
+      "title": "学习副本\"语文书院\"自动滚动 + 通关",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-05.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-06",
+      "title": "野外初心草地 → PK 赢 → 捕捉",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-06.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-07",
+      "title": "古代遗迹 → 寻找已进化 → 失败 → 剩余次数",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-07.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-08",
+      "title": "失败 3 次 → 三按钮全锁",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-08.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-09",
+      "title": "仓库切换 active → 学习用新 active",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-09.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-10",
+      "title": "sidebar 改用户名 + 重名 409",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-10.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-11",
+      "title": "图鉴 438 原创精灵 + 18 type 分组",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-11.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-12",
+      "title": "每日签到 + 连胜阶梯",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-12.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-13",
+      "title": "周末双倍 banner",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-13.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-14",
+      "title": "view 切换保持 PC 布局",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-14.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    },
+    {
+      "id": "E2E-PP-HP-15",
+      "title": "注销 → 重登 → state 恢复",
+      "expected": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-15.png",
+      "present": false,
+      "note": "required real human-run screenshot"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "docs/prelaunch/manual-e2e-artifact-capture-2026-06-13.sh",
+      "written": true,
+      "preserved": false,
+      "generated": true
+    },
+    {
+      "file": "docs/prelaunch/manual-e2e-bind-readiness-2026-06-13.mjs",
+      "written": true,
+      "preserved": false,
+      "generated": true
+    },
+    {
+      "file": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/manual-e2e-artifact-guide.md",
+      "written": false,
+      "preserved": true
+    },
+    {
+      "file": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/manual-e2e-launch-readiness.json",
+      "written": false,
+      "preserved": true
+    }
+  ],
+  "nextCommands": [
+    "bash docs/prelaunch/manual-e2e-artifact-capture-2026-06-13.sh",
+    "node docs/prelaunch/manual-e2e-bind-readiness-2026-06-13.mjs",
+    "npm run prelaunch:manual-e2e-candidate-artifacts -- --url https://metal-ways-hunt.loca.lt --timeout-ms 60000 --artifact-dir docs/prelaunch/manual-e2e-artifacts-2026-06-13 --report docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-13.json --json",
+    "npm run prelaunch:manual-e2e-evidence -- --operator \"Codex\" --url https://metal-ways-hunt.loca.lt --browser \"Chrome / MacBook Air\" --operator-checklist docs/prelaunch/manual-e2e-operator-checklist-2026-06-13.md --all-pass --animation-reviewed --rewards-reviewed --feel-reviewed --artifact-dir docs/prelaunch/manual-e2e-artifacts-2026-06-13 --require-artifacts --notes \"artifacts: docs/prelaunch/manual-e2e-artifacts-2026-06-13/; launch readiness: manual-e2e-launch-readiness.json\" --report docs/prelaunch/manual-e2e-evidence-2026-06-13.json --json",
+    "npm run launch:gate -- --json"
+  ],
+  "errors": []
+}

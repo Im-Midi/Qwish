@@ -1,0 +1,126 @@
+{
+  "ok": false,
+  "status": "blocked",
+  "checkedAt": "2026-06-13T14:29:09.227Z",
+  "screenshotDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-06-13",
+  "screenshots": {
+    "iphone": {
+      "ok": true,
+      "valid": 5,
+      "total": 5,
+      "invalid": [],
+      "missing": []
+    },
+    "ipad": {
+      "ok": true,
+      "valid": 5,
+      "total": 5,
+      "invalid": [],
+      "missing": []
+    },
+    "contentUnique": true,
+    "duplicates": []
+  },
+  "assets": {
+    "icon1024": true,
+    "launchScreen": true,
+    "nativeAssetCatalog": true,
+    "nativeAssetCatalogErrors": []
+  },
+  "compliance": {
+    "privacyLabels": true,
+    "reviewNotes": false,
+    "reviewerBackend": {
+      "ok": false,
+      "url": "https://metal-ways-hunt.loca.lt",
+      "hostname": "metal-ways-hunt.loca.lt",
+      "https": true,
+      "temporaryTunnel": true,
+      "privateOrReserved": false,
+      "error": "temporary tunnel backends are rehearsal-only"
+    },
+    "accountDeletion": true,
+    "minorProtection": true
+  },
+  "readiness": {
+    "ok": false,
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-review-2026-06-13/ios-app-store-submission-readiness.json",
+    "present": true,
+    "errors": [
+      "submission readiness ok must be true",
+      "submission readiness template must be filled by a human",
+      "submission readiness reviewedAt must be an ISO timestamp",
+      "submissionRun.submissionRunSessionId must be a real stable id",
+      "submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS",
+      "submissionRun.appBuild must be the reviewed native build",
+      "submissionRun.appCommit must be a git commit hash",
+      "submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes",
+      "submissionRun.startedAt must be an ISO timestamp",
+      "submissionRun.completedAt must be an ISO timestamp",
+      "submissionRun.appStoreConnectDraftConfirmed must be true",
+      "submissionRun.screenshotsFromSameBuildConfirmed must be true",
+      "submissionRun.reviewNotesMatchBackendConfirmed must be true",
+      "submissionRun.privacyLabelsReviewedForThisSubmission must be true",
+      "screenshotReviews.1.reviewed must be true",
+      "screenshotReviews.1.operatorNote must describe the reviewed screenshot",
+      "screenshotReviews.1.sha256 must match qwish-screenshot-1.png",
+      "screenshotReviews.2.reviewed must be true",
+      "screenshotReviews.2.operatorNote must describe the reviewed screenshot",
+      "screenshotReviews.2.sha256 must match qwish-screenshot-2.png",
+      "screenshotReviews.3.reviewed must be true",
+      "screenshotReviews.3.operatorNote must describe the reviewed screenshot",
+      "screenshotReviews.3.sha256 must match qwish-screenshot-3.png",
+      "screenshotReviews.4.reviewed must be true",
+      "screenshotReviews.4.operatorNote must describe the reviewed screenshot",
+      "screenshotReviews.4.sha256 must match qwish-screenshot-4.png",
+      "screenshotReviews.5.reviewed must be true",
+      "screenshotReviews.5.operatorNote must describe the reviewed screenshot",
+      "screenshotReviews.5.sha256 must match qwish-screenshot-5.png",
+      "ipadScreenshotReviews.1.reviewed must be true",
+      "ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot",
+      "ipadScreenshotReviews.1.sha256 must match qwish-ipad-screenshot-1.png",
+      "ipadScreenshotReviews.2.reviewed must be true",
+      "ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot",
+      "ipadScreenshotReviews.2.sha256 must match qwish-ipad-screenshot-2.png",
+      "ipadScreenshotReviews.3.reviewed must be true",
+      "ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot",
+      "ipadScreenshotReviews.3.sha256 must match qwish-ipad-screenshot-3.png",
+      "ipadScreenshotReviews.4.reviewed must be true",
+      "ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot",
+      "ipadScreenshotReviews.4.sha256 must match qwish-ipad-screenshot-4.png",
+      "ipadScreenshotReviews.5.reviewed must be true",
+      "ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot",
+      "ipadScreenshotReviews.5.sha256 must match qwish-ipad-screenshot-5.png"
+    ]
+  },
+  "appStoreEvidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-evidence-2026-06-13.json",
+  "appStoreEvidenceErrors": [
+    "temporary tunnel backends are rehearsal-only",
+    "Review Notes evidence is incomplete",
+    "App Store submission readiness is incomplete: submission readiness ok must be true; submission readiness template must be filled by a human; submission readiness reviewedAt must be an ISO timestamp; submissionRun.submissionRunSessionId must be a real stable id; submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS; submissionRun.appBuild must be the reviewed native build; submissionRun.appCommit must be a git commit hash; submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes; submissionRun.startedAt must be an ISO timestamp; submissionRun.completedAt must be an ISO timestamp; submissionRun.appStoreConnectDraftConfirmed must be true; submissionRun.screenshotsFromSameBuildConfirmed must be true; submissionRun.reviewNotesMatchBackendConfirmed must be true; submissionRun.privacyLabelsReviewedForThisSubmission must be true; screenshotReviews.1.reviewed must be true; screenshotReviews.1.operatorNote must describe the reviewed screenshot; screenshotReviews.1.sha256 must match qwish-screenshot-1.png; screenshotReviews.2.reviewed must be true; screenshotReviews.2.operatorNote must describe the reviewed screenshot; screenshotReviews.2.sha256 must match qwish-screenshot-2.png; screenshotReviews.3.reviewed must be true; screenshotReviews.3.operatorNote must describe the reviewed screenshot; screenshotReviews.3.sha256 must match qwish-screenshot-3.png; screenshotReviews.4.reviewed must be true; screenshotReviews.4.operatorNote must describe the reviewed screenshot; screenshotReviews.4.sha256 must match qwish-screenshot-4.png; screenshotReviews.5.reviewed must be true; screenshotReviews.5.operatorNote must describe the reviewed screenshot; screenshotReviews.5.sha256 must match qwish-screenshot-5.png; ipadScreenshotReviews.1.reviewed must be true; ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.1.sha256 must match qwish-ipad-screenshot-1.png; ipadScreenshotReviews.2.reviewed must be true; ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.2.sha256 must match qwish-ipad-screenshot-2.png; ipadScreenshotReviews.3.reviewed must be true; ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.3.sha256 must match qwish-ipad-screenshot-3.png; ipadScreenshotReviews.4.reviewed must be true; ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.4.sha256 must match qwish-ipad-screenshot-4.png; ipadScreenshotReviews.5.reviewed must be true; ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.5.sha256 must match qwish-ipad-screenshot-5.png"
+  ],
+  "sourceErrors": [
+    "temporary tunnel backends are rehearsal-only",
+    "Review Notes evidence is incomplete",
+    "App Store submission readiness is incomplete: submission readiness ok must be true; submission readiness template must be filled by a human; submission readiness reviewedAt must be an ISO timestamp; submissionRun.submissionRunSessionId must be a real stable id; submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS; submissionRun.appBuild must be the reviewed native build; submissionRun.appCommit must be a git commit hash; submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes; submissionRun.startedAt must be an ISO timestamp; submissionRun.completedAt must be an ISO timestamp; submissionRun.appStoreConnectDraftConfirmed must be true; submissionRun.screenshotsFromSameBuildConfirmed must be true; submissionRun.reviewNotesMatchBackendConfirmed must be true; submissionRun.privacyLabelsReviewedForThisSubmission must be true; screenshotReviews.1.reviewed must be true; screenshotReviews.1.operatorNote must describe the reviewed screenshot; screenshotReviews.1.sha256 must match qwish-screenshot-1.png; screenshotReviews.2.reviewed must be true; screenshotReviews.2.operatorNote must describe the reviewed screenshot; screenshotReviews.2.sha256 must match qwish-screenshot-2.png; screenshotReviews.3.reviewed must be true; screenshotReviews.3.operatorNote must describe the reviewed screenshot; screenshotReviews.3.sha256 must match qwish-screenshot-3.png; screenshotReviews.4.reviewed must be true; screenshotReviews.4.operatorNote must describe the reviewed screenshot; screenshotReviews.4.sha256 must match qwish-screenshot-4.png; screenshotReviews.5.reviewed must be true; screenshotReviews.5.operatorNote must describe the reviewed screenshot; screenshotReviews.5.sha256 must match qwish-screenshot-5.png; ipadScreenshotReviews.1.reviewed must be true; ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.1.sha256 must match qwish-ipad-screenshot-1.png; ipadScreenshotReviews.2.reviewed must be true; ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.2.sha256 must match qwish-ipad-screenshot-2.png; ipadScreenshotReviews.3.reviewed must be true; ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.3.sha256 must match qwish-ipad-screenshot-3.png; ipadScreenshotReviews.4.reviewed must be true; ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.4.sha256 must match qwish-ipad-screenshot-4.png; ipadScreenshotReviews.5.reviewed must be true; ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.5.sha256 must match qwish-ipad-screenshot-5.png"
+  ],
+  "recommendations": [
+    "Update App Store Review Notes so the final public HTTPS backend, test account, and StoreKit reviewer notes match this submission.",
+    "Fill ios-app-store-submission-readiness.json after human App Store Connect review, including same-run backend, build, commit, timestamps, confirmations, and screenshot sha256 bindings.",
+    "Use a final public HTTPS reviewer backend; localhost, example domains, and temporary tunnels remain rehearsal-only.",
+    "Latest App Store evidence errors: temporary tunnel backends are rehearsal-only; Review Notes evidence is incomplete; App Store submission readiness is incomplete: submission readiness ok must be true; submission readiness template must be filled by a human; submission readiness reviewedAt must be an ISO timestamp; submissionRun.submissionRunSessionId must be a real stable id; submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS; submissionRun.appBuild must be the reviewed native build; submissionRun.appCommit must be a git commit hash; submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes; submissionRun.startedAt must be an ISO timestamp; submissionRun.completedAt must be an ISO timestamp; submissionRun.appStoreConnectDraftConfirmed must be true; submissionRun.screenshotsFromSameBuildConfirmed must be true; submissionRun.reviewNotesMatchBackendConfirmed must be true; submissionRun.privacyLabelsReviewedForThisSubmission must be true; screenshotReviews.1.reviewed must be true; screenshotReviews.1.operatorNote must describe the reviewed screenshot; screenshotReviews.1.sha256 must match qwish-screenshot-1.png; screenshotReviews.2.reviewed must be true; screenshotReviews.2.operatorNote must describe the reviewed screenshot; screenshotReviews.2.sha256 must match qwish-screenshot-2.png; screenshotReviews.3.reviewed must be true; screenshotReviews.3.operatorNote must describe the reviewed screenshot; screenshotReviews.3.sha256 must match qwish-screenshot-3.png; screenshotReviews.4.reviewed must be true; screenshotReviews.4.operatorNote must describe the reviewed screenshot; screenshotReviews.4.sha256 must match qwish-screenshot-4.png; screenshotReviews.5.reviewed must be true; screenshotReviews.5.operatorNote must describe the reviewed screenshot; screenshotReviews.5.sha256 must match qwish-screenshot-5.png; ipadScreenshotReviews.1.reviewed must be true; ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.1.sha256 must match qwish-ipad-screenshot-1.png; ipadScreenshotReviews.2.reviewed must be true; ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.2.sha256 must match qwish-ipad-screenshot-2.png; ipadScreenshotReviews.3.reviewed must be true; ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.3.sha256 must match qwish-ipad-screenshot-3.png; ipadScreenshotReviews.4.reviewed must be true; ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.4.sha256 must match qwish-ipad-screenshot-4.png; ipadScreenshotReviews.5.reviewed must be true; ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.5.sha256 must match qwish-ipad-screenshot-5.png",
+    "After final App Store materials are saved, rerun ios:app-store-evidence and then ios:gate."
+  ],
+  "nextCommand": [
+    "npm run ios:app-store-evidence -- \\",
+    "  --operator \"NG\" \\",
+    "  --backend-url https://metal-ways-hunt.loca.lt \\",
+    "  --test-account \"<review test account>\" \\",
+    "  --iap-notes \"<StoreKit sandbox notes>\" \\",
+    "  --submission-readiness docs/prelaunch/ios-app-store-review-2026-06-13/ios-app-store-submission-readiness.json \\",
+    "  --screenshot-dir docs/prelaunch/ios-app-store-screenshots-2026-06-13 \\",
+    "  --operator-checklist docs/prelaunch/ios-app-store-operator-checklist-YYYY-MM-DD.md \\",
+    "  --report docs/prelaunch/ios-app-store-evidence-YYYY-MM-DD.json \\",
+    "  --json"
+  ]
+}

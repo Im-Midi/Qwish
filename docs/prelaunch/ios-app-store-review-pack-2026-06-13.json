@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "status": "app-store-review-pack-ready",
+  "createdAt": "2026-06-13T13:46:00.687Z",
+  "notLaunchEvidence": true,
+  "replacesAppStoreEvidence": false,
+  "failClosed": true,
+  "force": false,
+  "operator": "Codex",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "testAccountProvided": true,
+  "iapNotesProvided": true,
+  "dateLabel": "2026-06-13",
+  "outputDir": "docs/prelaunch",
+  "screenshotDir": "docs/prelaunch/ios-app-store-screenshots-2026-06-13",
+  "reviewDir": "docs/prelaunch/ios-app-store-review-2026-06-13",
+  "operatorChecklist": "docs/prelaunch/ios-app-store-operator-checklist-2026-06-13.md",
+  "submissionReadiness": "docs/prelaunch/ios-app-store-review-2026-06-13/ios-app-store-submission-readiness.json",
+  "submissionSession": "docs/prelaunch/ios-app-store-review-2026-06-13/ios-app-store-submission-session.json",
+  "screenshotHelper": "docs/prelaunch/ios-app-store-screenshot-capture-2026-06-13.sh",
+  "bindReadinessHelper": "docs/prelaunch/ios-app-store-bind-readiness-2026-06-13.mjs",
+  "markdownFile": "docs/prelaunch/ios-app-store-review-pack-2026-06-13.md",
+  "jsonReport": "docs/prelaunch/ios-app-store-review-pack-2026-06-13.json",
+  "writeResults": [
+    {
+      "file": "docs/prelaunch/ios-app-store-review-2026-06-13/ios-app-store-submission-readiness.json",
+      "written": false,
+      "preserved": true
+    },
+    {
+      "file": "docs/prelaunch/ios-app-store-screenshot-capture-2026-06-13.sh",
+      "written": true,
+      "preserved": false,
+      "generated": true
+    },
+    {
+      "file": "docs/prelaunch/ios-app-store-bind-readiness-2026-06-13.mjs",
+      "written": true,
+      "preserved": false,
+      "generated": true
+    },
+    {
+      "file": "docs/prelaunch/ios-app-store-review-pack-2026-06-13.md",
+      "written": true,
+      "preserved": false,
+      "generated": true
+    }
+  ],
+  "requiredScreenshots": {
+    "iphone": [
+      "qwish-screenshot-1.png",
+      "qwish-screenshot-2.png",
+      "qwish-screenshot-3.png",
+      "qwish-screenshot-4.png",
+      "qwish-screenshot-5.png"
+    ],
+    "ipad": [
+      "qwish-ipad-screenshot-1.png",
+      "qwish-ipad-screenshot-2.png",
+      "qwish-ipad-screenshot-3.png",
+      "qwish-ipad-screenshot-4.png",
+      "qwish-ipad-screenshot-5.png"
+    ]
+  },
+  "nextCommands": [
+    "bash docs/prelaunch/ios-app-store-screenshot-capture-2026-06-13.sh",
+    "node docs/prelaunch/ios-app-store-bind-readiness-2026-06-13.mjs",
+    "npm run ios:app-store-evidence -- --operator \"Codex\" --backend-url \"https://metal-ways-hunt.loca.lt\" --test-account \"App Store reviewer account note pending final ASC entry\" --iap-notes \"StoreKit sandbox products configured; TestFlight/sandbox evidence still required\" --submission-readiness docs/prelaunch/ios-app-store-review-2026-06-13/ios-app-store-submission-readiness.json --screenshot-dir docs/prelaunch/ios-app-store-screenshots-2026-06-13 --operator-checklist docs/prelaunch/ios-app-store-operator-checklist-2026-06-13.md --report docs/prelaunch/ios-app-store-evidence-2026-06-13.json --json"
+  ]
+}

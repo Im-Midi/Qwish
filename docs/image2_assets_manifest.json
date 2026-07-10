@@ -1,0 +1,939 @@
+{
+  "sourceDoc": "docs/IMAGE2_ASSETS_REQUEST_v1.md",
+  "generatedAt": "2026-05-23",
+  "root": "D:\\pet-paradise\\pet-paradise\\New_pet",
+  "style": "original 16-bit chibi pixel art; no reuse of existing SVG visual designs",
+  "assets": {
+    "creatures": [
+      "creatures/1.png",
+      "creatures/2.png",
+      "creatures/3.png",
+      "creatures/4.png",
+      "creatures/5.png",
+      "creatures/6.png",
+      "creatures/7.png",
+      "creatures/8.png",
+      "creatures/9.png",
+      "creatures/10.png",
+      "creatures/11.png",
+      "creatures/12.png",
+      "creatures/13.png",
+      "creatures/14.png",
+      "creatures/15.png",
+      "creatures/16.png",
+      "creatures/17.png",
+      "creatures/18.png",
+      "creatures/19.png",
+      "creatures/20.png",
+      "creatures/21.png",
+      "creatures/22.png",
+      "creatures/23.png",
+      "creatures/24.png",
+      "creatures/25.png",
+      "creatures/26.png",
+      "creatures/27.png",
+      "creatures/28.png",
+      "creatures/29.png",
+      "creatures/30.png",
+      "creatures/31.png",
+      "creatures/32.png",
+      "creatures/33.png",
+      "creatures/34.png",
+      "creatures/35.png",
+      "creatures/36.png",
+      "creatures/37.png",
+      "creatures/38.png",
+      "creatures/39.png",
+      "creatures/40.png",
+      "creatures/41.png",
+      "creatures/42.png",
+      "creatures/43.png",
+      "creatures/44.png",
+      "creatures/45.png",
+      "creatures/46.png",
+      "creatures/47.png",
+      "creatures/48.png",
+      "creatures/49.png",
+      "creatures/50.png",
+      "creatures/51.png",
+      "creatures/52.png",
+      "creatures/53.png",
+      "creatures/54.png",
+      "creatures/55.png",
+      "creatures/56.png",
+      "creatures/57.png",
+      "creatures/58.png",
+      "creatures/59.png",
+      "creatures/60.png",
+      "creatures/61.png",
+      "creatures/62.png",
+      "creatures/63.png",
+      "creatures/64.png",
+      "creatures/65.png",
+      "creatures/66.png",
+      "creatures/67.png",
+      "creatures/68.png",
+      "creatures/69.png",
+      "creatures/70.png",
+      "creatures/71.png",
+      "creatures/72.png",
+      "creatures/73.png",
+      "creatures/74.png",
+      "creatures/75.png",
+      "creatures/76.png",
+      "creatures/77.png",
+      "creatures/78.png",
+      "creatures/79.png",
+      "creatures/80.png",
+      "creatures/81.png",
+      "creatures/82.png",
+      "creatures/83.png",
+      "creatures/84.png",
+      "creatures/85.png",
+      "creatures/86.png",
+      "creatures/87.png",
+      "creatures/88.png",
+      "creatures/89.png",
+      "creatures/90.png",
+      "creatures/91.png",
+      "creatures/92.png",
+      "creatures/93.png",
+      "creatures/94.png",
+      "creatures/95.png",
+      "creatures/96.png",
+      "creatures/97.png",
+      "creatures/98.png",
+      "creatures/99.png",
+      "creatures/100.png",
+      "creatures/101.png",
+      "creatures/102.png",
+      "creatures/103.png",
+      "creatures/104.png",
+      "creatures/105.png",
+      "creatures/106.png",
+      "creatures/107.png",
+      "creatures/108.png",
+      "creatures/109.png",
+      "creatures/110.png",
+      "creatures/111.png",
+      "creatures/112.png",
+      "creatures/113.png",
+      "creatures/114.png",
+      "creatures/115.png",
+      "creatures/116.png",
+      "creatures/117.png",
+      "creatures/118.png",
+      "creatures/119.png",
+      "creatures/120.png"
+    ],
+    "avatars": [
+      "avatars/1.png",
+      "avatars/2.png",
+      "avatars/3.png",
+      "avatars/4.png",
+      "avatars/5.png",
+      "avatars/6.png",
+      "avatars/7.png",
+      "avatars/8.png",
+      "avatars/9.png",
+      "avatars/10.png",
+      "avatars/11.png",
+      "avatars/12.png",
+      "avatars/13.png",
+      "avatars/14.png",
+      "avatars/15.png",
+      "avatars/16.png",
+      "avatars/17.png",
+      "avatars/18.png",
+      "avatars/19.png",
+      "avatars/20.png"
+    ],
+    "ui": [
+      "ui/shop_logo.png",
+      "ui/coin_icon.png",
+      "ui/onboarding_welcome.png",
+      "ui/evolution_frame.png",
+      "ui/rarity_glow_1.png",
+      "ui/rarity_glow_2.png",
+      "ui/rarity_glow_3.png",
+      "ui/rarity_glow_4.png",
+      "ui/rarity_glow_5.png",
+      "ui/rarity_glow_6.png",
+      "ui/rarity_glow_7.png",
+      "ui/rarity_glow_8.png",
+      "ui/rarity_glow_9.png",
+      "ui/rarity_glow_10.png",
+      "ui/rarity_glow_11.png"
+    ]
+  },
+  "notes": [
+    "Creatures 1-120 are based on Qwish pet PNG assets under G:/Qwish-202605092151/assets/pets/individual.",
+    "Creatures 101-120 are curated color/accent variants because the Qwish source set has fewer than 120 nonblank pets.",
+    "Existing avatars and UI assets were left in place.",
+    "Every creature is exported as a 96x96 RGBA PNG with transparent background."
+  ],
+  "creatureSource": "G:/Qwish-202605092151/assets/pets/individual",
+  "creatureMapping": [
+    {
+      "id": 1,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_054_generated_pet_054.png",
+      "variant": "grass",
+      "role": "requirement_mapping"
+    },
+    {
+      "id": 2,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_006_phoenix_chick.png",
+      "variant": "none",
+      "role": "requirement_mapping"
+    },
+    {
+      "id": 3,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_034_generated_pet_034.png",
+      "variant": "none",
+      "role": "requirement_mapping"
+    },
+    {
+      "id": 4,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_019_generated_pet_019.png",
+      "variant": "electric",
+      "role": "requirement_mapping"
+    },
+    {
+      "id": 5,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_004_crystal_turtle.png",
+      "variant": "none",
+      "role": "requirement_mapping"
+    },
+    {
+      "id": 6,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_033_generated_pet_033.png",
+      "variant": "none",
+      "role": "requirement_mapping"
+    },
+    {
+      "id": 7,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_074_generated_pet_074.png",
+      "variant": "none",
+      "role": "requirement_mapping"
+    },
+    {
+      "id": 8,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_032_generated_pet_032.png",
+      "variant": "ice",
+      "role": "requirement_mapping"
+    },
+    {
+      "id": 9,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_005_mushroom_rabbit.png",
+      "variant": "none",
+      "role": "requirement_mapping"
+    },
+    {
+      "id": 10,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_035_generated_pet_035.png",
+      "variant": "none",
+      "role": "requirement_mapping"
+    },
+    {
+      "id": 11,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_001_baby_dragon.png",
+      "variant": "none",
+      "role": "qwish:pet_001:baby_dragon"
+    },
+    {
+      "id": 12,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_002_slime_cat.png",
+      "variant": "none",
+      "role": "qwish:pet_002:slime_cat"
+    },
+    {
+      "id": 13,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_003_cloud_fox.png",
+      "variant": "none",
+      "role": "qwish:pet_003:cloud_fox"
+    },
+    {
+      "id": 14,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_007_moon_owl.png",
+      "variant": "none",
+      "role": "qwish:pet_007:moon_owl"
+    },
+    {
+      "id": 15,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_008_cactus_puppy.png",
+      "variant": "none",
+      "role": "qwish:pet_008:cactus_puppy"
+    },
+    {
+      "id": 16,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_009_aquatic_axolotl.png",
+      "variant": "none",
+      "role": "qwish:pet_009:aquatic_axolotl"
+    },
+    {
+      "id": 17,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_010_robot_beetle.png",
+      "variant": "none",
+      "role": "qwish:pet_010:robot_beetle"
+    },
+    {
+      "id": 18,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_011_generated_pet_011.png",
+      "variant": "none",
+      "role": "qwish:pet_011:mini_unicorn"
+    },
+    {
+      "id": 19,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_012_generated_pet_012.png",
+      "variant": "none",
+      "role": "qwish:pet_012:star_hamster"
+    },
+    {
+      "id": 20,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_013_generated_pet_013.png",
+      "variant": "none",
+      "role": "qwish:pet_013:lava_frog"
+    },
+    {
+      "id": 21,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_014_generated_pet_014.png",
+      "variant": "none",
+      "role": "qwish:pet_014:snow_penguin"
+    },
+    {
+      "id": 22,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_015_generated_pet_015.png",
+      "variant": "none",
+      "role": "qwish:pet_015:leaf_deer"
+    },
+    {
+      "id": 23,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_016_generated_pet_016.png",
+      "variant": "none",
+      "role": "qwish:pet_016:candy_snail"
+    },
+    {
+      "id": 24,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_017_generated_pet_017.png",
+      "variant": "none",
+      "role": "qwish:pet_017:tiny_griffin"
+    },
+    {
+      "id": 25,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_018_generated_pet_018.png",
+      "variant": "none",
+      "role": "qwish:pet_018:bubble_seal"
+    },
+    {
+      "id": 26,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_020_generated_pet_020.png",
+      "variant": "none",
+      "role": "qwish:pet_020:gear_lizard"
+    },
+    {
+      "id": 27,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_021_generated_pet_021.png",
+      "variant": "none",
+      "role": "qwish:pet_021:lantern_sheep"
+    },
+    {
+      "id": 28,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_022_generated_pet_022.png",
+      "variant": "none",
+      "role": "qwish:pet_022:rainbow_crab"
+    },
+    {
+      "id": 29,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_023_generated_pet_023.png",
+      "variant": "none",
+      "role": "qwish:pet_023:tea_panda"
+    },
+    {
+      "id": 30,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_024_generated_pet_024.png",
+      "variant": "none",
+      "role": "qwish:pet_024:thunder_chick"
+    },
+    {
+      "id": 31,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_025_generated_pet_025.png",
+      "variant": "none",
+      "role": "qwish:pet_025:flower_hedgehog"
+    },
+    {
+      "id": 32,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_026_generated_pet_026.png",
+      "variant": "none",
+      "role": "qwish:pet_026:glass_fish"
+    },
+    {
+      "id": 33,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_027_generated_pet_027.png",
+      "variant": "none",
+      "role": "qwish:pet_027:sand_fox"
+    },
+    {
+      "id": 34,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_028_generated_pet_028.png",
+      "variant": "none",
+      "role": "qwish:pet_028:ink_bat"
+    },
+    {
+      "id": 35,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_029_generated_pet_029.png",
+      "variant": "none",
+      "role": "qwish:pet_029:coral_puppy"
+    },
+    {
+      "id": 36,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_030_generated_pet_030.png",
+      "variant": "none",
+      "role": "qwish:pet_030:bamboo_turtle"
+    },
+    {
+      "id": 37,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_031_generated_pet_031.png",
+      "variant": "none",
+      "role": "qwish:pet_031:comet_ferret"
+    },
+    {
+      "id": 38,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_036_generated_pet_036.png",
+      "variant": "none",
+      "role": "qwish:pet_036:cloud_sheep"
+    },
+    {
+      "id": 39,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_037_generated_pet_037.png",
+      "variant": "none",
+      "role": "qwish:pet_037:ruby_gecko"
+    },
+    {
+      "id": 40,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_038_generated_pet_038.png",
+      "variant": "none",
+      "role": "qwish:pet_038:marble_calf"
+    },
+    {
+      "id": 41,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_039_generated_pet_039.png",
+      "variant": "none",
+      "role": "qwish:pet_039:sprout_monkey"
+    },
+    {
+      "id": 42,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_040_generated_pet_040.png",
+      "variant": "none",
+      "role": "qwish:pet_040:snowflake_cat"
+    },
+    {
+      "id": 43,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_041_generated_pet_041.png",
+      "variant": "none",
+      "role": "qwish:pet_041:acorn_boar"
+    },
+    {
+      "id": 44,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_042_generated_pet_042.png",
+      "variant": "none",
+      "role": "qwish:pet_042:jellyfish_pup"
+    },
+    {
+      "id": 45,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_043_generated_pet_043.png",
+      "variant": "none",
+      "role": "qwish:pet_043:kite_rabbit"
+    },
+    {
+      "id": 46,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_044_generated_pet_044.png",
+      "variant": "none",
+      "role": "qwish:pet_044:mirror_beetle"
+    },
+    {
+      "id": 47,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_045_generated_pet_045.png",
+      "variant": "none",
+      "role": "qwish:pet_045:moon_calf"
+    },
+    {
+      "id": 48,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_046_generated_pet_046.png",
+      "variant": "none",
+      "role": "qwish:pet_046:pudding_otter"
+    },
+    {
+      "id": 49,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_047_generated_pet_047.png",
+      "variant": "none",
+      "role": "qwish:pet_047:prism_snake"
+    },
+    {
+      "id": 50,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_048_generated_pet_048.png",
+      "variant": "none",
+      "role": "qwish:pet_048:quilt_alpaca"
+    },
+    {
+      "id": 51,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_049_generated_pet_049.png",
+      "variant": "none",
+      "role": "qwish:pet_049:river_pony"
+    },
+    {
+      "id": 52,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_050_generated_pet_050.png",
+      "variant": "none",
+      "role": "qwish:pet_050:sapphire_mole"
+    },
+    {
+      "id": 53,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_051_generated_pet_051.png",
+      "variant": "none",
+      "role": "qwish:pet_051:shell_kitten"
+    },
+    {
+      "id": 54,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_052_generated_pet_052.png",
+      "variant": "none",
+      "role": "qwish:pet_052:solar_parrot"
+    },
+    {
+      "id": 55,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_053_generated_pet_053.png",
+      "variant": "none",
+      "role": "qwish:pet_053:sugar_glider"
+    },
+    {
+      "id": 56,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_055_generated_pet_055.png",
+      "variant": "none",
+      "role": "qwish:pet_055:umbrella_toad"
+    },
+    {
+      "id": 57,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_056_generated_pet_056.png",
+      "variant": "none",
+      "role": "qwish:pet_056:vanilla_fox"
+    },
+    {
+      "id": 58,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_057_generated_pet_057.png",
+      "variant": "none",
+      "role": "qwish:pet_057:willow_owl"
+    },
+    {
+      "id": 59,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_058_generated_pet_058.png",
+      "variant": "none",
+      "role": "qwish:pet_058:xylophone_imp"
+    },
+    {
+      "id": 60,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_059_generated_pet_059.png",
+      "variant": "none",
+      "role": "qwish:pet_059:yarn_lamb"
+    },
+    {
+      "id": 61,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_060_generated_pet_060.png",
+      "variant": "none",
+      "role": "qwish:pet_060:zen_koala"
+    },
+    {
+      "id": 62,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_061_generated_pet_061.png",
+      "variant": "none",
+      "role": "qwish:pet_061:amber_ant"
+    },
+    {
+      "id": 63,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_062_generated_pet_062.png",
+      "variant": "none",
+      "role": "qwish:pet_062:blossom_goat"
+    },
+    {
+      "id": 64,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_063_generated_pet_063.png",
+      "variant": "none",
+      "role": "qwish:pet_063:cinnamon_cub"
+    },
+    {
+      "id": 65,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_064_generated_pet_064.png",
+      "variant": "none",
+      "role": "qwish:pet_064:dew_sprite"
+    },
+    {
+      "id": 66,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_065_generated_pet_065.png",
+      "variant": "none",
+      "role": "qwish:pet_065:ember_piglet"
+    },
+    {
+      "id": 67,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_066_generated_pet_066.png",
+      "variant": "none",
+      "role": "qwish:pet_066:frost_yak_calf"
+    },
+    {
+      "id": 68,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_067_generated_pet_067.png",
+      "variant": "none",
+      "role": "qwish:pet_067:glow_worm"
+    },
+    {
+      "id": 69,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_068_generated_pet_068.png",
+      "variant": "none",
+      "role": "qwish:pet_068:hazel_cub"
+    },
+    {
+      "id": 70,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_069_generated_pet_069.png",
+      "variant": "none",
+      "role": "qwish:pet_069:ivy_calf"
+    },
+    {
+      "id": 71,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_070_generated_pet_070.png",
+      "variant": "none",
+      "role": "qwish:pet_070:jade_mantis"
+    },
+    {
+      "id": 72,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_071_generated_pet_071.png",
+      "variant": "none",
+      "role": "qwish:pet_071:kiwi_dino"
+    },
+    {
+      "id": 73,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_072_generated_pet_072.png",
+      "variant": "none",
+      "role": "qwish:pet_072:lilac_seal"
+    },
+    {
+      "id": 74,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_073_generated_pet_073.png",
+      "variant": "none",
+      "role": "qwish:pet_073:mint_ferret"
+    },
+    {
+      "id": 75,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_075_generated_pet_075.png",
+      "variant": "none",
+      "role": "qwish:pet_075:opal_crab"
+    },
+    {
+      "id": 76,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_076_generated_pet_076.png",
+      "variant": "none",
+      "role": "qwish:pet_076:peach_phoenix"
+    },
+    {
+      "id": 77,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_077_generated_pet_077.png",
+      "variant": "none",
+      "role": "qwish:pet_077:quartz_bat"
+    },
+    {
+      "id": 78,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_078_generated_pet_078.png",
+      "variant": "none",
+      "role": "qwish:pet_078:rose_turtle"
+    },
+    {
+      "id": 79,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_079_generated_pet_079.png",
+      "variant": "none",
+      "role": "qwish:pet_079:silver_spider"
+    },
+    {
+      "id": 80,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_080_generated_pet_080.png",
+      "variant": "none",
+      "role": "qwish:pet_080:topaz_duck"
+    },
+    {
+      "id": 81,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_081_generated_pet_081.png",
+      "variant": "none",
+      "role": "qwish:pet_081:udon_panda"
+    },
+    {
+      "id": 82,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_082_generated_pet_082.png",
+      "variant": "none",
+      "role": "qwish:pet_082:violet_dragonlet"
+    },
+    {
+      "id": 83,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_083_generated_pet_083.png",
+      "variant": "none",
+      "role": "qwish:pet_083:water_sprite"
+    },
+    {
+      "id": 84,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_084_generated_pet_084.png",
+      "variant": "none",
+      "role": "qwish:pet_084:xenon_robot_pup"
+    },
+    {
+      "id": 85,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_085_generated_pet_085.png",
+      "variant": "none",
+      "role": "qwish:pet_085:yuzu_chick"
+    },
+    {
+      "id": 86,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_086_generated_pet_086.png",
+      "variant": "none",
+      "role": "qwish:pet_086:zephyr_colt"
+    },
+    {
+      "id": 87,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_087_generated_pet_087.png",
+      "variant": "none",
+      "role": "qwish:pet_087:apple_slime"
+    },
+    {
+      "id": 88,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_088_generated_pet_088.png",
+      "variant": "none",
+      "role": "qwish:pet_088:book_moth"
+    },
+    {
+      "id": 89,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_089_generated_pet_089.png",
+      "variant": "none",
+      "role": "qwish:pet_089:candle_deer"
+    },
+    {
+      "id": 90,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_090_generated_pet_090.png",
+      "variant": "none",
+      "role": "qwish:pet_090:donut_crab"
+    },
+    {
+      "id": 91,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_091_generated_pet_091.png",
+      "variant": "none",
+      "role": "qwish:pet_091:emerald_rabbit"
+    },
+    {
+      "id": 92,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_092_generated_pet_092.png",
+      "variant": "none",
+      "role": "qwish:pet_092:feather_fish"
+    },
+    {
+      "id": 93,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_093_generated_pet_093.png",
+      "variant": "none",
+      "role": "qwish:pet_093:grape_puppy"
+    },
+    {
+      "id": 94,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_094_generated_pet_094.png",
+      "variant": "none",
+      "role": "qwish:pet_094:halo_owl"
+    },
+    {
+      "id": 95,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_095_generated_pet_095.png",
+      "variant": "none",
+      "role": "qwish:pet_095:ice_cream_cat"
+    },
+    {
+      "id": 96,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_096_generated_pet_096.png",
+      "variant": "none",
+      "role": "qwish:pet_096:jewel_ram"
+    },
+    {
+      "id": 97,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_097_generated_pet_097.png",
+      "variant": "none",
+      "role": "qwish:pet_097:kelp_otter"
+    },
+    {
+      "id": 98,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_098_generated_pet_098.png",
+      "variant": "none",
+      "role": "qwish:pet_098:lemon_bee"
+    },
+    {
+      "id": 99,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_065_generated_pet_065.png",
+      "variant": "moss",
+      "role": "variant_for_missing_pet_099"
+    },
+    {
+      "id": 100,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_095_generated_pet_095.png",
+      "variant": "gold",
+      "role": "variant_for_missing_pet_100"
+    },
+    {
+      "id": 101,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_011_generated_pet_011.png",
+      "variant": "emerald",
+      "accent": "stars",
+      "flip": false,
+      "role": "mini_unicorn_emerald"
+    },
+    {
+      "id": 102,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_012_generated_pet_012.png",
+      "variant": "aqua",
+      "accent": "crystal",
+      "flip": true,
+      "role": "star_hamster_aqua"
+    },
+    {
+      "id": 103,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_013_generated_pet_013.png",
+      "variant": "ruby",
+      "accent": "ember",
+      "flip": false,
+      "role": "lava_frog_ruby"
+    },
+    {
+      "id": 104,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_018_generated_pet_018.png",
+      "variant": "frost",
+      "accent": "ice",
+      "flip": true,
+      "role": "bubble_seal_frost"
+    },
+    {
+      "id": 105,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_022_generated_pet_022.png",
+      "variant": "violet",
+      "accent": "stars",
+      "flip": false,
+      "role": "rainbow_crab_violet"
+    },
+    {
+      "id": 106,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_023_generated_pet_023.png",
+      "variant": "mint",
+      "accent": "leaf",
+      "flip": true,
+      "role": "tea_panda_mint"
+    },
+    {
+      "id": 107,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_028_generated_pet_028.png",
+      "variant": "shadow",
+      "accent": "moon",
+      "flip": false,
+      "role": "ink_bat_shadow"
+    },
+    {
+      "id": 108,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_031_generated_pet_031.png",
+      "variant": "solar",
+      "accent": "stars",
+      "flip": true,
+      "role": "comet_ferret_solar"
+    },
+    {
+      "id": 109,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_037_generated_pet_037.png",
+      "variant": "amber",
+      "accent": "crystal",
+      "flip": false,
+      "role": "ruby_gecko_amber"
+    },
+    {
+      "id": 110,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_047_generated_pet_047.png",
+      "variant": "aqua",
+      "accent": "crystal",
+      "flip": true,
+      "role": "prism_snake_aqua"
+    },
+    {
+      "id": 111,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_052_generated_pet_052.png",
+      "variant": "rose",
+      "accent": "stars",
+      "flip": false,
+      "role": "solar_parrot_rose"
+    },
+    {
+      "id": 112,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_061_generated_pet_061.png",
+      "variant": "amber",
+      "accent": "ember",
+      "flip": true,
+      "role": "amber_ant_bright"
+    },
+    {
+      "id": 113,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_063_generated_pet_063.png",
+      "variant": "frost",
+      "accent": "ice",
+      "flip": false,
+      "role": "cinnamon_cub_frost"
+    },
+    {
+      "id": 114,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_067_generated_pet_067.png",
+      "variant": "emerald",
+      "accent": "stars",
+      "flip": true,
+      "role": "glow_worm_emerald"
+    },
+    {
+      "id": 115,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_071_generated_pet_071.png",
+      "variant": "mint",
+      "accent": "leaf",
+      "flip": false,
+      "role": "kiwi_dino_mint"
+    },
+    {
+      "id": 116,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_073_generated_pet_073.png",
+      "variant": "shadow",
+      "accent": "moon",
+      "flip": true,
+      "role": "mint_ferret_shadow"
+    },
+    {
+      "id": 117,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_076_generated_pet_076.png",
+      "variant": "frost",
+      "accent": "ice",
+      "flip": false,
+      "role": "peach_phoenix_frost"
+    },
+    {
+      "id": 118,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_082_generated_pet_082.png",
+      "variant": "violet",
+      "accent": "stars",
+      "flip": true,
+      "role": "violet_dragonlet_starry"
+    },
+    {
+      "id": 119,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_087_generated_pet_087.png",
+      "variant": "aqua",
+      "accent": "crystal",
+      "flip": false,
+      "role": "apple_slime_fish_aqua"
+    },
+    {
+      "id": 120,
+      "source": "G:\\Qwish-202605092151\\assets\\pets\\individual\\pet_091_generated_pet_091.png",
+      "variant": "emerald",
+      "accent": "leaf",
+      "flip": true,
+      "role": "emerald_rabbit_leaf"
+    }
+  ],
+  "creatureCount": 120
+}

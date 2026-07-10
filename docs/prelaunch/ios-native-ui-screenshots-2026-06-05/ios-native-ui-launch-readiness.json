@@ -1,0 +1,114 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "kind": "ios-native-ui-launch-readiness",
+  "reviewer": "Codex",
+  "reviewedAt": null,
+  "instructions": [
+    "Fill this file only after a real native iOS run.",
+    "Set ok=true only after every check is true, every defect is false, and required screenshots/review files exist.",
+    "This template is intentionally fail-closed and does not satisfy ios:gate."
+  ],
+  "device": "iPhone 15 Pro Simulator / iOS 18",
+  "baseUrl": "https://qwish.example.com",
+  "screenshots": {
+    "login": "ios-native-ui-login.png",
+    "home": "ios-native-ui-home.png",
+    "warehouse": "ios-native-ui-warehouse.png",
+    "wild": "ios-native-ui-wild.png",
+    "gacha": "ios-native-ui-gacha.png",
+    "gacha-single": "ios-native-ui-gacha-single.png",
+    "gacha-ten": "ios-native-ui-gacha-ten.png",
+    "shop": "ios-native-ui-shop.png",
+    "shop-membership": "ios-native-ui-shop-membership.png",
+    "shop-coins": "ios-native-ui-shop-coins.png",
+    "shop-starshop": "ios-native-ui-shop-starshop.png",
+    "profile": "ios-native-ui-profile.png"
+  },
+  "checks": {
+    "nativeSwiftUiConfirmed": false,
+    "noWebViewWrapperConfirmed": false,
+    "safeAreaAndNavigationConfirmed": false,
+    "loginSessionFlowConfirmed": false,
+    "apiBackedDataConfirmed": false,
+    "zodiacWildCaptureRuleVisible": false,
+    "gachaProbabilityDisclosureVisible": false,
+    "shopAppleIapDisclosureVisible": false,
+    "minorPaymentLimitVisible": false,
+    "shopGachaControlsVisible": false,
+    "screenshotsMatchNativeRun": false
+  },
+  "defects": {
+    "webViewOrBrowserPreview": null,
+    "croppedOrOverflowingLayout": null,
+    "missingCommerceDisclosure": null,
+    "missingZodiacRule": null,
+    "brokenImages": null,
+    "blurredWarehouseSprite": null,
+    "thirdPartyPaymentEntry": null,
+    "deadNavigationOrBackStack": null
+  },
+  "screenReviews": {
+    "login": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "home": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "warehouse": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "wild": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "gacha": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "gacha-single": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "gacha-ten": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "shop": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "shop-membership": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "shop-coins": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "shop-starshop": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    },
+    "profile": {
+      "reviewed": false,
+      "screenshotSha256": "<sha256 of the reviewed PNG>",
+      "operatorNote": ""
+    }
+  }
+}

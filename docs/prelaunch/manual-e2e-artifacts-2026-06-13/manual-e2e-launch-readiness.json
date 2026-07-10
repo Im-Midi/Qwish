@@ -1,0 +1,154 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesManualEvidence": false,
+  "reviewer": "Codex",
+  "url": "https://metal-ways-hunt.loca.lt",
+  "browser": "Chrome / MacBook Air",
+  "reviewedAt": null,
+  "requiredManualRunMetadata": [
+    "manualRunSessionId",
+    "testedUrl",
+    "browser",
+    "deviceProfile",
+    "appCommit",
+    "accountPool",
+    "startedAt",
+    "completedAt",
+    "allCasesFromSameRunConfirmed",
+    "allArtifactsFromSameRunConfirmed"
+  ],
+  "manualRun": {
+    "manualRunSessionId": "<stable id for this manual Happy Path run>",
+    "testedUrl": "https://metal-ways-hunt.loca.lt",
+    "browser": "Chrome / MacBook Air",
+    "deviceProfile": "<MacBook Air 1440x800 or reviewed device>",
+    "appCommit": "<git commit hash of reviewed build>",
+    "accountPool": [
+      "<QA account labels used in this run>"
+    ],
+    "startedAt": null,
+    "completedAt": null,
+    "allCasesFromSameRunConfirmed": false,
+    "allArtifactsFromSameRunConfirmed": false
+  },
+  "instructions": [
+    "Fill this file only after a human has run all 15 Happy Paths from docs/E2E_TEST_PLAN.md.",
+    "Use one manualRun.manualRunSessionId for the whole Happy Path run and bind it to the tested URL, browser/device, app commit, QA accounts, and formal artifacts.",
+    "Set ok=true only after every required formal artifact exists, every check is true, and every defect is false.",
+    "This template is intentionally fail-closed and does not satisfy launch:gate."
+  ],
+  "checks": {
+    "zodiacWildCaptureBlocked": false,
+    "wildCaptureUsesUnifiedRules": false,
+    "zeroGifRuntimeConfirmed": false,
+    "webpSheetCssStepsConfirmed": false,
+    "shopGachaMacBookAirFitConfirmed": false,
+    "gachaUiQualityReviewed": false,
+    "assetLinksRendered": false,
+    "animationVisualQualityReviewed": false,
+    "rewardQuotaMathReviewed": false
+  },
+  "defects": {
+    "brokenImages": null,
+    "oversizedShopOrGachaLayout": null,
+    "gachaUiConfusing": null,
+    "gifRuntimeDependency": null,
+    "zodiacWildCaptureAllowed": null,
+    "animationGhostingOrBlackLine": null,
+    "rewardOrQuotaMismatch": null
+  },
+  "caseReviews": {
+    "E2E-PP-HP-01": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-02": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-03": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-04": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-05": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-06": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-07": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-08": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-09": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-10": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-11": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-12": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-13": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-14": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    },
+    "E2E-PP-HP-15": {
+      "passed": false,
+      "artifactReviewed": false,
+      "artifactSha256": "<sha256 of the reviewed artifact>",
+      "operatorNote": ""
+    }
+  }
+}

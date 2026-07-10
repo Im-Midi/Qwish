@@ -1,0 +1,92 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "kind": "ios-storekit-launch-readiness",
+  "operator": "Codex",
+  "device": "iPhone 15 Pro / TestFlight sandbox",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "createdAt": "2026-06-05T16:54:18.921Z",
+  "reviewer": "Codex",
+  "productIds": [
+    "com.qwish.membership.v1",
+    "com.qwish.membership.v2",
+    "com.qwish.membership.v3",
+    "com.qwish.coin_pack.100",
+    "com.qwish.starshop.set.common",
+    "com.qwish.item.rename_card"
+  ],
+  "reviewedFiles": {
+    "productFetch": "ios-storekit-product-fetch",
+    "membershipPurchase": "ios-storekit-membership-purchase",
+    "coinPackPurchase": "ios-storekit-coin-pack-purchase",
+    "starShopPurchase": "ios-storekit-starshop-purchase",
+    "renameCardPurchase": "ios-storekit-rename-card-purchase",
+    "restorePurchase": "ios-storekit-restore-purchase",
+    "backendVerification": "ios-storekit-backend-verification"
+  },
+  "fileReviews": {
+    "productFetch": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed StoreKit file>",
+      "operatorNote": ""
+    },
+    "membershipPurchase": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed StoreKit file>",
+      "operatorNote": ""
+    },
+    "coinPackPurchase": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed StoreKit file>",
+      "operatorNote": ""
+    },
+    "starShopPurchase": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed StoreKit file>",
+      "operatorNote": ""
+    },
+    "renameCardPurchase": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed StoreKit file>",
+      "operatorNote": ""
+    },
+    "restorePurchase": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed StoreKit file>",
+      "operatorNote": ""
+    },
+    "backendVerification": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed StoreKit file>",
+      "operatorNote": ""
+    }
+  },
+  "checks": {
+    "appleIapOnlyConfirmed": false,
+    "noThirdPartyPaymentEntry": false,
+    "productFetchAllLaunchIdsConfirmed": false,
+    "membershipV1V2V3Purchased": false,
+    "coinPackDelivered": false,
+    "starShopSetDelivered": false,
+    "renameCardDelivered": false,
+    "restorePurchaseConfirmed": false,
+    "backendReceiptVerified": false,
+    "appStorePriceSourceConfirmed": false,
+    "minorPaymentLimitsVisible": false,
+    "fulfillmentIdempotencyReviewed": false
+  },
+  "defects": {
+    "thirdPartyPaymentEntry": null,
+    "walletOrTestPaymentEntry": null,
+    "missingMembershipTierPurchase": null,
+    "missingRestoreEvidence": null,
+    "receiptNotVerified": null,
+    "fulfillmentMismatch": null,
+    "duplicateFulfillment": null,
+    "priceSourceMismatch": null,
+    "missingMinorPaymentDisclosure": null
+  },
+  "instructions": "Set ok=true only after real StoreKit sandbox/TestFlight product fetch, purchase, restore, backend verification, fulfillment review, and fileReviews sha256 bindings are complete."
+}

@@ -1,0 +1,1 @@
+16-bit pixel art VFX atlas on solid #FF00FF magenta background, exactly 12 sprites in a clean 3x4 grid. Effects: grass shake, rare glimmer, crystal sparkle, water splash, basic card seal ring, super card seal ring, advanced card seal ring, master card seal ring, hit spark, critical burst, victory pulse, failed capture crack burst. No text, no UI panels, no characters.

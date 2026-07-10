@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "bundleIdentifier": "com.qwish.petparadise",
+  "renderer": "SwiftUI Canvas",
+  "sourceFile": "ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+  "uiEntryFile": "ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+  "requiresSpriteSheet": true,
+  "requiresZeroGif": true,
+  "renderQualityContract": {
+    "minFramePaddingPixels": 2,
+    "maxSpritePointSize": 112,
+    "maxSpriteScale": 1.12,
+    "sourceRectPixelSnapping": true,
+    "nearestNeighborInterpolation": true,
+    "canvasClearsEveryFrame": true,
+    "textureBleedGuard": true,
+    "reducedMotionRequired": true
+  },
+  "requiredReviewFiles": [
+    "ios-animation-movement",
+    "ios-animation-capture",
+    "ios-animation-battle",
+    "ios-animation-gacha"
+  ],
+  "visualQualityAttestationFile": "ios-animation-visual-quality.json",
+  "requiredQualityChecks": [
+    "nativeRendererConfirmed",
+    "zeroGifRuntimeConfirmed",
+    "spriteSheetTextureAtlasConfirmed",
+    "movementFrameClarityConfirmed",
+    "captureTimingReadable",
+    "battleLayeringReadable",
+    "gachaRevealReadable",
+    "controlsRemainVisible",
+    "reviewFilesMatchNativeRun"
+  ],
+  "requiredDefectFlags": [
+    "blurOrOverscaledSprite",
+    "blackLineArtifacts",
+    "retainedGhosting",
+    "frameJitter",
+    "gifFallback",
+    "webPreviewArtifact"
+  ],
+  "requiredCaptureMetadata": [
+    "nativeRunSessionId",
+    "device",
+    "renderer",
+    "reviewDir",
+    "appBuild",
+    "appCommit",
+    "screenScale",
+    "captureSource",
+    "startedAt",
+    "completedAt",
+    "sameNativeRunConfirmed",
+    "reducedMotionFallbackReviewed"
+  ],
+  "reviews": [
+    {
+      "key": "movement",
+      "label": "Movement / idle",
+      "fileBasename": "ios-animation-movement",
+      "scene": "Warehouse active pet movement stage",
+      "preferredMedia": "mp4",
+      "focus": "Show native sprite-sheet playback, movement trajectory, frame clarity, snapped source rects, nearest-neighbor interpolation, and no GIF fallback."
+    },
+    {
+      "key": "capture",
+      "label": "Capture effect",
+      "fileBasename": "ios-animation-capture",
+      "scene": "Wild page capture animation stage",
+      "preferredMedia": "mp4",
+      "focus": "Show capture timing, seal impact, hit/settle effect, readable result state, and no browser/web preview artifact."
+    },
+    {
+      "key": "battle",
+      "label": "PK battle effect",
+      "fileBasename": "ios-animation-battle",
+      "scene": "Home page PK animation stage",
+      "preferredMedia": "mp4",
+      "focus": "Show battle impact readability, effect layering, stable frame alignment, and no black-line or blur artifact."
+    },
+    {
+      "key": "gacha",
+      "label": "Gacha reveal effect",
+      "fileBasename": "ios-animation-gacha",
+      "scene": "Native gacha page reveal stage",
+      "preferredMedia": "mp4",
+      "focus": "Show native gacha reveal animation, controls still visible, sprite scale not oversized, and no retained-ghosting artifact."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+qwish.example.com {
+  encode gzip zstd
+  reverse_proxy 127.0.0.1:5177
+  header {
+    Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    X-Frame-Options "DENY"
+    X-Content-Type-Options "nosniff"
+  }
+}

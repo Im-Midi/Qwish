@@ -1,0 +1,29 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "kind": "ios-storekit-product-fetch",
+  "operator": "NG",
+  "device": "Pending Xcode 26 iPhone simulator",
+  "backendUrl": "https://qwish.example.com",
+  "createdAt": "2026-07-10T00:49:27.883Z",
+  "sourceOfTruth": "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+  "localStoreKit": "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+  "productIds": [
+    "com.qwish.membership.v1",
+    "com.qwish.membership.v2",
+    "com.qwish.membership.v3",
+    "com.qwish.coin_pack.100",
+    "com.qwish.starshop.set.common",
+    "com.qwish.item.rename_card"
+  ],
+  "requiredFields": [
+    "ok=true",
+    "reviewedAt",
+    "productIds includes every launch Product ID"
+  ],
+  "notes": [
+    "Record StoreKit Product.products result for all launch Product IDs."
+  ]
+}

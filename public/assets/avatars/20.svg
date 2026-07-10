@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- 20: 长者女 灰发、和蔼长辈 -->
+  <rect width="64" height="64" fill="#f5fff8"/>
+  <!-- 灰发 盘起 -->
+  <rect x="20" y="10" width="24" height="4" fill="#bcbcbc"/>
+  <rect x="18" y="14" width="28" height="4" fill="#bcbcbc"/>
+  <rect x="16" y="18" width="32" height="6" fill="#bcbcbc"/>
+  <rect x="14" y="22" width="6" height="6" fill="#bcbcbc"/>
+  <rect x="44" y="22" width="6" height="6" fill="#bcbcbc"/>
+  <!-- 发髻 -->
+  <rect x="28" y="6" width="8" height="6" fill="#bcbcbc"/>
+  <rect x="30" y="4" width="4" height="2" fill="#bcbcbc"/>
+  <!-- 银发亮处 -->
+  <rect x="22" y="14" width="20" height="2" fill="#dcdcdc"/>
+  <!-- 脸 老 -->
+  <rect x="20" y="22" width="24" height="18" fill="#dfc8a8"/>
+  <rect x="26" y="22" width="12" height="4" fill="#dfc8a8"/>
+  <!-- 皱纹 -->
+  <rect x="22" y="25" width="20" height="1" fill="#b8a088"/>
+  <rect x="22" y="33" width="6" height="1" fill="#b8a088"/>
+  <rect x="36" y="33" width="6" height="1" fill="#b8a088"/>
+  <!-- 眉细 -->
+  <rect x="24" y="26" width="4" height="1" fill="#888"/>
+  <rect x="36" y="26" width="4" height="1" fill="#888"/>
+  <!-- 眼 慈祥（笑眯眯 - 用细线表现） -->
+  <rect x="24" y="29" width="4" height="1" fill="#222"/>
+  <rect x="36" y="29" width="4" height="1" fill="#222"/>
+  <rect x="24" y="28" width="1" height="1" fill="#222"/>
+  <rect x="27" y="28" width="1" height="1" fill="#222"/>
+  <rect x="36" y="28" width="1" height="1" fill="#222"/>
+  <rect x="39" y="28" width="1" height="1" fill="#222"/>
+  <!-- 嘴 微笑 -->
+  <rect x="28" y="36" width="8" height="2" fill="#a04040"/>
+  <rect x="26" y="35" width="2" height="2" fill="#a04040"/>
+  <rect x="36" y="35" width="2" height="2" fill="#a04040"/>
+  <!-- 耳环 -->
+  <rect x="16" y="32" width="2" height="3" fill="#d8a838"/>
+  <rect x="46" y="32" width="2" height="3" fill="#d8a838"/>
+  <!-- 脖子 -->
+  <rect x="28" y="40" width="8" height="4" fill="#dfc8a8"/>
+  <!-- 中式上衣 暖紫 -->
+  <rect x="16" y="44" width="32" height="20" fill="#8a5878"/>
+  <rect x="12" y="44" width="4" height="10" fill="#8a5878"/>
+  <rect x="48" y="44" width="4" height="10" fill="#8a5878"/>
+  <!-- 衣领 -->
+  <rect x="26" y="44" width="12" height="3" fill="#6a3858"/>
+  <!-- 花纹 -->
+  <rect x="22" y="52" width="2" height="2" fill="#d8a8c8"/>
+  <rect x="40" y="52" width="2" height="2" fill="#d8a8c8"/>
+  <rect x="30" y="58" width="4" height="2" fill="#d8a8c8"/>
+</svg>

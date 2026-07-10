@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-05-19T12:57:16.328Z",
+  "source": [
+    "https://pokedex.david-hckh.com/",
+    "https://pokeapi.co/",
+    "https://github.com/davidhckh/pokedex"
+  ],
+  "pokemonCount": 1025,
+  "itemCount": 250,
+  "cryCount": 1025,
+  "runtimeRemoteApiCalls": false,
+  "notes": "All app reads use local /data/*.json and /assets files. Remote URLs are used only by this build-time downloader."
+}

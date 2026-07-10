@@ -1,0 +1,95 @@
+{
+  "ok": false,
+  "status": "blocked-before-native-animation-recording",
+  "createdAt": "2026-06-05T21:25:46.325Z",
+  "reportFile": "docs/prelaunch/ios-animation-review-pack-2026-06-06.json",
+  "markdownFile": "docs/prelaunch/ios-animation-review-pack-2026-06-06.md",
+  "recordingShell": "docs/prelaunch/ios-animation-recording-2026-06-06.sh",
+  "visualQualityBindingHelper": "docs/prelaunch/ios-animation-bind-quality-2026-06-06.mjs",
+  "reviewDir": "docs/prelaunch/ios-animation-review-2026-06-06",
+  "notLaunchEvidence": true,
+  "replacesAnimationEvidence": false,
+  "requiresFullXcode": true,
+  "requiresNativeMedia": true,
+  "requiresVisualQualityAttestation": true,
+  "requiresHumanNavigation": true,
+  "operator": "Codex",
+  "device": "iPhone 15 Pro Simulator / iOS 18",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "backendUrlOk": true,
+  "renderer": "SwiftUI Canvas",
+  "scheme": "Qwish",
+  "configuration": "Debug",
+  "dateLabel": "2026-06-06",
+  "reviewManifest": "ios-native/Animation/QwishAnimationReviewManifest.json",
+  "requiredReviews": [
+    "movement",
+    "capture",
+    "battle",
+    "gacha"
+  ],
+  "requiredMediaFiles": [
+    "ios-animation-movement{.png,.jpg,.jpeg,.mp4,.mov}",
+    "ios-animation-capture{.png,.jpg,.jpeg,.mp4,.mov}",
+    "ios-animation-battle{.png,.jpg,.jpeg,.mp4,.mov}",
+    "ios-animation-gacha{.png,.jpg,.jpeg,.mp4,.mov}"
+  ],
+  "qualityAttestationFile": "ios-animation-visual-quality.json",
+  "manifestCheck": {
+    "ok": true,
+    "rendererAllowed": true,
+    "rendererMatchesManifest": true,
+    "missingReviews": [],
+    "missingRequiredFiles": [],
+    "missingQualityChecks": [],
+    "missingDefectFlags": [],
+    "renderQualityErrors": [],
+    "errors": []
+  },
+  "xcodeProbe": {
+    "ok": false,
+    "skipped": true,
+    "developerDir": null,
+    "version": null,
+    "project": {
+      "ok": false,
+      "schemes": [],
+      "targets": []
+    },
+    "simulators": [],
+    "errors": [
+      "Xcode probe skipped; animation review pack is not launch evidence"
+    ]
+  },
+  "templates": [
+    {
+      "file": "docs/prelaunch/ios-animation-review-2026-06-06/ios-animation-review-guide.md",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-animation-review-2026-06-06/ios-animation-visual-quality.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-animation-recording-2026-06-06.sh",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-animation-bind-quality-2026-06-06.mjs",
+      "written": true,
+      "preserved": false
+    }
+  ],
+  "nextCommands": [
+    "bash docs/prelaunch/ios-animation-recording-2026-06-06.sh",
+    "node docs/prelaunch/ios-animation-bind-quality-2026-06-06.mjs",
+    "npm run ios:animation-evidence -- --operator \"Codex\" --device \"iPhone 15 Pro Simulator / iOS 18\" --renderer \"SwiftUI Canvas\" --review-dir docs/prelaunch/ios-animation-review-2026-06-06 --operator-checklist docs/prelaunch/ios-animation-operator-checklist-2026-06-06.md --report docs/prelaunch/ios-animation-evidence-2026-06-06.json --json",
+    "npm run ios:gate -- --json"
+  ],
+  "errors": [
+    "Xcode probe skipped; animation review pack is not launch evidence"
+  ]
+}

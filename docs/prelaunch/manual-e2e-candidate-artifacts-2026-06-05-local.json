@@ -1,0 +1,524 @@
+{
+  "ok": true,
+  "createdAt": "2026-06-05T12:16:59.315Z",
+  "baseUrl": "http://127.0.0.1:55710",
+  "browserPath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "browserLaunch": {
+    "mode": "headless-new",
+    "debugPort": 55721,
+    "version": {
+      "Browser": "Chrome/148.0.7778.216",
+      "Protocol-Version": "1.3",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+      "V8-Version": "14.8.178.28",
+      "WebKit-Version": "537.36 (@d2bd7ba72d47cf4774f196b4ad7c76fccb95b370)",
+      "webSocketDebuggerUrl": "ws://127.0.0.1:55721/devtools/browser/075b9078-91cc-4956-939c-1a72c590c812"
+    },
+    "failedAttempts": []
+  },
+  "account": {
+    "ok": true,
+    "phone": "13961788460",
+    "username": "smoke_61788462",
+    "userId": 1,
+    "passwordRedacted": true,
+    "csrfTokenRedacted": true
+  },
+  "starter": {
+    "ok": true,
+    "userId": 1,
+    "petCount": 1,
+    "bagCount": 16,
+    "starter": {
+      "id": 424,
+      "name": "等辉虫雏"
+    }
+  },
+  "home": {
+    "ok": true,
+    "viewText": "WELCOME ABOARD\n欢迎来到校园宠物-Qwish，smoke_61788462！\n点击 开启新手召唤胶囊，领取第一只伙伴 + 背包道具。\n到 学习训练 完成今日 10 题，让伙伴升级。\n累计正确 8 题，解锁每日奖励（经验糖 + ",
+    "userbox": "休闲版 · casual\n当前用户：\nsmoke_61788462\n\n角色：student\n校园：未加入\n年龄/年级：9 岁 / 三年级\n答题：0/0\n会员：\n免费\n我的 ID：\n1\n复制\n用于老师邀请你加入班级\n👑\n会员中心\n退出"
+  },
+  "views": [
+    {
+      "view": "home",
+      "selector": "#homeView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "WELCOME ABOARD\n欢迎来到校园宠物-Qwish，smoke_61788462！\n新手召唤胶囊 已完成 ✓\n到 学习训练 完成今日 10 题，让伙伴升级。\n累计正确 8 题，解锁每日奖励（经验糖 + 超级捕捉卡）。\n去精灵仓库\nTODAY ADVENTURE\nsmoke_61788462，今天和伙伴上岛\n\n今日目标：prelaunch browse"
+    },
+    {
+      "view": "warehouse",
+      "selector": "#warehouseView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "精灵仓库\n\n点击左侧/下方任意精灵，右侧像图鉴一样更新详情；不会弹出遮挡全屏的大窗口，适合以后展示很多只精灵。\n\n⭐ 一键合并升星\n\n一键合并升星：自动把仓库里【相同名称、相同星级】的伙伴两两合成升星（0★+0★→1★，依次到 5★+5★→6★）。只有完全相同的精灵能合成；出战中的伙伴不会被当作材料消耗。升星后该伙伴六维属性提升，但等级回到 1 级。\n\n生肖"
+    },
+    {
+      "view": "bag",
+      "selector": "#bagView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "背包\n\n卡牌用于捕捉；经验糖果可喂给当前伙伴；进化道具会在进化条件满足时自动消耗。\n\n改名卡\nspecial × 1\n\n消耗 1 张可修改一次用户名。在星辉商城以 ¥10 购买，新注册用户赠送 1 张。\n\n用途：修改用户名（消耗 1 张）\n\n使用（改名）\n幽灵莓果\ntype-protection × 3\n\nHeld: Consumed when struck"
+    },
+    {
+      "view": "wild",
+      "selector": "#wildView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "星辉野外保护区\n图鉴\n晨露草坡\nGrass / Normal / Bug\n月潮浅滩\nWater / Ice / Flying\n晶岩洞口\nRock / Ground / Fire\n古星遗迹\nPsychic / Ghost / Dragon\n新手草丛\n微光花田\n月潮浅滩\n晶岩矿脉\n古星石台\n连续捕捉\n0\n最佳纪录\n0\n等辉虫雏\nHP 100/100\n初心草地 ·"
+    },
+    {
+      "view": "pokedex",
+      "selector": "#pokedexView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "捕捉图鉴\n\n只展示已遇见精灵；遭遇即 seen，捕获成功才 caught。\n\nSeen 0\nCaught 0\nTotal 438\n🔍\n图鉴等着你来填满 — 去野外探索吧！\n每捕捉一只精灵都会在这里留下条目。\n前往野外"
+    },
+    {
+      "view": "training",
+      "selector": "#trainingView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "LEARNING MAP\n学习地图\n\n把训练、每日任务、错题和副本压到同一张地图：先看今日训练，再冲下一节点。\n\n0今日训练\n0今日答对\n0%总正确率\n今日训练\n开始 数学 D2 的 5 题训练\n下一节点\n数感热身：加减法\n错题复习\n重练薄弱点\n副本入口\n主题连战\n1\n数感热身：加减法\n可挑战\n2\n英语词汇：颜色与校园\n待解锁\n3\n语文基础：拼音与量词\n待解"
+    },
+    {
+      "view": "daily",
+      "selector": "#dailyView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "每日任务\n\n今日目标：完成 10 题，答对 8 题。\n\n0/10\n\n已答题\n\n0/8\n\n已答对\n\n进行中\n\n奖励：经验糖果M + 超级捕捉卡\n\n领取今日奖励"
+    },
+    {
+      "view": "dungeon",
+      "selector": "#dungeonView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "学习副本\n\n选择主题副本开始一组训练题。副本会绑定科目、难度、题数和通关奖励；文字区域都使用自适应布局，避免遮挡。\n\n出战宠物\n等辉虫雏 Lv.1\n语文书院\n\n练习拼音、近义词和基础语文知识。\n\n语文 · D2 · 5 题\n\n通关奖励：经验糖果S\n进入副本\n数学森林\n\n练习计算、应用题和面积，通关后获得经验糖果。\n\n数学 · D3 · 6 题\n\n通关奖励：经"
+    },
+    {
+      "view": "shop",
+      "selector": "#shopView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "✨ 星辉商城\n\n选择要前往的区域\n\n🛡️\n装备商城\n5 套装备从低到高 · 套装羁绊 · 功能道具\n🎴\n抽卡\n消耗金币召唤精灵 · 单抽 / 十连 · 越稀有越炫"
+    }
+  ],
+  "battle": {
+    "ok": true,
+    "encounter": {
+      "id": 164,
+      "level": 8
+    },
+    "battle": {
+      "won": false,
+      "turns": 10,
+      "canCatch": false
+    }
+  },
+  "manualE2eReadiness": {
+    "enabled": false,
+    "screenshotDir": null,
+    "caseCount": 0,
+    "requiredHappyPaths": 15,
+    "cases": [],
+    "readyForHumanRun": true,
+    "replacesManualEvidence": false,
+    "formalEvidenceCommand": "npm run prelaunch:manual-e2e-evidence -- --all-pass --animation-reviewed --rewards-reviewed --feel-reviewed --require-artifacts ..."
+  },
+  "manualE2eCandidateArtifacts": {
+    "enabled": true,
+    "artifactDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local",
+    "caseCount": 15,
+    "requiredHappyPaths": 15,
+    "cases": [
+      {
+        "id": "E2E-PP-HP-01",
+        "title": "新用户注册直接进首页（不绑定）",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "registered a fresh account through the production API and rendered the logged-in home view before opening the starter ball",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-01.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-02",
+        "title": "onboardingPrimary 开新手球",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "opened starter ball through the production API and rendered the post-reward home view; animation timing still needs human review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-02.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-03",
+        "title": "学习训练 10 题 → 升级",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "training screen renders; 10-answer reward and level-up math still needs manual/API case review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-03.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-04",
+        "title": "答错题 → 错题本复习",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "wrongbook screen renders; wrong-answer creation and retry reward suppression still needs human workflow review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-04.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-05",
+        "title": "学习副本\"语文书院\"自动滚动 + 通关",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "dungeon hub renders; auto-scroll and clear rewards still need human workflow review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-05.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-06",
+        "title": "野外初心草地 → PK 赢 → 捕捉",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "wild page renders and battle API smoke ran; capture visual/reward feel still needs human review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-06.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-07",
+        "title": "古代遗迹 → 寻找已进化 → 失败 → 剩余次数",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "wild page renders; ancient ruins failure/quota path still needs seeded manual review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-07.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-08",
+        "title": "失败 3 次 → 三按钮全锁",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "wild page renders; three-failure lock path still needs seeded quota review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-08.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-09",
+        "title": "仓库切换 active → 学习用新 active",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "warehouse renders active-pet controls; downstream training active-pet use still needs workflow review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-09.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-10",
+        "title": "sidebar 改用户名 + 重名 409",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "home/sidebar renders profile entry; duplicate-name 409 still needs manual/API workflow review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-10.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-11",
+        "title": "图鉴 438 原创精灵 + 18 type 分组",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "pokedex renders; asset count remains covered by npm run check",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-11.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-12",
+        "title": "每日签到 + 连胜阶梯",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "daily task screen renders; sign-in and streak reward numbers still need human workflow review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-12.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-13",
+        "title": "周末双倍 banner",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "home reward/streak areas render; weekend date condition still needs controlled-time review",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-13.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-14",
+        "title": "view 切换保持 PC 布局",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "desktop viewport stayed at 1440px throughout browser smoke",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-14.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      },
+      {
+        "id": "E2E-PP-HP-15",
+        "title": "注销 → 重登 → state 恢复",
+        "automatedStatus": "ready-for-human-review",
+        "scope": "logged out through the production API, logged back in, and rendered the restored home session",
+        "replacesManualSignoff": false,
+        "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-15.png",
+        "candidateArtifact": true,
+        "candidateMarkerInjected": true,
+        "replacesManualEvidence": false,
+        "requiresHumanReadiness": true
+      }
+    ],
+    "candidateArtifactsSatisfied": true,
+    "validation": {
+      "ok": true,
+      "requiredHappyPaths": 15,
+      "caseCount": 15,
+      "checked": [
+        {
+          "id": "E2E-PP-HP-01",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-01.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 388543,
+          "sha256": "4bc2b73b238b2ffcf266c3a208696f2fde590114377c5b62877fc63848a9f4e7",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-02",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-02.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 369802,
+          "sha256": "ec48be84441af75b5944aef1b7ed0a8ddc78a2b2725ab4b8fc8d4f868fdc1608",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-03",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-03.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 333873,
+          "sha256": "60b5f9bff65f05e660448397dc0ed8229e798730baea0e17b3f48a1394d69bae",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-04",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-04.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 200720,
+          "sha256": "34aee37e3131b8c731e4db347d8f8ab61326d967742bfc92b169491a0c767d85",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-05",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-05.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 252060,
+          "sha256": "937c491f1ef075edaf5afa767463c31d1cb1cb77fd1f113534e10af02be49d8f",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-06",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-06.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 556249,
+          "sha256": "8a78e6173163f40e2c5a0c565311f585674623a6b5768560165f6a632504c5b4",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-07",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-07.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 556016,
+          "sha256": "6a9869bef32783b1c0e6c96d070710461ef73f34d6d8d527cfa8f1f933df6463",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-08",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-08.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 556258,
+          "sha256": "fdfca8f53e1fba90157d54d8bdec9eba0d1d90a6118324dfdfd311a402d28023",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-09",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-09.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 357134,
+          "sha256": "511f9fd6ca3e6ae535c10807187f0f5a3ad43857c6f8b8e885ff4fd7f86317be",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-10",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-10.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 400206,
+          "sha256": "f7180a4452919e93e921570ff5acb46d808d71cafcde0df925c08ca0927da5f8",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-11",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-11.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 189108,
+          "sha256": "47af2dc7c2e2022eebaa0251e101106bb7ef8f2ac07275f2a2a7eba388e1157d",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-12",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-12.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 183779,
+          "sha256": "5394b3c69e676cb38e195f96b1cb66280f075010efb5cd3f81b8c5e8435d7978",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-13",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-13.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 400183,
+          "sha256": "ca71f28b54d2a02894c3931e83eb521be9dc1fbb3dc94fdf89854d3cdbffbf4f",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-14",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-14.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 400018,
+          "sha256": "a982c0387606f44a9241e4887f0725d0fe37ee68996b35c8cc16996bfe4fc515",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        },
+        {
+          "id": "E2E-PP-HP-15",
+          "artifact": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-15.png",
+          "exists": true,
+          "valid": true,
+          "bytes": 382333,
+          "sha256": "bbeb85981e702c79cc562266d12dd639fde5188316cf63c0b32cca3d490704a0",
+          "width": 1440,
+          "height": 813,
+          "dimensionsOk": true,
+          "error": null
+        }
+      ],
+      "invalid": [],
+      "duplicateHashes": [],
+      "errors": []
+    },
+    "replacesManualEvidence": false,
+    "replacesManualSignoff": false,
+    "requiresHumanReadiness": true,
+    "launchReadinessFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/manual-e2e-launch-readiness.json",
+    "formalEvidenceCommand": "After human review fills manual-e2e-launch-readiness.json: npm run prelaunch:manual-e2e-evidence -- --all-pass --animation-reviewed --rewards-reviewed --feel-reviewed --require-artifacts ..."
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "runtimeExceptions": [],
+  "failedRequests": [],
+  "notes": [
+    "This smoke is automated evidence for core rendering and console health.",
+    "Manual E2E readiness screenshots are preflight artifacts only.",
+    "Manual E2E candidate artifacts include a temporary case marker to prevent duplicate screenshots.",
+    "Manual E2E candidate artifacts can reduce screenshot labor, but still require human Happy Path review and launch readiness.",
+    "It does not replace manual animation/reward/feel sign-off in docs/E2E_TEST_PLAN.md."
+  ]
+}

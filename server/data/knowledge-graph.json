@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "subjects": {
+    "math": {
+      "title": "数学",
+      "chapters": {
+        "arithmetic": {
+          "title": "四则运算",
+          "points": {
+            "add":      { "title": "加法",   "minGrade": 1, "prerequisites": [] },
+            "sub":      { "title": "减法",   "minGrade": 1, "prerequisites": ["math.arithmetic.add"] },
+            "mul":      { "title": "乘法",   "minGrade": 2, "prerequisites": ["math.arithmetic.add"] },
+            "division": { "title": "除法",   "minGrade": 3, "prerequisites": ["math.arithmetic.mul"] }
+          }
+        },
+        "geometry": {
+          "title": "几何",
+          "points": {
+            "area":      { "title": "面积", "minGrade": 3, "prerequisites": ["math.arithmetic.mul"] },
+            "perimeter": { "title": "周长", "minGrade": 3, "prerequisites": ["math.arithmetic.add"] },
+            "volume":    { "title": "立体体积", "minGrade": 7, "prerequisites": ["math.geometry.area"] },
+            "pythagoras": { "title": "勾股定理", "minGrade": 8, "prerequisites": ["math.geometry.area"] }
+          }
+        },
+        "fraction-decimal": {
+          "title": "分数与小数",
+          "points": {
+            "fraction": { "title": "分数化小数", "minGrade": 4, "prerequisites": ["math.arithmetic.division"] },
+            "average":  { "title": "平均数",     "minGrade": 4, "prerequisites": ["math.arithmetic.add", "math.arithmetic.division"] }
+          }
+        },
+        "application": {
+          "title": "应用题",
+          "points": {
+            "add":     { "title": "加法应用题", "minGrade": 1, "prerequisites": ["math.arithmetic.add"] },
+            "divide":  { "title": "除法应用题", "minGrade": 3, "prerequisites": ["math.arithmetic.division"] }
+          }
+        },
+        "algebra": {
+          "title": "代数",
+          "points": {
+            "linear-equation": { "title": "一元一次方程", "minGrade": 7, "prerequisites": ["math.arithmetic.division"] },
+            "system-equation": { "title": "二元一次方程组", "minGrade": 8, "prerequisites": ["math.algebra.linear-equation"] },
+            "quadratic":       { "title": "二次方程", "minGrade": 9, "prerequisites": ["math.algebra.linear-equation"] }
+          }
+        }
+      }
+    },
+    "chinese": {
+      "title": "语文",
+      "chapters": {
+        "pinyin": {
+          "title": "拼音",
+          "points": {
+            "mixed":      { "title": "拼音综合", "minGrade": 1, "prerequisites": [] },
+            "first-tone": { "title": "第一声",   "minGrade": 1, "prerequisites": [] }
+          }
+        },
+        "vocabulary": {
+          "title": "词汇",
+          "points": {
+            "synonym":    { "title": "近义词", "minGrade": 2, "prerequisites": [] },
+            "antonym":    { "title": "反义词", "minGrade": 2, "prerequisites": [] },
+            "classifier": { "title": "量词",   "minGrade": 1, "prerequisites": [] }
+          }
+        },
+        "grammar": {
+          "title": "语法",
+          "points": {
+            "sentence-order": { "title": "句子排序", "minGrade": 3, "prerequisites": [] }
+          }
+        }
+      }
+    },
+    "english": {
+      "title": "英语",
+      "chapters": {
+        "vocabulary": {
+          "title": "词汇",
+          "points": {
+            "color":  { "title": "颜色词",  "minGrade": 1, "prerequisites": [] },
+            "cn":     { "title": "中译英",  "minGrade": 2, "prerequisites": ["english.vocabulary.color"] },
+            "advanced": { "title": "初中核心词汇", "minGrade": 7, "prerequisites": ["english.vocabulary.cn"] }
+          }
+        },
+        "grammar": {
+          "title": "语法",
+          "points": {
+            "article":  { "title": "冠词",     "minGrade": 2, "prerequisites": [] },
+            "plural":   { "title": "复数",     "minGrade": 2, "prerequisites": [] },
+            "sentence": { "title": "句子构造", "minGrade": 3, "prerequisites": ["english.grammar.article", "english.grammar.plural"] },
+            "tense":    { "title": "初中时态", "minGrade": 7, "prerequisites": ["english.grammar.sentence"] }
+          }
+        },
+        "reading": {
+          "title": "阅读",
+          "points": {
+            "cloze": { "title": "完形填空", "minGrade": 8, "prerequisites": ["english.vocabulary.advanced", "english.grammar.tense"] }
+          }
+        },
+        "writing": {
+          "title": "表达",
+          "points": {
+            "translation": { "title": "汉译英表达", "minGrade": 9, "prerequisites": ["english.grammar.tense"] }
+          }
+        }
+      }
+    },
+    "science": {
+      "title": "科学",
+      "chapters": {
+        "biology": {
+          "title": "生物",
+          "points": {
+            "animal-class": { "title": "动物分类",   "minGrade": 2, "prerequisites": [] },
+            "body-system":  { "title": "人体系统",   "minGrade": 3, "prerequisites": [] },
+            "cell":         { "title": "细胞结构",   "minGrade": 7, "prerequisites": ["science.biology.body-system"] },
+            "genetics":     { "title": "遗传机制",   "minGrade": 8, "prerequisites": ["science.biology.cell"] }
+          }
+        },
+        "astronomy": {
+          "title": "天文",
+          "points": {
+            "planet-order": { "title": "行星顺序",   "minGrade": 3, "prerequisites": [] }
+          }
+        },
+        "chemistry": {
+          "title": "物质科学",
+          "points": {
+            "state-change": { "title": "物态变化",   "minGrade": 3, "prerequisites": [] },
+            "element":      { "title": "元素与符号", "minGrade": 8, "prerequisites": ["science.chemistry.state-change"] },
+            "equation":     { "title": "化学方程式", "minGrade": 9, "prerequisites": ["science.chemistry.element"] }
+          }
+        },
+        "physics": {
+          "title": "物理",
+          "points": {
+            "mechanics":   { "title": "力学",       "minGrade": 7, "prerequisites": [] },
+            "electricity": { "title": "电学",       "minGrade": 8, "prerequisites": ["science.physics.mechanics"] }
+          }
+        }
+      }
+    },
+    "logic": {
+      "title": "逻辑",
+      "chapters": {
+        "pattern": {
+          "title": "规律",
+          "points": {
+            "sequence-plus":   { "title": "等差数列", "minGrade": 2, "prerequisites": [] },
+            "sequence-double": { "title": "等比数列", "minGrade": 3, "prerequisites": ["logic.pattern.sequence-plus"] }
+          }
+        },
+        "classification": {
+          "title": "分类",
+          "points": {
+            "odd-one": { "title": "找不同", "minGrade": 2, "prerequisites": [] }
+          }
+        },
+        "reasoning": {
+          "title": "推理",
+          "points": {
+            "true-false": { "title": "真假推理", "minGrade": 3, "prerequisites": [] }
+          }
+        },
+        "advanced": {
+          "title": "高级推理",
+          "points": {
+            "syllogism": { "title": "三段论",   "minGrade": 7, "prerequisites": ["logic.reasoning.true-false"] },
+            "deduction": { "title": "演绎推理", "minGrade": 8, "prerequisites": ["logic.advanced.syllogism"] },
+            "induction": { "title": "归纳推理", "minGrade": 9, "prerequisites": ["logic.advanced.deduction"] }
+          }
+        },
+        "computing": {
+          "title": "计算思维",
+          "points": {
+            "algorithm": { "title": "算法判断", "minGrade": 8, "prerequisites": [] }
+          }
+        }
+      }
+    },
+    "history": {
+      "title": "历史",
+      "chapters": {
+        "ancient": {
+          "title": "先秦至秦汉",
+          "points": {
+            "event-year":      { "title": "事件年份", "minGrade": 3, "prerequisites": [] },
+            "figure-dynasty":  { "title": "人物朝代", "minGrade": 3, "prerequisites": [] },
+            "event-order":     { "title": "事件排序", "minGrade": 4, "prerequisites": ["history.ancient.event-year"] },
+            "figure-deed":     { "title": "人物事迹", "minGrade": 3, "prerequisites": ["history.ancient.figure-dynasty"] }
+          }
+        },
+        "medieval": {
+          "title": "魏晋至唐宋",
+          "points": {
+            "event-year":      { "title": "事件年份", "minGrade": 3, "prerequisites": [] },
+            "figure-dynasty":  { "title": "人物朝代", "minGrade": 3, "prerequisites": [] },
+            "event-order":     { "title": "事件排序", "minGrade": 4, "prerequisites": ["history.medieval.event-year"] },
+            "figure-deed":     { "title": "人物事迹", "minGrade": 3, "prerequisites": ["history.medieval.figure-dynasty"] }
+          }
+        },
+        "modern-ch": {
+          "title": "明清至近代中国",
+          "points": {
+            "event-year":      { "title": "事件年份", "minGrade": 4, "prerequisites": [] },
+            "figure-dynasty":  { "title": "人物朝代", "minGrade": 4, "prerequisites": [] },
+            "event-order":     { "title": "事件排序", "minGrade": 5, "prerequisites": ["history.modern-ch.event-year"] },
+            "figure-deed":     { "title": "人物事迹", "minGrade": 4, "prerequisites": ["history.modern-ch.figure-dynasty"] }
+          }
+        },
+        "world-ancient": {
+          "title": "古希腊罗马",
+          "points": {
+            "event-year":      { "title": "事件年份", "minGrade": 5, "prerequisites": [] },
+            "figure-deed":     { "title": "人物事迹", "minGrade": 5, "prerequisites": [] }
+          }
+        },
+        "world-modern": {
+          "title": "近现代世界",
+          "points": {
+            "event-year":      { "title": "事件年份", "minGrade": 5, "prerequisites": [] },
+            "event-order":     { "title": "事件排序", "minGrade": 6, "prerequisites": ["history.world-modern.event-year"] },
+            "figure-deed":     { "title": "人物事迹", "minGrade": 5, "prerequisites": [] }
+          }
+        },
+        "literature": {
+          "title": "文学典籍",
+          "points": {
+            "poem-author":       { "title": "诗词作者",     "minGrade": 3, "prerequisites": [] },
+            "classic-translate": { "title": "古文翻译",     "minGrade": 4, "prerequisites": [] },
+            "document-author":   { "title": "典籍作者",     "minGrade": 5, "prerequisites": ["history.literature.poem-author"] }
+          }
+        },
+        "geography": {
+          "title": "历史地理",
+          "points": {
+            "place-event":      { "title": "地名与事件",   "minGrade": 5, "prerequisites": [] }
+          }
+        },
+        "science": {
+          "title": "古代科技",
+          "points": {
+            "invention-era":    { "title": "发明与朝代",   "minGrade": 4, "prerequisites": [] }
+          }
+        },
+        "world": {
+          "title": "世界史综合",
+          "points": {
+            "modern-event":     { "title": "近代世界事件", "minGrade": 6, "prerequisites": [] }
+          }
+        },
+        "analysis": {
+          "title": "文明对比",
+          "points": {
+            "civilization":     { "title": "文明分析",     "minGrade": 9, "prerequisites": ["history.world-modern.event-year"] }
+          }
+        }
+      }
+    },
+    "geography": {
+      "title": "地理",
+      "chapters": {
+        "world-country": {
+          "title": "世界国家",
+          "points": {
+            "capital": { "title": "国家与首都", "minGrade": 3, "prerequisites": [] }
+          }
+        },
+        "china-province": {
+          "title": "中国省份",
+          "points": {
+            "abbr-capital": { "title": "省份简称与省会", "minGrade": 3, "prerequisites": [] }
+          }
+        },
+        "landform": {
+          "title": "山川地形",
+          "points": {
+            "locate": { "title": "地形定位", "minGrade": 4, "prerequisites": [] }
+          }
+        },
+        "climate": {
+          "title": "气候带",
+          "points": {
+            "zone": { "title": "气候分区", "minGrade": 4, "prerequisites": [] }
+          }
+        },
+        "location": {
+          "title": "位置定位",
+          "points": {
+            "coordinates": { "title": "经纬度坐标", "minGrade": 5, "prerequisites": [] },
+            "timezone":    { "title": "时区",       "minGrade": 5, "prerequisites": ["geography.location.coordinates"] },
+            "region":      { "title": "区域归属",   "minGrade": 3, "prerequisites": [] }
+          }
+        },
+        "physical": {
+          "title": "自然地理",
+          "points": {
+            "river-flow": { "title": "河流入海",   "minGrade": 4, "prerequisites": [] },
+            "tectonic":   { "title": "板块构造",   "minGrade": 8, "prerequisites": ["geography.landform.locate"] }
+          }
+        },
+        "economy": {
+          "title": "经济地理",
+          "points": {
+            "resource":  { "title": "资源分布",     "minGrade": 5, "prerequisites": [] },
+            "industry":  { "title": "区域产业",     "minGrade": 8, "prerequisites": ["geography.economy.resource"] }
+          }
+        },
+        "demography": {
+          "title": "人口地理",
+          "points": {
+            "population": { "title": "人口与国家",   "minGrade": 5, "prerequisites": [] }
+          }
+        },
+        "analysis": {
+          "title": "综合分析",
+          "points": {
+            "climate":    { "title": "气候综合分析", "minGrade": 9, "prerequisites": ["geography.climate.zone"] }
+          }
+        }
+      }
+    }
+  }
+}

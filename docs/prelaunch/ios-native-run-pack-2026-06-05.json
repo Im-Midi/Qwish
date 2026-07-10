@@ -1,0 +1,895 @@
+{
+  "ok": true,
+  "status": "ready-for-ios-evidence-run",
+  "createdAt": "2026-06-05T10:02:10.302Z",
+  "reportFile": "docs/prelaunch/ios-native-run-pack-2026-06-05.json",
+  "markdownFile": "docs/prelaunch/ios-native-run-pack-2026-06-05.md",
+  "notLaunchEvidence": true,
+  "replacesIosGateEvidence": false,
+  "requiresXcodeDeviceEvidence": true,
+  "requiresStoreKitSandboxEvidence": true,
+  "requiresNativeAnimationReview": true,
+  "operator": "Codex",
+  "device": "iPhone 15 Pro Simulator / iOS 18",
+  "backendUrl": "https://qwish.example.com",
+  "renderer": "SwiftUI Canvas",
+  "checklistResults": {
+    "nativeUi": {
+      "ok": true,
+      "mode": "operator-checklist",
+      "operatorChecklist": "docs/prelaunch/ios-native-ui-operator-checklist-2026-06-05.md",
+      "readinessCoverageMatrix": [
+        {
+          "key": "nativeSwiftUiConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-login.png",
+            "ios-native-ui-home.png",
+            "ios-native-ui-profile.png"
+          ],
+          "evidence": "Screenshots must come from the native SwiftUI app target launched from Xcode."
+        },
+        {
+          "key": "noWebViewWrapperConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-login.png",
+            "ios-native-ui-home.png"
+          ],
+          "evidence": "Run must show native controls, NavigationStack/TabView behavior, and no browser chrome or WebView preview."
+        },
+        {
+          "key": "safeAreaAndNavigationConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-home.png",
+            "ios-native-ui-shop.png",
+            "ios-native-ui-gacha.png",
+            "ios-native-ui-profile.png",
+            "ios-native-ui-shop-membership.png",
+            "ios-native-ui-shop-coins.png",
+            "ios-native-ui-shop-starshop.png"
+          ],
+          "evidence": "Safe areas, tab navigation, back navigation, and scroll boundaries must remain usable on the selected iPhone."
+        },
+        {
+          "key": "loginSessionFlowConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-login.png",
+            "ios-native-ui-home.png",
+            "ios-native-ui-profile.png"
+          ],
+          "evidence": "Login/register, session restore, logout, and account deletion entry points must be visible and working."
+        },
+        {
+          "key": "apiBackedDataConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-home.png",
+            "ios-native-ui-warehouse.png",
+            "ios-native-ui-wild.png"
+          ],
+          "evidence": "Native screens must show real API-backed user, pet, warehouse, wild, and commerce data."
+        },
+        {
+          "key": "zodiacWildCaptureRuleVisible",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-wild.png",
+            "ios-native-ui-gacha.png"
+          ],
+          "evidence": "Wild/gacha copy must say zodiac pets cannot be wild-caught and are fusion or shop/gacha only."
+        },
+        {
+          "key": "gachaProbabilityDisclosureVisible",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-gacha.png",
+            "ios-native-ui-gacha-single.png",
+            "ios-native-ui-gacha-ten.png"
+          ],
+          "evidence": "Gacha page must show probability disclosure backed by launch rarity weights plus single/ten segmented pull states."
+        },
+        {
+          "key": "shopAppleIapDisclosureVisible",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-shop.png",
+            "ios-native-ui-shop-membership.png",
+            "ios-native-ui-shop-coins.png",
+            "ios-native-ui-shop-starshop.png"
+          ],
+          "evidence": "Shop page must show Apple IAP/App Store price and backend delivery/verification disclosure across membership, coins/items, and star set segments."
+        },
+        {
+          "key": "minorPaymentLimitVisible",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-shop.png",
+            "ios-native-ui-shop-membership.png",
+            "ios-native-ui-shop-coins.png"
+          ],
+          "evidence": "Shop page must show minor payment limit or guardian/payment safety copy."
+        },
+        {
+          "key": "shopGachaControlsVisible",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-shop.png",
+            "ios-native-ui-shop-membership.png",
+            "ios-native-ui-shop-coins.png",
+            "ios-native-ui-shop-starshop.png",
+            "ios-native-ui-gacha.png",
+            "ios-native-ui-gacha-single.png",
+            "ios-native-ui-gacha-ten.png"
+          ],
+          "evidence": "Shop category controls and gacha single/ten primary controls must not be cropped, hidden, or pushed outside the screen."
+        },
+        {
+          "key": "screenshotsMatchNativeRun",
+          "type": "check",
+          "artifacts": [
+            "ios-native-ui-login.png",
+            "ios-native-ui-home.png",
+            "ios-native-ui-warehouse.png",
+            "ios-native-ui-wild.png",
+            "ios-native-ui-gacha.png",
+            "ios-native-ui-gacha-single.png",
+            "ios-native-ui-gacha-ten.png",
+            "ios-native-ui-shop.png",
+            "ios-native-ui-shop-membership.png",
+            "ios-native-ui-shop-coins.png",
+            "ios-native-ui-shop-starshop.png",
+            "ios-native-ui-profile.png"
+          ],
+          "evidence": "All 12 PNGs must be from the same native run, same device/channel, and same backend URL."
+        },
+        {
+          "key": "webViewOrBrowserPreview",
+          "type": "defect",
+          "artifacts": [
+            "ios-native-ui-login.png",
+            "ios-native-ui-home.png"
+          ],
+          "evidence": "Must remain false; screenshots cannot show browser chrome, WebView wrapper, or Capacitor shell."
+        },
+        {
+          "key": "croppedOrOverflowingLayout",
+          "type": "defect",
+          "artifacts": [
+            "ios-native-ui-shop.png",
+            "ios-native-ui-shop-membership.png",
+            "ios-native-ui-shop-coins.png",
+            "ios-native-ui-shop-starshop.png",
+            "ios-native-ui-gacha.png",
+            "ios-native-ui-gacha-single.png",
+            "ios-native-ui-gacha-ten.png",
+            "ios-native-ui-profile.png"
+          ],
+          "evidence": "Must remain false; no clipped buttons, unsafe-area overlap, or horizontal overflow."
+        },
+        {
+          "key": "missingCommerceDisclosure",
+          "type": "defect",
+          "artifacts": [
+            "ios-native-ui-shop.png",
+            "ios-native-ui-shop-membership.png",
+            "ios-native-ui-shop-coins.png",
+            "ios-native-ui-shop-starshop.png",
+            "ios-native-ui-gacha.png",
+            "ios-native-ui-gacha-single.png",
+            "ios-native-ui-gacha-ten.png"
+          ],
+          "evidence": "Must remain false; StoreKit, App Store price, probability, and fulfillment copy must be visible."
+        },
+        {
+          "key": "missingZodiacRule",
+          "type": "defect",
+          "artifacts": [
+            "ios-native-ui-wild.png",
+            "ios-native-ui-gacha.png"
+          ],
+          "evidence": "Must remain false; zodiac acquisition rule must be visible in native review flow."
+        },
+        {
+          "key": "brokenImages",
+          "type": "defect",
+          "artifacts": [
+            "ios-native-ui-home.png",
+            "ios-native-ui-warehouse.png",
+            "ios-native-ui-shop.png",
+            "ios-native-ui-shop-membership.png",
+            "ios-native-ui-shop-coins.png",
+            "ios-native-ui-shop-starshop.png",
+            "ios-native-ui-gacha.png",
+            "ios-native-ui-gacha-single.png",
+            "ios-native-ui-gacha-ten.png"
+          ],
+          "evidence": "Must remain false; local creature/item/shop/gacha assets must render without blank placeholders."
+        },
+        {
+          "key": "blurredWarehouseSprite",
+          "type": "defect",
+          "artifacts": [
+            "ios-native-ui-warehouse.png"
+          ],
+          "evidence": "Must remain false; warehouse animated sprite must not be oversized, blurry, or show frame-edge artifacts."
+        },
+        {
+          "key": "thirdPartyPaymentEntry",
+          "type": "defect",
+          "artifacts": [
+            "ios-native-ui-shop.png",
+            "ios-native-ui-shop-membership.png",
+            "ios-native-ui-shop-coins.png",
+            "ios-native-ui-shop-starshop.png"
+          ],
+          "evidence": "Must remain false; native iOS shop cannot show WeChat, Alipay, wallet deduction, or test-payment entry."
+        },
+        {
+          "key": "deadNavigationOrBackStack",
+          "type": "defect",
+          "artifacts": [
+            "ios-native-ui-home.png",
+            "ios-native-ui-profile.png"
+          ],
+          "evidence": "Must remain false; tabs, back actions, logout, and account deletion navigation must not dead-end."
+        }
+      ]
+    },
+    "storekit": {
+      "ok": true,
+      "mode": "operator-checklist",
+      "operatorChecklist": "docs/prelaunch/ios-storekit-operator-checklist-2026-06-05.md",
+      "readinessCoverageMatrix": [
+        {
+          "key": "appleIapOnlyConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-product-fetch",
+            "ios-storekit-launch-readiness"
+          ],
+          "evidence": "Native shop must use StoreKit 2 products and Apple IAP order creation only."
+        },
+        {
+          "key": "noThirdPartyPaymentEntry",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-product-fetch",
+            "ios-storekit-launch-readiness"
+          ],
+          "evidence": "Native shop review must confirm no WeChat, Alipay, wallet deduction, or test-payment path."
+        },
+        {
+          "key": "productFetchAllLaunchIdsConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-product-fetch"
+          ],
+          "evidence": "Product fetch JSON or media must show all launch IDs: com.qwish.membership.v1, com.qwish.membership.v2, com.qwish.membership.v3, com.qwish.coin_pack.100, com.qwish.starshop.set.common, com.qwish.item.rename_card."
+        },
+        {
+          "key": "membershipV1V2V3Purchased",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-membership-purchase"
+          ],
+          "evidence": "Membership purchase evidence must cover com.qwish.membership.v1, com.qwish.membership.v2, com.qwish.membership.v3 with transaction/order proof."
+        },
+        {
+          "key": "coinPackDelivered",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-coin-pack-purchase"
+          ],
+          "evidence": "Coin pack purchase must show productId com.qwish.coin_pack.100 plus transaction/order proof and delivery."
+        },
+        {
+          "key": "starShopSetDelivered",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-starshop-purchase"
+          ],
+          "evidence": "Star shop set purchase must show productId com.qwish.starshop.set.common plus transaction/order proof and delivery."
+        },
+        {
+          "key": "renameCardDelivered",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-rename-card-purchase"
+          ],
+          "evidence": "Rename card purchase must show productId com.qwish.item.rename_card plus transaction/order proof and delivery."
+        },
+        {
+          "key": "restorePurchaseConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-restore-purchase"
+          ],
+          "evidence": "Restore evidence must show restoredProductIds/current entitlements from StoreKit 2."
+        },
+        {
+          "key": "backendReceiptVerified",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-backend-verification"
+          ],
+          "evidence": "Backend verification must include productId, orderId, transactionId, receipt verification, and fulfillment."
+        },
+        {
+          "key": "appStorePriceSourceConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-product-fetch",
+            "ios-storekit-launch-readiness"
+          ],
+          "evidence": "Native shop must show price strings from StoreKit/App Store products, not hardcoded wallet pricing."
+        },
+        {
+          "key": "minorPaymentLimitsVisible",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-product-fetch",
+            "ios-storekit-launch-readiness"
+          ],
+          "evidence": "Native shop screenshot or readiness note must confirm minor payment limit copy is visible."
+        },
+        {
+          "key": "fulfillmentIdempotencyReviewed",
+          "type": "check",
+          "artifacts": [
+            "ios-storekit-backend-verification"
+          ],
+          "evidence": "Backend verification evidence must show fulfillment is idempotent and avoids duplicate delivery."
+        },
+        {
+          "key": "thirdPartyPaymentEntry",
+          "type": "defect",
+          "artifacts": [
+            "ios-storekit-product-fetch",
+            "ios-storekit-launch-readiness"
+          ],
+          "evidence": "Must remain false; no non-Apple payment entry may be visible in iOS."
+        },
+        {
+          "key": "walletOrTestPaymentEntry",
+          "type": "defect",
+          "artifacts": [
+            "ios-storekit-product-fetch",
+            "ios-storekit-launch-readiness"
+          ],
+          "evidence": "Must remain false; no wallet deduction or test-payment shortcut may appear in the launch iOS shop."
+        },
+        {
+          "key": "missingMembershipTierPurchase",
+          "type": "defect",
+          "artifacts": [
+            "ios-storekit-membership-purchase"
+          ],
+          "evidence": "Must remain false; V1, V2, and V3 membership sandbox purchases must all be present."
+        },
+        {
+          "key": "missingRestoreEvidence",
+          "type": "defect",
+          "artifacts": [
+            "ios-storekit-restore-purchase"
+          ],
+          "evidence": "Must remain false; restore/current entitlement evidence is required."
+        },
+        {
+          "key": "receiptNotVerified",
+          "type": "defect",
+          "artifacts": [
+            "ios-storekit-backend-verification"
+          ],
+          "evidence": "Must remain false; backend receipt verification must pass for at least one launch product."
+        },
+        {
+          "key": "fulfillmentMismatch",
+          "type": "defect",
+          "artifacts": [
+            "ios-storekit-coin-pack-purchase",
+            "ios-storekit-starshop-purchase",
+            "ios-storekit-rename-card-purchase",
+            "ios-storekit-backend-verification"
+          ],
+          "evidence": "Must remain false; purchased digital goods must match backend delivery."
+        },
+        {
+          "key": "duplicateFulfillment",
+          "type": "defect",
+          "artifacts": [
+            "ios-storekit-backend-verification"
+          ],
+          "evidence": "Must remain false; repeated callback/restore must not duplicate items or membership benefits."
+        },
+        {
+          "key": "priceSourceMismatch",
+          "type": "defect",
+          "artifacts": [
+            "ios-storekit-product-fetch"
+          ],
+          "evidence": "Must remain false; displayed prices must match StoreKit product price strings."
+        },
+        {
+          "key": "missingMinorPaymentDisclosure",
+          "type": "defect",
+          "artifacts": [
+            "ios-storekit-product-fetch",
+            "ios-storekit-launch-readiness"
+          ],
+          "evidence": "Must remain false; minor payment safety disclosure must be visible."
+        }
+      ]
+    },
+    "animation": {
+      "ok": true,
+      "mode": "operator-checklist",
+      "operatorChecklist": "docs/prelaunch/ios-animation-operator-checklist-2026-06-05.md",
+      "readinessCoverageMatrix": [
+        {
+          "key": "nativeRendererConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-animation-movement",
+            "ios-animation-capture",
+            "ios-animation-battle",
+            "ios-animation-gacha"
+          ],
+          "evidence": "All media must be captured from the native SwiftUI Canvas/SpriteKit/Metal renderer, not browser or WebView preview."
+        },
+        {
+          "key": "zeroGifRuntimeConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-animation-movement",
+            "ios-animation-capture",
+            "ios-animation-battle",
+            "ios-animation-gacha"
+          ],
+          "evidence": "Visible animation paths must use sprite sheet/texture atlas runtime with no GIF fallback."
+        },
+        {
+          "key": "spriteSheetTextureAtlasConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-animation-movement",
+            "ios-animation-capture",
+            "ios-animation-battle",
+            "ios-animation-gacha"
+          ],
+          "evidence": "Review media must show frame-stepped sprite sheet or texture atlas playback from native assets."
+        },
+        {
+          "key": "movementFrameClarityConfirmed",
+          "type": "check",
+          "artifacts": [
+            "ios-animation-movement"
+          ],
+          "evidence": "Movement/idle review must show crisp frames, stable trajectory, and no blurry oversized warehouse sprite."
+        },
+        {
+          "key": "captureTimingReadable",
+          "type": "check",
+          "artifacts": [
+            "ios-animation-capture"
+          ],
+          "evidence": "Capture review must show timing, hit/settle effect, and readable outcome state."
+        },
+        {
+          "key": "battleLayeringReadable",
+          "type": "check",
+          "artifacts": [
+            "ios-animation-battle"
+          ],
+          "evidence": "PK battle review must show readable effect layering, impact timing, and aligned sprite frames."
+        },
+        {
+          "key": "gachaRevealReadable",
+          "type": "check",
+          "artifacts": [
+            "ios-animation-gacha"
+          ],
+          "evidence": "Gacha reveal review must show result reveal clearly while primary controls stay visible."
+        },
+        {
+          "key": "controlsRemainVisible",
+          "type": "check",
+          "artifacts": [
+            "ios-animation-capture",
+            "ios-animation-battle",
+            "ios-animation-gacha"
+          ],
+          "evidence": "Animation must not cover or push out key action controls and result text."
+        },
+        {
+          "key": "reviewFilesMatchNativeRun",
+          "type": "check",
+          "artifacts": [
+            "ios-animation-movement",
+            "ios-animation-capture",
+            "ios-animation-battle",
+            "ios-animation-gacha"
+          ],
+          "evidence": "All four media files must come from the same native run/device/channel and declared renderer."
+        },
+        {
+          "key": "blurOrOverscaledSprite",
+          "type": "defect",
+          "artifacts": [
+            "ios-animation-movement",
+            "ios-animation-gacha"
+          ],
+          "evidence": "Must remain false; sprite previews cannot be enlarged into blurry native frames."
+        },
+        {
+          "key": "blackLineArtifacts",
+          "type": "defect",
+          "artifacts": [
+            "ios-animation-movement",
+            "ios-animation-battle",
+            "ios-animation-gacha"
+          ],
+          "evidence": "Must remain false; no black-line frame edge, eye line, or texture-bleed artifact may appear."
+        },
+        {
+          "key": "retainedGhosting",
+          "type": "defect",
+          "artifacts": [
+            "ios-animation-capture",
+            "ios-animation-battle",
+            "ios-animation-gacha"
+          ],
+          "evidence": "Must remain false; previous frames/effect trails cannot remain as unwanted ghost layers."
+        },
+        {
+          "key": "frameJitter",
+          "type": "defect",
+          "artifacts": [
+            "ios-animation-movement",
+            "ios-animation-battle"
+          ],
+          "evidence": "Must remain false; sprite frame positions must not jitter during movement or battle."
+        },
+        {
+          "key": "gifFallback",
+          "type": "defect",
+          "artifacts": [
+            "ios-animation-movement",
+            "ios-animation-capture",
+            "ios-animation-battle",
+            "ios-animation-gacha"
+          ],
+          "evidence": "Must remain false; iOS bundle/runtime must not use GIF for pet or battle animation."
+        },
+        {
+          "key": "webPreviewArtifact",
+          "type": "defect",
+          "artifacts": [
+            "ios-animation-movement",
+            "ios-animation-capture",
+            "ios-animation-battle",
+            "ios-animation-gacha"
+          ],
+          "evidence": "Must remain false; media cannot be captured from web preview or WebView wrapper."
+        }
+      ]
+    }
+  },
+  "existingEvidence": [
+    {
+      "id": "ios-native-ui",
+      "label": "Native UI evidence",
+      "file": "docs/prelaunch/ios-native-ui-evidence-2026-06-05.json",
+      "present": true,
+      "ok": false,
+      "errors": [
+        "xcodebuild project readiness did not pass: Command failed: xcodebuild -version\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n",
+        "missing simulator/device screenshots: login, home, warehouse, wild, gacha, gacha-single, gacha-ten, shop, shop-membership, shop-coins, shop-starshop, profile",
+        "native UI readiness attestation failed: native UI readiness ok must be true; native UI readiness reviewedAt must be an ISO timestamp; native UI readiness checks must be true: nativeSwiftUiConfirmed, noWebViewWrapperConfirmed, safeAreaAndNavigationConfirmed, loginSessionFlowConfirmed, apiBackedDataConfirmed, zodiacWildCaptureRuleVisible, gachaProbabilityDisclosureVisible, shopAppleIapDisclosureVisible, minorPaymentLimitVisible, shopGachaControlsVisible, screenshotsMatchNativeRun; native UI readiness defects must be false: webViewOrBrowserPreview, croppedOrOverflowingLayout, missingCommerceDisclosure, missingZodiacRule, brokenImages, blurredWarehouseSprite, thirdPartyPaymentEntry, deadNavigationOrBackStack"
+      ]
+    },
+    {
+      "id": "ios-storekit",
+      "label": "StoreKit evidence",
+      "file": "docs/prelaunch/ios-storekit-evidence-2026-06-05.json",
+      "present": true,
+      "ok": false,
+      "errors": [
+        "invalid StoreKit review files: ios-storekit-product-fetch: ok must be true; ios-storekit-membership-purchase: ok must be true; membership purchase JSON must include transactionId or orderId; ios-storekit-coin-pack-purchase: ok must be true; coin pack purchase JSON must include transactionId or orderId; ios-storekit-starshop-purchase: ok must be true; star shop purchase JSON must include transactionId or orderId; ios-storekit-rename-card-purchase: ok must be true; rename card purchase JSON must include transactionId or orderId; ios-storekit-restore-purchase: ok must be true; restore purchase JSON must include restoredProductIds or productIds; ios-storekit-backend-verification: ok must be true; backend verification JSON must include a launch productId; backend verification JSON must include transactionId; backend verification JSON must include orderId; backend verification JSON must include backendVerified=true, verified=true, or receiptVerified=true; backend verification JSON must include fulfilled=true or fulfillment=\"fulfilled\"",
+        "StoreKit readiness attestation failed: StoreKit readiness ok must be true; StoreKit readiness reviewedAt must be an ISO timestamp; StoreKit readiness checks must be true: appleIapOnlyConfirmed, noThirdPartyPaymentEntry, productFetchAllLaunchIdsConfirmed, membershipV1V2V3Purchased, coinPackDelivered, starShopSetDelivered, renameCardDelivered, restorePurchaseConfirmed, backendReceiptVerified, appStorePriceSourceConfirmed, minorPaymentLimitsVisible, fulfillmentIdempotencyReviewed; StoreKit readiness defects must be false: thirdPartyPaymentEntry, walletOrTestPaymentEntry, missingMembershipTierPurchase, missingRestoreEvidence, receiptNotVerified, fulfillmentMismatch, duplicateFulfillment, priceSourceMismatch, missingMinorPaymentDisclosure"
+      ]
+    },
+    {
+      "id": "ios-animation",
+      "label": "Native animation evidence",
+      "file": "docs/prelaunch/ios-animation-evidence-2026-06-05.json",
+      "present": true,
+      "ok": false,
+      "errors": [
+        "missing visual review files: movement, capture, battle, gacha",
+        "visual quality attestation failed: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact"
+      ]
+    },
+    {
+      "id": "ios-swiftpm-smoke",
+      "label": "SwiftPM smoke evidence",
+      "file": "docs/prelaunch/ios-swiftpm-smoke-2026-06-05.json",
+      "present": true,
+      "ok": true,
+      "errors": []
+    }
+  ],
+  "sections": [
+    {
+      "id": "ios-native-ui",
+      "label": "Native UI",
+      "operatorChecklist": "docs/prelaunch/ios-native-ui-operator-checklist-2026-06-05.md",
+      "evidenceCommandName": "npm run ios:native-ui-evidence",
+      "requiredArtifacts": [
+        {
+          "id": "ios-native-ui-login",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-login.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-home",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-home.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-warehouse",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-warehouse.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-wild",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-wild.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-gacha",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-gacha.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-gacha-single",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-gacha-single.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-gacha-ten",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-gacha-ten.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-shop",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-shop.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-shop-membership",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-shop-membership.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-shop-coins",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-shop-coins.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-shop-starshop",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-shop-starshop.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-profile",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-profile.png",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-native-ui-launch-readiness",
+          "expected": "docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-launch-readiness.json",
+          "present": false,
+          "note": "required structured readiness JSON"
+        }
+      ]
+    },
+    {
+      "id": "ios-storekit",
+      "label": "StoreKit 2",
+      "operatorChecklist": "docs/prelaunch/ios-storekit-operator-checklist-2026-06-05.md",
+      "evidenceCommandName": "npm run ios:storekit-evidence",
+      "requiredArtifacts": [
+        {
+          "id": "ios-storekit-product-fetch",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-product-fetch{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-storekit-membership-purchase",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-membership-purchase{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-storekit-coin-pack-purchase",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-coin-pack-purchase{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-storekit-starshop-purchase",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-starshop-purchase{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-storekit-rename-card-purchase",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-rename-card-purchase{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-storekit-restore-purchase",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-restore-purchase{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-storekit-backend-verification",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-backend-verification{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-storekit-launch-readiness",
+          "expected": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-launch-readiness.json",
+          "present": false,
+          "note": "required structured readiness JSON"
+        }
+      ]
+    },
+    {
+      "id": "ios-native-animation",
+      "label": "Native Animation",
+      "operatorChecklist": "docs/prelaunch/ios-animation-operator-checklist-2026-06-05.md",
+      "evidenceCommandName": "npm run ios:animation-evidence",
+      "requiredArtifacts": [
+        {
+          "id": "ios-animation-movement",
+          "expected": "docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-movement{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-animation-capture",
+          "expected": "docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-capture{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-animation-battle",
+          "expected": "docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-battle{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-animation-gacha",
+          "expected": "docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-gacha{.png,.jpg,.jpeg,.mp4,.mov}",
+          "present": false,
+          "note": "required real screenshot or video"
+        },
+        {
+          "id": "ios-animation-visual-quality",
+          "expected": "docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-visual-quality.json",
+          "present": false,
+          "note": "required structured readiness JSON"
+        }
+      ]
+    }
+  ],
+  "commands": {
+    "evidence": [
+      "npm run ios:native-review-board -- \\",
+      "  --operator \"Codex\" \\",
+      "  --device \"iPhone 15 Pro Simulator / iOS 18\" \\",
+      "  --backend-url https://qwish.example.com \\",
+      "  --renderer \"SwiftUI Canvas\" \\",
+      "  --native-ui-dir docs/prelaunch/ios-native-ui-screenshots-2026-06-05 \\",
+      "  --storekit-dir docs/prelaunch/ios-storekit-review-2026-06-05 \\",
+      "  --animation-dir docs/prelaunch/ios-animation-review-2026-06-05 \\",
+      "  --output-dir docs/prelaunch \\",
+      "  --json",
+      "",
+      "npm run ios:native-ui-capture-pack -- \\",
+      "  --operator \"Codex\" \\",
+      "  --device \"iPhone 15 Pro Simulator / iOS 18\" \\",
+      "  --backend-url https://qwish.example.com \\",
+      "  --output-dir docs/prelaunch \\",
+      "  --json",
+      "",
+      "npm run ios:storekit-review-pack -- \\",
+      "  --operator \"Codex\" \\",
+      "  --device \"iPhone 15 Pro Simulator / iOS 18\" \\",
+      "  --backend-url https://qwish.example.com \\",
+      "  --review-dir docs/prelaunch/ios-storekit-review-2026-06-05 \\",
+      "  --output-dir docs/prelaunch \\",
+      "  --json",
+      "",
+      "bash docs/prelaunch/ios-storekit-sandbox-capture-2026-06-05.sh",
+      "",
+      "npm run ios:animation-review-pack -- \\",
+      "  --operator \"Codex\" \\",
+      "  --device \"iPhone 15 Pro Simulator / iOS 18\" \\",
+      "  --backend-url https://qwish.example.com \\",
+      "  --renderer \"SwiftUI Canvas\" \\",
+      "  --review-dir docs/prelaunch/ios-animation-review-2026-06-05 \\",
+      "  --output-dir docs/prelaunch \\",
+      "  --json",
+      "",
+      "npm run ios:readiness-templates -- \\",
+      "  --operator \"Codex\" \\",
+      "  --device \"iPhone 15 Pro Simulator / iOS 18\" \\",
+      "  --backend-url https://qwish.example.com \\",
+      "  --renderer \"SwiftUI Canvas\" \\",
+      "  --output-dir docs/prelaunch \\",
+      "  --json",
+      "",
+      "npm run ios:native-ui-evidence -- \\",
+      "  --operator \"Codex\" \\",
+      "  --device \"iPhone 15 Pro Simulator / iOS 18\" \\",
+      "  --base-url https://qwish.example.com \\",
+      "  --screenshots-dir docs/prelaunch/ios-native-ui-screenshots-2026-06-05 \\",
+      "  --operator-checklist docs/prelaunch/ios-native-ui-operator-checklist-2026-06-05.md \\",
+      "  --report docs/prelaunch/ios-native-ui-evidence-2026-06-05.json \\",
+      "  --json",
+      "",
+      "npm run ios:storekit-evidence -- \\",
+      "  --operator \"Codex\" \\",
+      "  --device \"iPhone 15 Pro Simulator / iOS 18\" \\",
+      "  --backend-url https://qwish.example.com \\",
+      "  --review-dir docs/prelaunch/ios-storekit-review-2026-06-05 \\",
+      "  --operator-checklist docs/prelaunch/ios-storekit-operator-checklist-2026-06-05.md \\",
+      "  --report docs/prelaunch/ios-storekit-evidence-2026-06-05.json \\",
+      "  --json",
+      "",
+      "npm run ios:animation-evidence -- \\",
+      "  --operator \"Codex\" \\",
+      "  --device \"iPhone 15 Pro Simulator / iOS 18\" \\",
+      "  --renderer \"SwiftUI Canvas\" \\",
+      "  --review-dir docs/prelaunch/ios-animation-review-2026-06-05 \\",
+      "  --operator-checklist docs/prelaunch/ios-animation-operator-checklist-2026-06-05.md \\",
+      "  --report docs/prelaunch/ios-animation-evidence-2026-06-05.json \\",
+      "  --json"
+    ],
+    "gate": [
+      "npm run ios:gate -- \\",
+      "  --native-ui-evidence docs/prelaunch/ios-native-ui-evidence-2026-06-05.json \\",
+      "  --storekit-evidence docs/prelaunch/ios-storekit-evidence-2026-06-05.json \\",
+      "  --animation-evidence docs/prelaunch/ios-animation-evidence-2026-06-05.json \\",
+      "  --app-store-evidence docs/prelaunch/ios-app-store-evidence-2026-06-05.json \\",
+      "  --report docs/prelaunch/ios-launch-gate-2026-06-05.json \\",
+      "  --json"
+    ]
+  },
+  "remainingBlockers": [
+    "missing real Xcode simulator/device native UI evidence",
+    "missing real StoreKit sandbox/TestFlight evidence",
+    "missing real native animation visual review evidence"
+  ]
+}

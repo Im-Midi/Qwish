@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- 10: 家长女 浅蓝衣、温柔笑 -->
+  <rect width="64" height="64" fill="#f5fff8"/>
+  <!-- 中长发 -->
+  <rect x="14" y="22" width="6" height="16" fill="#3a2a1a"/>
+  <rect x="44" y="22" width="6" height="16" fill="#3a2a1a"/>
+  <rect x="18" y="10" width="28" height="4" fill="#3a2a1a"/>
+  <rect x="16" y="14" width="32" height="8" fill="#3a2a1a"/>
+  <!-- 刘海弧 -->
+  <rect x="20" y="22" width="8" height="4" fill="#3a2a1a"/>
+  <rect x="36" y="22" width="8" height="4" fill="#3a2a1a"/>
+  <!-- 脸 -->
+  <rect x="20" y="22" width="24" height="18" fill="#f5d6b0"/>
+  <rect x="28" y="22" width="8" height="4" fill="#f5d6b0"/>
+  <!-- 腮红 -->
+  <rect x="22" y="32" width="3" height="2" fill="#ffb6b6"/>
+  <rect x="39" y="32" width="3" height="2" fill="#ffb6b6"/>
+  <!-- 眼 -->
+  <rect x="24" y="28" width="4" height="3" fill="#222"/>
+  <rect x="36" y="28" width="4" height="3" fill="#222"/>
+  <!-- 温柔笑 -->
+  <rect x="28" y="36" width="8" height="2" fill="#c85060"/>
+  <rect x="26" y="35" width="2" height="2" fill="#c85060"/>
+  <rect x="36" y="35" width="2" height="2" fill="#c85060"/>
+  <!-- 脖子 -->
+  <rect x="28" y="40" width="8" height="4" fill="#f5d6b0"/>
+  <!-- 浅蓝衣 -->
+  <rect x="16" y="44" width="32" height="20" fill="#a8d4f0"/>
+  <rect x="12" y="44" width="4" height="10" fill="#a8d4f0"/>
+  <rect x="48" y="44" width="4" height="10" fill="#a8d4f0"/>
+  <rect x="28" y="44" width="8" height="2" fill="#88b4d0"/>
+  <!-- 项链 -->
+  <rect x="30" y="48" width="4" height="2" fill="#f0d050"/>
+</svg>

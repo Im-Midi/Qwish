@@ -1,0 +1,121 @@
+{
+  "version": 2,
+  "lastReviewedAt": "2026-07-10",
+  "appleSourceUrl": "https://developer.apple.com/app-store/app-privacy-details/",
+  "privacyManifestFile": "ios-native/Xcode/QwishApp/PrivacyInfo.xcprivacy",
+  "privacyManifestRequiredApiAudit": {
+    "usesRequiredReasonApis": false,
+    "sourceScope": "ios-native/Sources",
+    "reviewedAt": "2026-07-10",
+    "note": "The native source does not use UserDefaults, file timestamp, disk space, system boot time, or active keyboard APIs. Re-audit before submission if native dependencies or APIs change."
+  },
+  "privacyManifestDataTypes": [
+    "NSPrivacyCollectedDataTypeName",
+    "NSPrivacyCollectedDataTypeEmailAddress",
+    "NSPrivacyCollectedDataTypePhoneNumber",
+    "NSPrivacyCollectedDataTypeUserID",
+    "NSPrivacyCollectedDataTypePurchaseHistory",
+    "NSPrivacyCollectedDataTypeGameplayContent",
+    "NSPrivacyCollectedDataTypeCustomerSupport",
+    "NSPrivacyCollectedDataTypeOtherUserContent",
+    "NSPrivacyCollectedDataTypeProductInteraction",
+    "NSPrivacyCollectedDataTypeOtherUsageData",
+    "NSPrivacyCollectedDataTypeOtherDiagnosticData"
+  ],
+  "tracking": false,
+  "trackingNote": "Qwish does not link app data with third-party data for advertising or tracking.",
+  "dataLinkedToUser": [
+    {
+      "key": "contactInfo",
+      "appleDataType": "Contact Info",
+      "collected": true,
+      "linkedToUser": true,
+      "tracking": false,
+      "purposes": ["App Functionality", "Customer Support"],
+      "examples": ["phone number or email when provided for login", "guardian contact information when provided"],
+      "sourceEvidence": ["public/privacy.html", "server/index.mjs", "ios-native/Sources/QwishUI/QwishNativeScreens.swift"],
+      "operatorNote": "Used for account login, guardian flows, support, and account recovery."
+    },
+    {
+      "key": "identifiers",
+      "appleDataType": "Identifiers",
+      "collected": true,
+      "linkedToUser": true,
+      "tracking": false,
+      "purposes": ["App Functionality", "Fraud Prevention"],
+      "examples": ["internal user ID", "session identifier", "Apple IAP transaction and order identifiers"],
+      "sourceEvidence": ["server/routes/payment-callbacks.mjs", "ios-native/Sources/QwishCore/QwishStoreKitService.swift"],
+      "operatorNote": "Used to authenticate users, preserve sessions, and verify Apple IAP orders."
+    },
+    {
+      "key": "purchases",
+      "appleDataType": "Purchases",
+      "collected": true,
+      "linkedToUser": true,
+      "tracking": false,
+      "purposes": ["App Functionality", "Fraud Prevention"],
+      "examples": ["membership tier", "coin pack", "star shop set", "rename card purchase status"],
+      "sourceEvidence": ["ios-native/StoreKit/QwishStoreKitProductCatalog.json", "server/routes/payment-callbacks.mjs"],
+      "operatorNote": "Used only for Apple IAP fulfillment, restore, refunds, and duplicate-delivery prevention."
+    },
+    {
+      "key": "userContent",
+      "appleDataType": "User Content",
+      "collected": true,
+      "linkedToUser": true,
+      "tracking": false,
+      "purposes": ["App Functionality", "Customer Support"],
+      "examples": ["nickname", "class and school profile fields", "optional feedback", "optional identity review material"],
+      "sourceEvidence": ["public/privacy.html", "server/routes/routes-feedback.mjs", "ios-native/Sources/QwishUI/QwishNativeScreens.swift"],
+      "operatorNote": "Used for profile display, school/guardian flows, user feedback, and moderation review."
+    },
+    {
+      "key": "usageData",
+      "appleDataType": "Usage Data",
+      "collected": true,
+      "linkedToUser": true,
+      "tracking": false,
+      "purposes": ["App Functionality", "Analytics"],
+      "examples": ["learning progress", "answer attempts", "game inventory", "battle state", "gacha state"],
+      "sourceEvidence": ["server/index.mjs", "ios-native/Sources/QwishCore/QwishGameService.swift"],
+      "operatorNote": "Used to run learning recommendations, gameplay progress, rewards, and account state."
+    },
+    {
+      "key": "diagnostics",
+      "appleDataType": "Diagnostics",
+      "collected": true,
+      "linkedToUser": true,
+      "tracking": false,
+      "purposes": ["App Functionality", "Analytics"],
+      "examples": ["client errors", "crash-like diagnostics", "security audit logs"],
+      "sourceEvidence": ["server/routes/routes-client-errors.mjs", "docs/OPERATIONS_RUNBOOK.md"],
+      "operatorNote": "Used to debug app reliability, security events, and user-reported operational issues."
+    }
+  ],
+  "dataNotCollected": [
+    {
+      "key": "preciseLocation",
+      "appleDataType": "Location",
+      "collected": false,
+      "operatorNote": "No precise or approximate location feature is part of the launch app."
+    },
+    {
+      "key": "contacts",
+      "appleDataType": "Contacts",
+      "collected": false,
+      "operatorNote": "The launch app does not request address book access."
+    },
+    {
+      "key": "microphone",
+      "appleDataType": "Audio Data",
+      "collected": false,
+      "operatorNote": "The launch app does not record microphone audio."
+    },
+    {
+      "key": "paymentCardCredentials",
+      "appleDataType": "Financial Info",
+      "collected": false,
+      "operatorNote": "iOS payment credentials are processed by Apple; Qwish stores only order and transaction proof."
+    }
+  ]
+}

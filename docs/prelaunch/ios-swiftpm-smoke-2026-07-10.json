@@ -1,0 +1,140 @@
+{
+  "ok": true,
+  "createdAt": "2026-07-10T01:43:16.099Z",
+  "checklist": {
+    "items": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      14,
+      17,
+      18
+    ],
+    "satisfiedByThisEvidence": true,
+    "note": "Compile/runtime smoke only; does not satisfy simulator screenshots, StoreKit sandbox, or native animation visual review."
+  },
+  "iosRoot": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native",
+  "swift": {
+    "ok": true,
+    "command": "swift --version",
+    "stdout": "Apple Swift version 6.2.3 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)\nTarget: arm64-apple-macosx26.0",
+    "stderr": "swift-driver version: 1.127.14.1",
+    "durationMs": 467,
+    "error": null
+  },
+  "products": [
+    {
+      "product": "QwishCoreSmoke",
+      "ok": true,
+      "command": "swift run QwishCoreSmoke",
+      "durationMs": 747,
+      "stdoutTail": "QwishCoreSmoke passed",
+      "stderrTail": "[0/1] Planning build\nBuilding for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\nBuild of product 'QwishCoreSmoke' complete! (0.16s)",
+      "error": null
+    },
+    {
+      "product": "QwishUISmoke",
+      "ok": true,
+      "command": "swift run QwishUISmoke",
+      "durationMs": 6457,
+      "stdoutTail": "QwishUISmoke passed",
+      "stderrTail": "Building for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\n[1/4] Write sources\n[3/6] Compiling QwishUI QwishNativeScreens.swift\n[4/6] Emitting module QwishUI\n[4/7] Write Objects.LinkFileList\n[5/7] Linking QwishUISmoke\n[6/7] Applying QwishUISmoke\nBuild of product 'QwishUISmoke' complete! (4.93s)",
+      "error": null
+    },
+    {
+      "product": "QwishAppSmoke",
+      "ok": true,
+      "command": "swift run QwishAppSmoke",
+      "durationMs": 1587,
+      "stdoutTail": "QwishAppSmoke passed",
+      "stderrTail": "Building for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\n[1/4] Write Objects.LinkFileList\n[2/4] Linking QwishAppSmoke\n[3/4] Applying QwishAppSmoke\nBuild of product 'QwishAppSmoke' complete! (0.73s)",
+      "error": null
+    },
+    {
+      "product": "QwishAnimationSmoke",
+      "ok": true,
+      "command": "swift run QwishAnimationSmoke",
+      "durationMs": 529,
+      "stdoutTail": "QwishAnimationSmoke passed",
+      "stderrTail": "Building for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\nBuild of product 'QwishAnimationSmoke' complete! (0.10s)",
+      "error": null
+    }
+  ],
+  "nativeDeliveryAudit": {
+    "ok": true,
+    "checks": {
+      "xcodeNativeApplicationTarget": true,
+      "swiftUiMainEntry": true,
+      "localSwiftPackageLinked": true,
+      "nativeBundleConfiguration": true,
+      "noBundledWebEntry": true,
+      "noWrapperMarkersInNativeSources": true,
+      "noWrapperPackageDependencies": true,
+      "requiredNativeScreensRegistered": true,
+      "requiredNativeCaptureTargetsRegistered": true,
+      "nativeCaptureTargetLaunchSupported": true,
+      "nativeIpadRegularSidebarLayout": true,
+      "workspacePresent": true
+    },
+    "scannedFiles": [
+      "ios-native/Animation/QwishAnimationReviewManifest.json",
+      "ios-native/Package.swift",
+      "ios-native/QwishNative.xcodeproj/project.pbxproj",
+      "ios-native/QwishNative.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+      "ios-native/Sources/QwishAnimation/Resources/CreatureSheets/QwishNativeCreatureSheets.json",
+      "ios-native/Sources/QwishAnimationSmoke/main.swift",
+      "ios-native/Sources/QwishApp/QwishApp.swift",
+      "ios-native/Sources/QwishAppSmoke/main.swift",
+      "ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift",
+      "ios-native/Sources/QwishCore/QwishAPIClient.swift",
+      "ios-native/Sources/QwishCore/QwishAuthService.swift",
+      "ios-native/Sources/QwishCore/QwishDiagnosticsService.swift",
+      "ios-native/Sources/QwishCore/QwishGameService.swift",
+      "ios-native/Sources/QwishCore/QwishKeychainTokenStore.swift",
+      "ios-native/Sources/QwishCore/QwishModels.swift",
+      "ios-native/Sources/QwishCore/QwishStoreKitService.swift",
+      "ios-native/Sources/QwishCoreSmoke/main.swift",
+      "ios-native/Sources/QwishUI/QwishGameDashboardViewModel.swift",
+      "ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+      "ios-native/Sources/QwishUI/QwishSessionViewModel.swift",
+      "ios-native/Sources/QwishUI/QwishStoreKitViewModel.swift",
+      "ios-native/Sources/QwishUISmoke/main.swift",
+      "ios-native/StoreKit/QwishLaunch.storekit",
+      "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+      "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+      "ios-native/Xcode/Config/Debug.xcconfig",
+      "ios-native/Xcode/Config/Release.xcconfig",
+      "ios-native/Xcode/QwishApp/Assets.xcassets/AccentColor.colorset/Contents.json",
+      "ios-native/Xcode/QwishApp/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "ios-native/Xcode/QwishApp/Assets.xcassets/Contents.json",
+      "ios-native/Xcode/QwishApp/Assets.xcassets/LaunchBackground.colorset/Contents.json",
+      "ios-native/Xcode/QwishApp/Info.plist",
+      "ios-native/Xcode/QwishApp/QwishApp.entitlements"
+    ],
+    "scannedDependencyFiles": [
+      "package-lock.json",
+      "package.json"
+    ],
+    "forbiddenWrapperMatches": [],
+    "forbiddenDependencyMatches": [],
+    "evidenceFiles": {
+      "project": "ios-native/QwishNative.xcodeproj/project.pbxproj",
+      "workspace": "ios-native/QwishNative.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "infoPlist": "ios-native/Xcode/QwishApp/Info.plist",
+      "entitlements": "ios-native/Xcode/QwishApp/QwishApp.entitlements",
+      "debugConfig": "ios-native/Xcode/Config/Debug.xcconfig",
+      "releaseConfig": "ios-native/Xcode/Config/Release.xcconfig",
+      "packageJson": "package.json",
+      "packageLock": "package-lock.json",
+      "appEntry": "ios-native/Sources/QwishApp/QwishApp.swift",
+      "uiScreens": "ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+      "appSupport": "ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift"
+    },
+    "errors": []
+  },
+  "errors": []
+}

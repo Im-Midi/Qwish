@@ -1,0 +1,817 @@
+{
+  "ok": false,
+  "status": "no-go",
+  "createdAt": "2026-07-10T00:57:50.720Z",
+  "summary": {
+    "totalGates": 10,
+    "passed": 8,
+    "blockers": 2,
+    "blockerIds": [
+      "firewall-https",
+      "manual-e2e-happy-path"
+    ]
+  },
+  "gates": [
+    {
+      "id": "production-env",
+      "checklist": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Production env evidence is present.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/production-env-evidence-2026-06-04.json",
+      "details": {
+        "operator": "Codex",
+        "checkedAt": "2026-06-04T13:53:50.141Z",
+        "nodeEnv": "production",
+        "dataStore": "json",
+        "sessionSecret": {
+          "present": true,
+          "lengthAtLeast32": true,
+          "placeholder": false,
+          "strong": true
+        },
+        "adminPassword": {
+          "present": true,
+          "lengthAtLeast12": true,
+          "hasUpper": true,
+          "hasLower": true,
+          "hasDigit": true,
+          "hasSymbol": true,
+          "strong": true
+        },
+        "dangerousFlags": [
+          {
+            "key": "PET_PARADISE_ALLOW_FIRST_ADMIN",
+            "enabled": false
+          },
+          {
+            "key": "PET_PARADISE_DISABLE_RATELIMIT",
+            "enabled": false
+          },
+          {
+            "key": "PET_PARADISE_DISABLE_CSRF",
+            "enabled": false
+          },
+          {
+            "key": "PET_PARADISE_DISABLE_MODE_GATING",
+            "enabled": false
+          },
+          {
+            "key": "PET_PARADISE_DISABLE_STORE_LOCK",
+            "enabled": false
+          },
+          {
+            "key": "PAYMENT_STUB_AUTO_PAID",
+            "enabled": false
+          },
+          {
+            "key": "KNOWLEDGE_LADDER_FORCE_OPEN",
+            "enabled": false
+          }
+        ],
+        "mysql": {
+          "enabled": false,
+          "requiredPresent": [
+            {
+              "key": "MYSQL_HOST",
+              "present": true
+            },
+            {
+              "key": "MYSQL_USER",
+              "present": true
+            },
+            {
+              "key": "MYSQL_PASSWORD",
+              "present": true
+            },
+            {
+              "key": "MYSQL_DATABASE",
+              "present": true
+            }
+          ],
+          "passwordUsesDevDefault": false
+        },
+        "satisfiedByThisEvidence": true,
+        "warnings": [],
+        "errors": []
+      }
+    },
+    {
+      "id": "firewall-https",
+      "checklist": [
+        5
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "Firewall/HTTPS evidence is incomplete or rehearsal-only.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/network-evidence-2026-06-04.json",
+      "details": {
+        "url": "https://metal-ways-hunt.loca.lt/",
+        "healthUrl": "https://metal-ways-hunt.loca.lt/api/health",
+        "https": true,
+        "publicUrl": {
+          "hostname": "metal-ways-hunt.loca.lt",
+          "temporaryTunnel": true,
+          "privateOrLocal": false,
+          "classification": "temporary-tunnel",
+          "productionReady": false,
+          "error": "temporary tunnel URLs are rehearsal-only; rerun on the final production domain before launch"
+        },
+        "healthcheck": false,
+        "dns": {
+          "ok": false,
+          "required": false,
+          "skipped": true,
+          "hostname": "metal-ways-hunt.loca.lt",
+          "addresses": [],
+          "error": "DNS probe is required only for the final public HTTPS production domain"
+        },
+        "tls": {
+          "ok": false,
+          "required": false,
+          "skipped": true,
+          "hostname": "metal-ways-hunt.loca.lt",
+          "port": 443,
+          "authorized": false,
+          "authorizationError": null,
+          "subject": null,
+          "issuer": null,
+          "subjectaltname": null,
+          "validFrom": null,
+          "validTo": null,
+          "daysUntilExpiry": null,
+          "latencyMs": 0,
+          "error": "TLS certificate probe is required only for the final public HTTPS production domain"
+        },
+        "firewall": {
+          "ok": true,
+          "port": 5188,
+          "mode": "reverse-proxy",
+          "evidence": "Temporary localtunnel HTTPS reverse proxy to isolated local production-profile service on 127.0.0.1:5188; no real user data exposed; use only as prelaunch rehearsal, final domain must rerun.",
+          "allowedModes": [
+            "reverse-proxy",
+            "direct-public",
+            "internal-only"
+          ],
+          "error": null
+        },
+        "satisfiedByThisEvidence": false,
+        "errors": [
+          "temporary tunnel URLs are rehearsal-only; rerun on the final production domain before launch",
+          "healthcheck failed: expected HTTP 200 + status ok, got HTTP 503 + status null"
+        ]
+      }
+    },
+    {
+      "id": "external-backup",
+      "checklist": [
+        6
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "External backup latest pointers match the current rollback backup.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/external-backup-evidence-2026-06-13.json",
+      "details": {
+        "actualDestinations": 2,
+        "satisfiedByThisEvidence": true,
+        "expectedLatest": {
+          "ok": true,
+          "latest": "/Users/ng/pet-paradise-prelaunch-backups/latest-prelaunch-backup.json",
+          "backupDir": "/Users/ng/pet-paradise-prelaunch-backups/prelaunch-20260613-225234-839d4e54",
+          "backupName": "prelaunch-20260613-225234-839d4e54",
+          "commit": "839d4e541a3c78ab1ebce8b81562e2c8ae03ac77",
+          "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+          "error": null
+        },
+        "recordedSourceMatchesLatest": {
+          "backupDir": false,
+          "commit": false,
+          "dbSha256": true
+        },
+        "destinations": [
+          {
+            "destinationRoot": "/Users/ng/SynologyDrive/QwishBackup/prelaunch",
+            "backupDir": "/Users/ng/SynologyDrive/QwishBackup/prelaunch/prelaunch-20260613-171511-2d31b1e",
+            "verified": true,
+            "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+            "liveLatest": {
+              "destinationRoot": "/Users/ng/SynologyDrive/QwishBackup/prelaunch",
+              "evidenceBackupDir": "/Users/ng/SynologyDrive/QwishBackup/prelaunch/prelaunch-20260613-171511-2d31b1e",
+              "latest": "/Users/ng/SynologyDrive/QwishBackup/prelaunch/latest-prelaunch-backup.json",
+              "latestReadable": true,
+              "commit": "839d4e541a3c78ab1ebce8b81562e2c8ae03ac77",
+              "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+              "backupDir": "/Users/ng/SynologyDrive/QwishBackup/prelaunch/prelaunch-20260613-225234-839d4e54",
+              "sourceBackupDir": "/Users/ng/pet-paradise-prelaunch-backups/prelaunch-20260613-225234-839d4e54",
+              "commitMatchesLatest": true,
+              "dbMatchesLatest": true,
+              "backupNameMatchesLatest": true,
+              "sourceBackupMatchesLatest": true,
+              "ok": true,
+              "error": null
+            }
+          },
+          {
+            "destinationRoot": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch",
+            "backupDir": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch/prelaunch-20260613-171511-2d31b1e",
+            "verified": true,
+            "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+            "liveLatest": {
+              "destinationRoot": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch",
+              "evidenceBackupDir": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch/prelaunch-20260613-171511-2d31b1e",
+              "latest": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch/latest-prelaunch-backup.json",
+              "latestReadable": true,
+              "commit": "839d4e541a3c78ab1ebce8b81562e2c8ae03ac77",
+              "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+              "backupDir": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch/prelaunch-20260613-225234-839d4e54",
+              "sourceBackupDir": "/Users/ng/pet-paradise-prelaunch-backups/prelaunch-20260613-225234-839d4e54",
+              "commitMatchesLatest": true,
+              "dbMatchesLatest": true,
+              "backupNameMatchesLatest": true,
+              "sourceBackupMatchesLatest": true,
+              "ok": true,
+              "error": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "daily-backup-schedule",
+      "checklist": [
+        7
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Daily backup schedule evidence is present.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/daily-backup-schedule-evidence-2026-06-04.json",
+      "details": {
+        "scheduleInstalled": true,
+        "schedule": {
+          "ok": true,
+          "kind": "launchd",
+          "evidence": "LaunchAgent=com.qwish.pet-paradise.daily-backup; plist=/Users/ng/Library/LaunchAgents/com.qwish.pet-paradise.daily-backup.plist; StartCalendarInterval Hour=3 Minute=15; Action=/opt/homebrew/bin/node scripts/backup-daily.mjs --backup-root /Users/ng/pet-paradise-daily-backups --json; launchctl print gui/501/com.qwish.pet-paradise.daily-backup verified 2026-06-04",
+          "allowedKinds": [
+            "cron",
+            "systemd-timer",
+            "windows-task-scheduler",
+            "launchd",
+            "other"
+          ],
+          "error": null
+        },
+        "firstRun": {
+          "ok": true,
+          "dryRun": false,
+          "backupDir": "/Users/ng/pet-paradise-daily-backups/daily-20260604-214417",
+          "latest": "/Users/ng/pet-paradise-daily-backups/latest-daily-backup.json",
+          "db": {
+            "bytes": 313059,
+            "users": 23,
+            "audit": 286,
+            "clientErrors": 0,
+            "keys": 25,
+            "sha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+            "file": "db.json"
+          },
+          "included": {
+            "questionBank": true,
+            "learningPaths": true,
+            "prompts": true,
+            "creatures": true,
+            "creatureMoves": true,
+            "starShopSets": true
+          },
+          "retention": {
+            "retentionDays": 30,
+            "keepMin": 3,
+            "pruned": []
+          },
+          "error": null
+        },
+        "satisfiedByThisEvidence": true,
+        "errors": []
+      }
+    },
+    {
+      "id": "prelaunch-backup-verify",
+      "checklist": [
+        8,
+        27,
+        28
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Latest prelaunch backup verifies and restores in rehearsal.",
+      "evidence": "/Users/ng/pet-paradise-prelaunch-backups/latest-prelaunch-backup.json",
+      "details": {
+        "backupDir": "/Users/ng/pet-paradise-prelaunch-backups/prelaunch-20260613-225234-839d4e54",
+        "commit": "839d4e541a3c78ab1ebce8b81562e2c8ae03ac77",
+        "tag": "v1.0-rollback",
+        "db": {
+          "sha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+          "bytes": 313059,
+          "users": 23,
+          "audit": 286,
+          "clientErrors": 0,
+          "keys": 25
+        },
+        "restoreRemoved": true
+      }
+    },
+    {
+      "id": "test-status-recorded",
+      "checklist": [
+        11
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Test status evidence records 456 passing npm tests.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/test-status-evidence-2026-07-10.json",
+      "details": {
+        "command": "npm test",
+        "testedAt": "2026-07-10T00:56:18.771Z",
+        "tests": 456,
+        "pass": 456,
+        "fail": 0,
+        "skip": 0,
+        "cancelled": 0,
+        "todo": 0,
+        "testInventory": {
+          "ok": true,
+          "evidenceHash": "42784ccb784811cf45b0bdd36671d11316d3ab26b3f8fe985d4d2f63d33c3308",
+          "currentHash": "42784ccb784811cf45b0bdd36671d11316d3ab26b3f8fe985d4d2f63d33c3308",
+          "evidenceFileCount": 91,
+          "currentFileCount": 91
+        },
+        "sourceInventory": {
+          "ok": true,
+          "evidenceHash": "7ee096aebf5dfd51aebdb483a19a6974a28fc158c995d781df751a0da481f95b",
+          "currentHash": "7ee096aebf5dfd51aebdb483a19a6974a28fc158c995d781df751a0da481f95b",
+          "evidenceFileCount": 2261,
+          "currentFileCount": 2261,
+          "excluded": [
+            "docs/MACBOOK_MEMORY_HANDOFF.md",
+            "docs/prelaunch/"
+          ]
+        },
+        "errors": []
+      }
+    },
+    {
+      "id": "automated-browser-smoke",
+      "checklist": [
+        12,
+        13
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Automated browser smoke passed.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-smoke-2026-06-04.json",
+      "details": {
+        "views": 9,
+        "battleTurns": 12,
+        "consoleErrors": 0,
+        "runtimeExceptions": 0,
+        "failedRequests": 0
+      }
+    },
+    {
+      "id": "manual-e2e-happy-path",
+      "checklist": [
+        12
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "Manual Happy Path evidence is incomplete.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-evidence-2026-06-13.json",
+      "details": {
+        "operator": "Codex",
+        "url": "https://metal-ways-hunt.loca.lt",
+        "publicUrl": {
+          "hostname": "metal-ways-hunt.loca.lt",
+          "temporaryTunnel": true,
+          "privateOrLocal": false,
+          "classification": "temporary-tunnel",
+          "productionReady": false,
+          "error": "temporary tunnel URLs are rehearsal-only; rerun on the final production domain before launch"
+        },
+        "browser": "Chrome / MacBook Air",
+        "happyPathPassed": 15,
+        "happyPathFailed": 0,
+        "happyPathMissing": 0,
+        "caseCount": 15,
+        "manualReview": {
+          "animationReviewed": true,
+          "rewardsReviewed": true,
+          "feelReviewed": true
+        },
+        "artifactManifest": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/E2E_ARTIFACT_MANIFEST.json",
+          "ok": true,
+          "requiredCases": 15,
+          "requiredExtensions": [
+            ".png",
+            ".jpg",
+            ".jpeg",
+            ".mp4",
+            ".mov"
+          ],
+          "errors": []
+        },
+        "artifactDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13",
+        "requireArtifacts": true,
+        "artifactsSatisfied": false,
+        "launchReadiness": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/manual-e2e-launch-readiness.json",
+          "ok": false,
+          "checks": {
+            "zodiacWildCaptureBlocked": false,
+            "wildCaptureUsesUnifiedRules": false,
+            "zeroGifRuntimeConfirmed": false,
+            "webpSheetCssStepsConfirmed": false,
+            "shopGachaMacBookAirFitConfirmed": false,
+            "gachaUiQualityReviewed": false,
+            "assetLinksRendered": false,
+            "animationVisualQualityReviewed": false,
+            "rewardQuotaMathReviewed": false
+          },
+          "defects": {
+            "brokenImages": null,
+            "oversizedShopOrGachaLayout": null,
+            "gachaUiConfusing": null,
+            "gifRuntimeDependency": null,
+            "zodiacWildCaptureAllowed": null,
+            "animationGhostingOrBlackLine": null,
+            "rewardOrQuotaMismatch": null
+          },
+          "errors": [
+            "launch readiness ok must be true",
+            "launch readiness reviewedAt must be an ISO timestamp",
+            "launch readiness manualRun metadata invalid: manualRun.manualRunSessionId must be a real stable id with at least 8 characters; manualRun.deviceProfile must identify the reviewed device or viewport; manualRun.appCommit must be a real git commit hash for the reviewed build; manualRun.accountPool must list the real QA accounts used in the run; manualRun.startedAt must be an ISO timestamp; manualRun.completedAt must be an ISO timestamp; manualRun.allCasesFromSameRunConfirmed must be true; manualRun.allArtifactsFromSameRunConfirmed must be true",
+            "launch readiness checks must be true: zodiacWildCaptureBlocked, wildCaptureUsesUnifiedRules, zeroGifRuntimeConfirmed, webpSheetCssStepsConfirmed, shopGachaMacBookAirFitConfirmed, gachaUiQualityReviewed, assetLinksRendered, animationVisualQualityReviewed, rewardQuotaMathReviewed",
+            "launch readiness defects must be false: brokenImages, oversizedShopOrGachaLayout, gachaUiConfusing, gifRuntimeDependency, zodiacWildCaptureAllowed, animationGhostingOrBlackLine, rewardOrQuotaMismatch",
+            "launch readiness caseReviews invalid: E2E-PP-HP-01 caseReview.passed must be true; E2E-PP-HP-01 caseReview.artifactReviewed must be true; E2E-PP-HP-01 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-01 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-02 caseReview.passed must be true; E2E-PP-HP-02 caseReview.artifactReviewed must be true; E2E-PP-HP-02 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-02 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-03 caseReview.passed must be true; E2E-PP-HP-03 caseReview.artifactReviewed must be true; E2E-PP-HP-03 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-03 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-04 caseReview.passed must be true; E2E-PP-HP-04 caseReview.artifactReviewed must be true; E2E-PP-HP-04 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-04 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-05 caseReview.passed must be true; E2E-PP-HP-05 caseReview.artifactReviewed must be true; E2E-PP-HP-05 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-05 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-06 caseReview.passed must be true; E2E-PP-HP-06 caseReview.artifactReviewed must be true; E2E-PP-HP-06 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-06 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-07 caseReview.passed must be true; E2E-PP-HP-07 caseReview.artifactReviewed must be true; E2E-PP-HP-07 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-07 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-08 caseReview.passed must be true; E2E-PP-HP-08 caseReview.artifactReviewed must be true; E2E-PP-HP-08 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-08 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-09 caseReview.passed must be true; E2E-PP-HP-09 caseReview.artifactReviewed must be true; E2E-PP-HP-09 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-09 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-10 caseReview.passed must be true; E2E-PP-HP-10 caseReview.artifactReviewed must be true; E2E-PP-HP-10 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-10 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-11 caseReview.passed must be true; E2E-PP-HP-11 caseReview.artifactReviewed must be true; E2E-PP-HP-11 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-11 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-12 caseReview.passed must be true; E2E-PP-HP-12 caseReview.artifactReviewed must be true; E2E-PP-HP-12 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-12 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-13 caseReview.passed must be true; E2E-PP-HP-13 caseReview.artifactReviewed must be true; E2E-PP-HP-13 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-13 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-14 caseReview.passed must be true; E2E-PP-HP-14 caseReview.artifactReviewed must be true; E2E-PP-HP-14 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-14 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-15 caseReview.passed must be true; E2E-PP-HP-15 caseReview.artifactReviewed must be true; E2E-PP-HP-15 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-15 artifact sha256 is unavailable for caseReview binding"
+          ]
+        },
+        "missingArtifacts": [
+          "E2E-PP-HP-01",
+          "E2E-PP-HP-02",
+          "E2E-PP-HP-03",
+          "E2E-PP-HP-04",
+          "E2E-PP-HP-05",
+          "E2E-PP-HP-06",
+          "E2E-PP-HP-07",
+          "E2E-PP-HP-08",
+          "E2E-PP-HP-09",
+          "E2E-PP-HP-10",
+          "E2E-PP-HP-11",
+          "E2E-PP-HP-12",
+          "E2E-PP-HP-13",
+          "E2E-PP-HP-14",
+          "E2E-PP-HP-15"
+        ],
+        "readinessPreflight": {
+          "exists": true,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-readiness-2026-06-05.json",
+          "ok": true,
+          "readyForHumanRun": true,
+          "replacesManualEvidence": false,
+          "caseCount": 15,
+          "requiredHappyPaths": 15,
+          "screenshotDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-readiness-artifacts-2026-06-05",
+          "consoleErrors": 0,
+          "runtimeExceptions": 0,
+          "failedRequests": 0,
+          "errors": []
+        },
+        "shopGachaLayoutDiagnostics": {
+          "exists": true,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/shop-gacha-layout-diagnostics-2026-06-06.json",
+          "ok": true,
+          "replacesManualEvidence": false,
+          "runsPassed": 4,
+          "runsTotal": 4,
+          "scenarios": [
+            {
+              "scenario": "gacha",
+              "viewport": "macbook-air",
+              "ok": true,
+              "screenshot": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/shop-gacha-layout-screenshots-2026-06-06/gacha-macbook-air.png",
+              "overflow": 0,
+              "criticalInViewport": true,
+              "brokenImages": 0
+            },
+            {
+              "scenario": "equipment",
+              "viewport": "macbook-air",
+              "ok": true,
+              "screenshot": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/shop-gacha-layout-screenshots-2026-06-06/equipment-macbook-air.png",
+              "overflow": 0,
+              "criticalInViewport": true,
+              "brokenImages": 0
+            },
+            {
+              "scenario": "gacha",
+              "viewport": "mobile-ios",
+              "ok": true,
+              "screenshot": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/shop-gacha-layout-screenshots-2026-06-06/gacha-mobile-ios.png",
+              "overflow": 0,
+              "criticalInViewport": true,
+              "brokenImages": 0
+            },
+            {
+              "scenario": "equipment",
+              "viewport": "mobile-ios",
+              "ok": true,
+              "screenshot": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/shop-gacha-layout-screenshots-2026-06-06/equipment-mobile-ios.png",
+              "overflow": 0,
+              "criticalInViewport": true,
+              "brokenImages": 0
+            }
+          ],
+          "overflowMax": 0,
+          "brokenImages": 0,
+          "consoleErrors": 0,
+          "runtimeExceptions": 0,
+          "networkFailures": 0,
+          "errors": []
+        },
+        "manualE2eDiagnostics": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-diagnostics-2026-06-13.json",
+          "available": true,
+          "ok": false,
+          "status": "blocked",
+          "checkedAt": "2026-06-13T14:41:26.835Z",
+          "publicUrl": {
+            "classification": "temporary-tunnel",
+            "productionReady": false,
+            "error": "temporary tunnel URLs are rehearsal-only; rerun manual Happy Path on the final public production domain before launch"
+          },
+          "artifactDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13",
+          "artifacts": {
+            "ok": false,
+            "valid": 0,
+            "total": 15,
+            "missing": [
+              "E2E-PP-HP-01",
+              "E2E-PP-HP-02",
+              "E2E-PP-HP-03",
+              "E2E-PP-HP-04",
+              "E2E-PP-HP-05",
+              "E2E-PP-HP-06",
+              "E2E-PP-HP-07",
+              "E2E-PP-HP-08",
+              "E2E-PP-HP-09",
+              "E2E-PP-HP-10",
+              "E2E-PP-HP-11",
+              "E2E-PP-HP-12",
+              "E2E-PP-HP-13",
+              "E2E-PP-HP-14",
+              "E2E-PP-HP-15"
+            ],
+            "invalid": [],
+            "duplicateGroups": []
+          },
+          "readiness": {
+            "ok": false,
+            "present": true,
+            "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/manual-e2e-launch-readiness.json",
+            "errors": [
+              "launch readiness ok must be true",
+              "launch readiness reviewedAt must be an ISO timestamp",
+              "launch readiness manualRun metadata invalid: manualRun.manualRunSessionId must be a real stable id with at least 8 characters; manualRun.deviceProfile must identify the reviewed device or viewport; manualRun.appCommit must be a real git commit hash for the reviewed build; manualRun.accountPool must list the real QA accounts used in the run; manualRun.startedAt must be an ISO timestamp; manualRun.completedAt must be an ISO timestamp; manualRun.allCasesFromSameRunConfirmed must be true; manualRun.allArtifactsFromSameRunConfirmed must be true",
+              "launch readiness checks must be true: zodiacWildCaptureBlocked, wildCaptureUsesUnifiedRules, zeroGifRuntimeConfirmed, webpSheetCssStepsConfirmed, shopGachaMacBookAirFitConfirmed, gachaUiQualityReviewed, assetLinksRendered, animationVisualQualityReviewed, rewardQuotaMathReviewed",
+              "launch readiness defects must be false: brokenImages, oversizedShopOrGachaLayout, gachaUiConfusing, gifRuntimeDependency, zodiacWildCaptureAllowed, animationGhostingOrBlackLine, rewardOrQuotaMismatch",
+              "launch readiness caseReviews invalid: E2E-PP-HP-01 caseReview.passed must be true; E2E-PP-HP-01 caseReview.artifactReviewed must be true; E2E-PP-HP-01 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-01 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-02 caseReview.passed must be true; E2E-PP-HP-02 caseReview.artifactReviewed must be true; E2E-PP-HP-02 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-02 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-03 caseReview.passed must be true; E2E-PP-HP-03 caseReview.artifactReviewed must be true; E2E-PP-HP-03 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-03 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-04 caseReview.passed must be true; E2E-PP-HP-04 caseReview.artifactReviewed must be true; E2E-PP-HP-04 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-04 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-05 caseReview.passed must be true; E2E-PP-HP-05 caseReview.artifactReviewed must be true; E2E-PP-HP-05 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-05 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-06 caseReview.passed must be true; E2E-PP-HP-06 caseReview.artifactReviewed must be true; E2E-PP-HP-06 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-06 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-07 caseReview.passed must be true; E2E-PP-HP-07 caseReview.artifactReviewed must be true; E2E-PP-HP-07 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-07 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-08 caseReview.passed must be true; E2E-PP-HP-08 caseReview.artifactReviewed must be true; E2E-PP-HP-08 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-08 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-09 caseReview.passed must be true; E2E-PP-HP-09 caseReview.artifactReviewed must be true; E2E-PP-HP-09 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-09 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-10 caseReview.passed must be true; E2E-PP-HP-10 caseReview.artifactReviewed must be true; E2E-PP-HP-10 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-10 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-11 caseReview.passed must be true; E2E-PP-HP-11 caseReview.artifactReviewed must be true; E2E-PP-HP-11 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-11 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-12 caseReview.passed must be true; E2E-PP-HP-12 caseReview.artifactReviewed must be true; E2E-PP-HP-12 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-12 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-13 caseReview.passed must be true; E2E-PP-HP-13 caseReview.artifactReviewed must be true; E2E-PP-HP-13 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-13 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-14 caseReview.passed must be true; E2E-PP-HP-14 caseReview.artifactReviewed must be true; E2E-PP-HP-14 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-14 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-15 caseReview.passed must be true; E2E-PP-HP-15 caseReview.artifactReviewed must be true; E2E-PP-HP-15 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-15 artifact sha256 is unavailable for caseReview binding"
+            ]
+          },
+          "recommendationCount": 5,
+          "recommendations": [
+            "Rerun the manual Happy Path on the final public HTTPS production domain; temporary tunnels and private/local URLs remain rehearsal-only.",
+            "Create one valid formal PNG/JPEG/MP4/MOV artifact for each of the 15 Happy Path cases in the manual-e2e-artifacts directory, with no duplicate file content.",
+            "Fill manual-e2e-launch-readiness.json after the human run, including manualRun metadata, readiness checks, defect flags, and artifact-bound caseReviews.",
+            "Latest manual E2E evidence errors: temporary tunnel URLs are rehearsal-only; rerun manual Happy Path on the final public production domain before launch; missing Happy Path artifacts: E2E-PP-HP-01, E2E-PP-HP-02, E2E-PP-HP-03, E2E-PP-HP-04, E2E-PP-HP-05, E2E-PP-HP-06, E2E-PP-HP-07, E2E-PP-HP-08, E2E-PP-HP-09, E2E-PP-HP-10, E2E-PP-HP-11, E2E-PP-HP-12, E2E-PP-HP-13, E2E-PP-HP-14, E2E-PP-HP-15; launch readiness attestation failed: launch readiness ok must be true; launch readiness reviewedAt must be an ISO timestamp; launch readiness manualRun metadata invalid: manualRun.manualRunSessionId must be a real stable id with at least 8 characters; manualRun.deviceProfile must identify the reviewed device or viewport; manualRun.appCommit must be a real git commit hash for the reviewed build; manualRun.accountPool must list the real QA accounts used in the run; manualRun.startedAt must be an ISO timestamp; manualRun.completedAt must be an ISO timestamp; manualRun.allCasesFromSameRunConfirmed must be true; manualRun.allArtifactsFromSameRunConfirmed must be true; launch readiness checks must be true: zodiacWildCaptureBlocked, wildCaptureUsesUnifiedRules, zeroGifRuntimeConfirmed, webpSheetCssStepsConfirmed, shopGachaMacBookAirFitConfirmed, gachaUiQualityReviewed, assetLinksRendered, animationVisualQualityReviewed, rewardQuotaMathReviewed; launch readiness defects must be false: brokenImages, oversizedShopOrGachaLayout, gachaUiConfusing, gifRuntimeDependency, zodiacWildCaptureAllowed, animationGhostingOrBlackLine, rewardOrQuotaMismatch; launch readiness caseReviews invalid: E2E-PP-HP-01 caseReview.passed must be true; E2E-PP-HP-01 caseReview.artifactReviewed must be true; E2E-PP-HP-01 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-01 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-02 caseReview.passed must be true; E2E-PP-HP-02 caseReview.artifactReviewed must be true; E2E-PP-HP-02 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-02 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-03 caseReview.passed must be true; E2E-PP-HP-03 caseReview.artifactReviewed must be true; E2E-PP-HP-03 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-03 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-04 caseReview.passed must be true; E2E-PP-HP-04 caseReview.artifactReviewed must be true; E2E-PP-HP-04 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-04 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-05 caseReview.passed must be true; E2E-PP-HP-05 caseReview.artifactReviewed must be true; E2E-PP-HP-05 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-05 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-06 caseReview.passed must be true; E2E-PP-HP-06 caseReview.artifactReviewed must be true; E2E-PP-HP-06 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-06 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-07 caseReview.passed must be true; E2E-PP-HP-07 caseReview.artifactReviewed must be true; E2E-PP-HP-07 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-07 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-08 caseReview.passed must be true; E2E-PP-HP-08 caseReview.artifactReviewed must be true; E2E-PP-HP-08 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-08 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-09 caseReview.passed must be true; E2E-PP-HP-09 caseReview.artifactReviewed must be true; E2E-PP-HP-09 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-09 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-10 caseReview.passed must be true; E2E-PP-HP-10 caseReview.artifactReviewed must be true; E2E-PP-HP-10 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-10 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-11 caseReview.passed must be true; E2E-PP-HP-11 caseReview.artifactReviewed must be true; E2E-PP-HP-11 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-11 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-12 caseReview.passed must be true; E2E-PP-HP-12 caseReview.artifactReviewed must be true; E2E-PP-HP-12 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-12 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-13 caseReview.passed must be true; E2E-PP-HP-13 caseReview.artifactReviewed must be true; E2E-PP-HP-13 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-13 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-14 caseReview.passed must be true; E2E-PP-HP-14 caseReview.artifactReviewed must be true; E2E-PP-HP-14 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-14 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-15 caseReview.passed must be true; E2E-PP-HP-15 caseReview.artifactReviewed must be true; E2E-PP-HP-15 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-15 artifact sha256 is unavailable for caseReview binding",
+            "After the final-domain human run, formal artifacts, and readiness attestation are saved, rerun prelaunch:manual-e2e-evidence and then launch:gate."
+          ],
+          "summary": "Manual E2E evidence still needs final-domain run, formal artifacts, or launch readiness fixes.",
+          "error": null
+        },
+        "satisfiedByThisEvidence": false,
+        "errors": [
+          "temporary tunnel URLs are rehearsal-only; rerun manual Happy Path on the final public production domain before launch",
+          "missing Happy Path artifacts: E2E-PP-HP-01, E2E-PP-HP-02, E2E-PP-HP-03, E2E-PP-HP-04, E2E-PP-HP-05, E2E-PP-HP-06, E2E-PP-HP-07, E2E-PP-HP-08, E2E-PP-HP-09, E2E-PP-HP-10, E2E-PP-HP-11, E2E-PP-HP-12, E2E-PP-HP-13, E2E-PP-HP-14, E2E-PP-HP-15",
+          "launch readiness attestation failed: launch readiness ok must be true; launch readiness reviewedAt must be an ISO timestamp; launch readiness manualRun metadata invalid: manualRun.manualRunSessionId must be a real stable id with at least 8 characters; manualRun.deviceProfile must identify the reviewed device or viewport; manualRun.appCommit must be a real git commit hash for the reviewed build; manualRun.accountPool must list the real QA accounts used in the run; manualRun.startedAt must be an ISO timestamp; manualRun.completedAt must be an ISO timestamp; manualRun.allCasesFromSameRunConfirmed must be true; manualRun.allArtifactsFromSameRunConfirmed must be true; launch readiness checks must be true: zodiacWildCaptureBlocked, wildCaptureUsesUnifiedRules, zeroGifRuntimeConfirmed, webpSheetCssStepsConfirmed, shopGachaMacBookAirFitConfirmed, gachaUiQualityReviewed, assetLinksRendered, animationVisualQualityReviewed, rewardQuotaMathReviewed; launch readiness defects must be false: brokenImages, oversizedShopOrGachaLayout, gachaUiConfusing, gifRuntimeDependency, zodiacWildCaptureAllowed, animationGhostingOrBlackLine, rewardOrQuotaMismatch; launch readiness caseReviews invalid: E2E-PP-HP-01 caseReview.passed must be true; E2E-PP-HP-01 caseReview.artifactReviewed must be true; E2E-PP-HP-01 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-01 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-02 caseReview.passed must be true; E2E-PP-HP-02 caseReview.artifactReviewed must be true; E2E-PP-HP-02 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-02 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-03 caseReview.passed must be true; E2E-PP-HP-03 caseReview.artifactReviewed must be true; E2E-PP-HP-03 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-03 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-04 caseReview.passed must be true; E2E-PP-HP-04 caseReview.artifactReviewed must be true; E2E-PP-HP-04 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-04 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-05 caseReview.passed must be true; E2E-PP-HP-05 caseReview.artifactReviewed must be true; E2E-PP-HP-05 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-05 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-06 caseReview.passed must be true; E2E-PP-HP-06 caseReview.artifactReviewed must be true; E2E-PP-HP-06 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-06 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-07 caseReview.passed must be true; E2E-PP-HP-07 caseReview.artifactReviewed must be true; E2E-PP-HP-07 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-07 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-08 caseReview.passed must be true; E2E-PP-HP-08 caseReview.artifactReviewed must be true; E2E-PP-HP-08 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-08 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-09 caseReview.passed must be true; E2E-PP-HP-09 caseReview.artifactReviewed must be true; E2E-PP-HP-09 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-09 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-10 caseReview.passed must be true; E2E-PP-HP-10 caseReview.artifactReviewed must be true; E2E-PP-HP-10 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-10 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-11 caseReview.passed must be true; E2E-PP-HP-11 caseReview.artifactReviewed must be true; E2E-PP-HP-11 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-11 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-12 caseReview.passed must be true; E2E-PP-HP-12 caseReview.artifactReviewed must be true; E2E-PP-HP-12 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-12 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-13 caseReview.passed must be true; E2E-PP-HP-13 caseReview.artifactReviewed must be true; E2E-PP-HP-13 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-13 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-14 caseReview.passed must be true; E2E-PP-HP-14 caseReview.artifactReviewed must be true; E2E-PP-HP-14 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-14 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-15 caseReview.passed must be true; E2E-PP-HP-15 caseReview.artifactReviewed must be true; E2E-PP-HP-15 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-15 artifact sha256 is unavailable for caseReview binding"
+        ]
+      }
+    },
+    {
+      "id": "console-f12",
+      "checklist": [
+        13
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Manual/production F12 Console evidence is present.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/console-evidence-2026-06-04.json",
+      "details": {
+        "operator": "Codex",
+        "url": "http://127.0.0.1:52915",
+        "browser": "Google Chrome CDP automated prelaunch smoke / MacBook Air",
+        "pages": {
+          "home": {
+            "key": "home",
+            "label": "首页",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Automated Chrome CDP smoke opened home view; consoleErrors=0 runtimeExceptions=0 failedRequests=0 in docs/prelaunch/browser-smoke-2026-06-04.json",
+            "error": null
+          },
+          "battle": {
+            "key": "battle",
+            "label": "战斗",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Automated Chrome CDP smoke exercised wild encounter and battle API; battle.turns=12; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+            "error": null
+          },
+          "warehouse": {
+            "key": "warehouse",
+            "label": "仓库",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Automated Chrome CDP smoke opened warehouse view; selector #warehouseView visible; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+            "error": null
+          },
+          "pokedex": {
+            "key": "pokedex",
+            "label": "图鉴",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Automated Chrome CDP smoke opened pokedex view; selector #pokedexView visible; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+            "error": null
+          },
+          "training": {
+            "key": "training",
+            "label": "训练",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Automated Chrome CDP smoke opened training view; selector #trainingView visible; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+            "error": null
+          }
+        },
+        "requiredPages": [
+          "home",
+          "battle",
+          "warehouse",
+          "pokedex",
+          "training"
+        ],
+        "satisfiedByThisEvidence": true,
+        "errors": []
+      }
+    },
+    {
+      "id": "browser-matrix",
+      "checklist": [
+        14
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Browser matrix evidence is present.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-evidence-2026-06-05.json",
+      "details": {
+        "operator": "Codex",
+        "url": "http://127.0.0.1:5304/",
+        "browsers": {
+          "chrome": {
+            "key": "chrome",
+            "label": "Chrome",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Chrome 148.0.7778.216 / MacBook Air / pass: existing production screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png",
+            "installed": true,
+            "version": "148.0.7778.216",
+            "path": "/Applications/Google Chrome.app",
+            "screenshot": {
+              "key": "chrome",
+              "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png",
+              "exists": true,
+              "bytes": 227058,
+              "validSignature": true,
+              "width": 1440,
+              "height": 1000,
+              "dimensionsOk": true,
+              "ok": true,
+              "error": null
+            },
+            "error": null
+          },
+          "firefox": {
+            "key": "firefox",
+            "label": "Firefox",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Firefox 151.0.3 / MacBook Air / pass: existing production screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png",
+            "installed": true,
+            "version": "151.0.3",
+            "path": "/Applications/Firefox.app",
+            "screenshot": {
+              "key": "firefox",
+              "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png",
+              "exists": true,
+              "bytes": 184050,
+              "validSignature": true,
+              "width": 1440,
+              "height": 1000,
+              "dimensionsOk": true,
+              "ok": true,
+              "error": null
+            },
+            "error": null
+          },
+          "edge": {
+            "key": "edge",
+            "label": "Edge",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Edge 149.0.4022.52 / MacBook Air / pass: headless Edge screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+            "installed": true,
+            "version": "149.0.4022.52",
+            "path": "/Applications/Microsoft Edge.app",
+            "screenshot": {
+              "key": "edge",
+              "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+              "exists": true,
+              "bytes": 226872,
+              "validSignature": true,
+              "width": 1440,
+              "height": 1000,
+              "dimensionsOk": true,
+              "ok": true,
+              "error": null
+            },
+            "error": null
+          }
+        },
+        "screenshotsSatisfied": true,
+        "screenshots": {
+          "chrome": {
+            "key": "chrome",
+            "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png",
+            "exists": true,
+            "bytes": 227058,
+            "validSignature": true,
+            "width": 1440,
+            "height": 1000,
+            "dimensionsOk": true,
+            "ok": true,
+            "error": null
+          },
+          "firefox": {
+            "key": "firefox",
+            "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png",
+            "exists": true,
+            "bytes": 184050,
+            "validSignature": true,
+            "width": 1440,
+            "height": 1000,
+            "dimensionsOk": true,
+            "ok": true,
+            "error": null
+          },
+          "edge": {
+            "key": "edge",
+            "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+            "exists": true,
+            "bytes": 226872,
+            "validSignature": true,
+            "width": 1440,
+            "height": 1000,
+            "dimensionsOk": true,
+            "ok": true,
+            "error": null
+          }
+        },
+        "requireScreenshots": true,
+        "satisfiedByThisEvidence": true,
+        "errors": []
+      }
+    }
+  ]
+}

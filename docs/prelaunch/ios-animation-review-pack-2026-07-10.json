@@ -1,0 +1,208 @@
+{
+  "ok": false,
+  "status": "blocked-before-native-animation-recording",
+  "createdAt": "2026-07-10T00:49:31.995Z",
+  "reportFile": "docs/prelaunch/ios-animation-review-pack-2026-07-10.json",
+  "markdownFile": "docs/prelaunch/ios-animation-review-pack-2026-07-10.md",
+  "operatorChecklist": "docs/prelaunch/ios-animation-operator-checklist-2026-07-10.md",
+  "operatorChecklistWritten": false,
+  "operatorChecklistPreserved": true,
+  "recordingShell": "docs/prelaunch/ios-animation-recording-2026-07-10.sh",
+  "visualQualityBindingHelper": "docs/prelaunch/ios-animation-bind-quality-2026-07-10.mjs",
+  "reviewDir": "docs/prelaunch/ios-animation-review-2026-07-10",
+  "captureSessionManifest": "docs/prelaunch/ios-animation-review-2026-07-10/ios-animation-capture-session.json",
+  "notLaunchEvidence": true,
+  "replacesAnimationEvidence": false,
+  "requiresFullXcode": true,
+  "requiresNativeMedia": true,
+  "requiresVisualQualityAttestation": true,
+  "requiresHumanNavigation": true,
+  "requiresHumanReview": true,
+  "supportsAutomatedRecording": true,
+  "autoRecord": false,
+  "recordDurationSeconds": 8,
+  "recordWarmupSeconds": 3,
+  "operator": "NG",
+  "device": "Pending Xcode 26 iPhone simulator",
+  "backendUrl": "https://qwish.example.com",
+  "backendUrlOk": false,
+  "renderer": "SwiftUI Canvas",
+  "scheme": "Qwish",
+  "configuration": "Debug",
+  "dateLabel": "2026-07-10",
+  "reviewManifest": "ios-native/Animation/QwishAnimationReviewManifest.json",
+  "requiredReviews": [
+    "movement",
+    "capture",
+    "battle",
+    "gacha"
+  ],
+  "requiredMediaFiles": [
+    "ios-animation-movement{.png,.jpg,.jpeg,.mp4,.mov}",
+    "ios-animation-capture{.png,.jpg,.jpeg,.mp4,.mov}",
+    "ios-animation-battle{.png,.jpg,.jpeg,.mp4,.mov}",
+    "ios-animation-gacha{.png,.jpg,.jpeg,.mp4,.mov}"
+  ],
+  "visualDefectRubric": {
+    "movement": [
+      {
+        "key": "spriteClarity",
+        "requiredObservation": "Review walking/path movement at normal speed and after route turns.",
+        "passCondition": "Sprite edges remain crisp with no overscaled blur, no eye-line artifacts, and no frame jitter.",
+        "blockingDefects": [
+          "blurOrOverscaledSprite",
+          "blackLineArtifacts",
+          "frameJitter",
+          "gifFallback",
+          "webPreviewArtifact"
+        ]
+      },
+      {
+        "key": "nativePlayback",
+        "requiredObservation": "Confirm the recording comes from QwishNative.xcodeproj on simulator/device.",
+        "passCondition": "Playback uses the native sprite sheet renderer, not a browser preview or GIF fallback.",
+        "blockingDefects": [
+          "gifFallback",
+          "webPreviewArtifact"
+        ]
+      }
+    ],
+    "capture": [
+      {
+        "key": "throwAndResolve",
+        "requiredObservation": "Review the capture card throw, hit feedback, and success/fail resolve.",
+        "passCondition": "Timing is readable and previous motion paths do not remain as ghost layers.",
+        "blockingDefects": [
+          "retainedGhosting",
+          "frameJitter",
+          "gifFallback",
+          "webPreviewArtifact"
+        ]
+      },
+      {
+        "key": "controlsVisibility",
+        "requiredObservation": "Check that capture controls, HP, and prompts stay visible during effects.",
+        "passCondition": "Effects do not hide or cover required native controls.",
+        "blockingDefects": [
+          "webPreviewArtifact"
+        ]
+      }
+    ],
+    "battle": [
+      {
+        "key": "impactLayering",
+        "requiredObservation": "Review attack, hit, damage, and PK effect layering.",
+        "passCondition": "Effects read clearly without black frame lines, retained ghosting, or jitter.",
+        "blockingDefects": [
+          "blackLineArtifacts",
+          "retainedGhosting",
+          "frameJitter",
+          "gifFallback",
+          "webPreviewArtifact"
+        ]
+      },
+      {
+        "key": "spriteIntegrity",
+        "requiredObservation": "Pause during heavy effects and inspect creature eyes/edges.",
+        "passCondition": "No black-line frame artifact appears on eyes or sprite edges.",
+        "blockingDefects": [
+          "blackLineArtifacts",
+          "blurOrOverscaledSprite"
+        ]
+      }
+    ],
+    "gacha": [
+      {
+        "key": "revealClarity",
+        "requiredObservation": "Review card flip, summon reveal, rare glow, and final pet pose.",
+        "passCondition": "Reveal is readable, crisp, and does not leave old angle/layer residue.",
+        "blockingDefects": [
+          "blurOrOverscaledSprite",
+          "blackLineArtifacts",
+          "retainedGhosting",
+          "gifFallback",
+          "webPreviewArtifact"
+        ]
+      },
+      {
+        "key": "nativeUiFit",
+        "requiredObservation": "Check MacBook Air-sized layout equivalent and iPhone safe-area fit in native UI.",
+        "passCondition": "Animation stays inside native bounds and controls remain visible.",
+        "blockingDefects": [
+          "webPreviewArtifact"
+        ]
+      }
+    ]
+  },
+  "qualityAttestationFile": "ios-animation-visual-quality.json",
+  "manifestCheck": {
+    "ok": true,
+    "rendererAllowed": true,
+    "rendererMatchesManifest": true,
+    "missingReviews": [],
+    "missingRequiredFiles": [],
+    "missingQualityChecks": [],
+    "missingDefectFlags": [],
+    "missingCaptureMetadata": [],
+    "renderQualityErrors": [],
+    "errors": []
+  },
+  "xcodeProbe": {
+    "ok": false,
+    "skipped": false,
+    "developerDir": "/Library/Developer/CommandLineTools",
+    "version": null,
+    "project": {
+      "ok": false,
+      "schemes": [],
+      "targets": []
+    },
+    "simulators": [],
+    "errors": [
+      "xcodebuild -version failed: Command failed: xcodebuild -version\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n; xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance",
+      "xcodebuild -list failed: Command failed: xcodebuild -list -project /Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/QwishNative.xcodeproj -json\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n; xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance",
+      "xcrun simctl list failed: Command failed: xcrun simctl list devices available --json\nxcrun: error: unable to find utility \"simctl\", not a developer tool or in PATH\n; xcrun: error: unable to find utility \"simctl\", not a developer tool or in PATH",
+      "active developer directory is not full Xcode: /Library/Developer/CommandLineTools"
+    ]
+  },
+  "operatorChecklistResult": {
+    "file": "docs/prelaunch/ios-animation-operator-checklist-2026-07-10.md",
+    "written": false,
+    "preserved": true
+  },
+  "templates": [
+    {
+      "file": "docs/prelaunch/ios-animation-review-2026-07-10/ios-animation-review-guide.md",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-animation-review-2026-07-10/ios-animation-visual-quality.json",
+      "written": false,
+      "preserved": true
+    },
+    {
+      "file": "docs/prelaunch/ios-animation-recording-2026-07-10.sh",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-animation-bind-quality-2026-07-10.mjs",
+      "written": true,
+      "preserved": false
+    }
+  ],
+  "nextCommands": [
+    "bash docs/prelaunch/ios-animation-recording-2026-07-10.sh",
+    "node docs/prelaunch/ios-animation-bind-quality-2026-07-10.mjs",
+    "npm run ios:animation-evidence -- --operator \"NG\" --device \"Pending Xcode 26 iPhone simulator\" --renderer \"SwiftUI Canvas\" --review-dir docs/prelaunch/ios-animation-review-2026-07-10 --operator-checklist docs/prelaunch/ios-animation-operator-checklist-2026-07-10.md --report docs/prelaunch/ios-animation-evidence-2026-07-10.json --json",
+    "npm run ios:gate -- --json"
+  ],
+  "errors": [
+    "backend URL must be a real HTTPS URL and must not be an example placeholder",
+    "xcodebuild -version failed: Command failed: xcodebuild -version\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n; xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance",
+    "xcodebuild -list failed: Command failed: xcodebuild -list -project /Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/QwishNative.xcodeproj -json\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n; xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance",
+    "xcrun simctl list failed: Command failed: xcrun simctl list devices available --json\nxcrun: error: unable to find utility \"simctl\", not a developer tool or in PATH\n; xcrun: error: unable to find utility \"simctl\", not a developer tool or in PATH",
+    "active developer directory is not full Xcode: /Library/Developer/CommandLineTools"
+  ]
+}

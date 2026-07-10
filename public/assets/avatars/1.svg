@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- 1: 小学男生 蓝色短袖、棕发、笑脸 -->
+  <rect width="64" height="64" fill="#f5fff8"/>
+  <!-- 头发 棕色 -->
+  <rect x="20" y="12" width="24" height="4" fill="#7a4a20"/>
+  <rect x="16" y="16" width="32" height="6" fill="#7a4a20"/>
+  <rect x="16" y="22" width="4" height="4" fill="#7a4a20"/>
+  <rect x="44" y="22" width="4" height="4" fill="#7a4a20"/>
+  <!-- 脸 -->
+  <rect x="20" y="22" width="24" height="18" fill="#fde7c8"/>
+  <!-- 腮红 -->
+  <rect x="22" y="32" width="4" height="2" fill="#ffb6b6"/>
+  <rect x="38" y="32" width="4" height="2" fill="#ffb6b6"/>
+  <!-- 眼睛 -->
+  <rect x="24" y="28" width="4" height="4" fill="#222"/>
+  <rect x="36" y="28" width="4" height="4" fill="#222"/>
+  <!-- 嘴 笑 -->
+  <rect x="28" y="36" width="8" height="2" fill="#a04040"/>
+  <rect x="26" y="34" width="2" height="2" fill="#a04040"/>
+  <rect x="36" y="34" width="2" height="2" fill="#a04040"/>
+  <!-- 脖子 -->
+  <rect x="28" y="40" width="8" height="4" fill="#fde7c8"/>
+  <!-- 蓝色短袖 -->
+  <rect x="16" y="44" width="32" height="20" fill="#4a90e2"/>
+  <rect x="12" y="44" width="4" height="10" fill="#4a90e2"/>
+  <rect x="48" y="44" width="4" height="10" fill="#4a90e2"/>
+  <!-- 领口 -->
+  <rect x="28" y="44" width="8" height="2" fill="#3a78c2"/>
+</svg>

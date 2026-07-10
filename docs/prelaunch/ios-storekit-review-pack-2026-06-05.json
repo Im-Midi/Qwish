@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "status": "ready-for-storekit-sandbox-review",
+  "createdAt": "2026-06-05T16:54:18.934Z",
+  "reportFile": "docs/prelaunch/ios-storekit-review-pack-2026-06-05.json",
+  "markdownFile": "docs/prelaunch/ios-storekit-review-pack-2026-06-05.md",
+  "captureShell": "docs/prelaunch/ios-storekit-sandbox-capture-2026-06-05.sh",
+  "reviewDir": "docs/prelaunch/ios-storekit-review-2026-06-05",
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "requiresSandboxTransactions": true,
+  "requiresBackendVerification": true,
+  "operator": "Codex",
+  "device": "iPhone 15 Pro / TestFlight sandbox",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "backendUrlOk": true,
+  "dateLabel": "2026-06-05",
+  "productCatalog": "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+  "localStoreKit": "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+  "productIds": [
+    "com.qwish.membership.v1",
+    "com.qwish.membership.v2",
+    "com.qwish.membership.v3",
+    "com.qwish.coin_pack.100",
+    "com.qwish.starshop.set.common",
+    "com.qwish.item.rename_card"
+  ],
+  "missingLocalProductIds": [],
+  "templates": [
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-product-fetch.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-membership-purchase.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-coin-pack-purchase.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-starshop-purchase.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-rename-card-purchase.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-restore-purchase.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-backend-verification.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-06-05/ios-storekit-launch-readiness.json",
+      "written": true,
+      "preserved": false
+    }
+  ],
+  "outputs": [
+    {
+      "file": "docs/prelaunch/ios-storekit-sandbox-capture-2026-06-05.sh",
+      "written": true,
+      "preserved": false
+    }
+  ],
+  "nextCommands": [
+    "bash docs/prelaunch/ios-storekit-sandbox-capture-2026-06-05.sh",
+    "npm run ios:storekit-evidence -- --operator \"Codex\" --device \"iPhone 15 Pro / TestFlight sandbox\" --backend-url https://metal-ways-hunt.loca.lt --review-dir docs/prelaunch/ios-storekit-review-2026-06-05 --operator-checklist docs/prelaunch/ios-storekit-operator-checklist-2026-06-05.md --report docs/prelaunch/ios-storekit-evidence-2026-06-05.json --json",
+    "npm run ios:gate -- --json"
+  ],
+  "errors": []
+}

@@ -1,0 +1,63 @@
+{
+  "ok": false,
+  "status": "blocked-before-native-ui-capture",
+  "createdAt": "2026-06-05T20:53:09.462Z",
+  "reportFile": "docs/prelaunch/ios-native-ui-capture-pack-2026-06-06.json",
+  "markdownFile": "docs/prelaunch/ios-native-ui-capture-pack-2026-06-06.md",
+  "captureShell": "docs/prelaunch/ios-native-ui-capture-2026-06-06.sh",
+  "captureDir": "docs/prelaunch/ios-native-ui-screenshots-2026-06-06",
+  "launchReadinessFile": "docs/prelaunch/ios-native-ui-screenshots-2026-06-06/ios-native-ui-launch-readiness.json",
+  "notLaunchEvidence": true,
+  "replacesNativeUiEvidence": false,
+  "requiresFullXcode": true,
+  "requiresHumanNavigation": true,
+  "supportsCaptureTargetLaunch": true,
+  "requiresLaunchReadiness": true,
+  "readinessDraftWritten": true,
+  "readinessDraftPreserved": false,
+  "forceReadiness": false,
+  "operator": "Codex",
+  "device": "iPhone 15 Pro",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "backendUrlOk": true,
+  "scheme": "Qwish",
+  "configuration": "Debug",
+  "dateLabel": "2026-06-06",
+  "requiredScreens": [
+    "login",
+    "home",
+    "warehouse",
+    "wild",
+    "gacha",
+    "gacha-single",
+    "gacha-ten",
+    "shop",
+    "shop-membership",
+    "shop-coins",
+    "shop-starshop",
+    "profile"
+  ],
+  "xcodeProbe": {
+    "ok": false,
+    "skipped": true,
+    "developerDir": null,
+    "version": null,
+    "project": {
+      "ok": false,
+      "schemes": [],
+      "targets": []
+    },
+    "simulators": [],
+    "errors": [
+      "Xcode probe skipped; capture pack is not launch evidence"
+    ]
+  },
+  "nextCommands": [
+    "bash docs/prelaunch/ios-native-ui-capture-2026-06-06.sh",
+    "npm run ios:native-ui-evidence -- --operator \"Codex\" --device \"iPhone 15 Pro\" --base-url https://metal-ways-hunt.loca.lt --screenshots-dir docs/prelaunch/ios-native-ui-screenshots-2026-06-06 --operator-checklist docs/prelaunch/ios-native-ui-operator-checklist-2026-06-06.md --report docs/prelaunch/ios-native-ui-evidence-2026-06-06.json --json",
+    "npm run ios:gate -- --json"
+  ],
+  "errors": [
+    "Xcode probe skipped; capture pack is not launch evidence"
+  ]
+}

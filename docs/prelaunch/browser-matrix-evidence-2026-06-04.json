@@ -1,0 +1,120 @@
+{
+  "ok": false,
+  "createdAt": "2026-06-04T18:05:01.163Z",
+  "checklist": {
+    "items": [
+      14
+    ],
+    "satisfiedByThisEvidence": false
+  },
+  "operator": "Codex",
+  "url": "http://127.0.0.1:5304/",
+  "requiredBrowsers": [
+    "chrome",
+    "firefox",
+    "edge"
+  ],
+  "browsers": {
+    "chrome": {
+      "key": "chrome",
+      "label": "Chrome",
+      "ok": true,
+      "status": "pass",
+      "evidence": "Chrome 148.0.7778.216 / MacBook Air / pass: Express local production screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png at 1440x1000",
+      "installed": true,
+      "version": "148.0.7778.216",
+      "path": "/Applications/Google Chrome.app",
+      "screenshot": {
+        "key": "chrome",
+        "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png",
+        "exists": true
+      },
+      "error": null
+    },
+    "firefox": {
+      "key": "firefox",
+      "label": "Firefox",
+      "ok": true,
+      "status": "pass",
+      "evidence": "Firefox 151.0.3 / MacBook Air / pass: Express local production screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png at 1440x1000",
+      "installed": true,
+      "version": "151.0.3",
+      "path": "/Applications/Firefox.app",
+      "screenshot": {
+        "key": "firefox",
+        "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png",
+        "exists": true
+      },
+      "error": null
+    },
+    "edge": {
+      "key": "edge",
+      "label": "Edge",
+      "ok": false,
+      "status": "fail",
+      "evidence": "Edge 148.0.3967.96 / MacBook Air / installed at /Applications/Microsoft Edge.app but CLI, CDP, and GUI launch probes hung before page evidence; xattr/codesign cleanup requires system-level intervention",
+      "installed": true,
+      "version": "148.0.3967.96",
+      "path": "/Applications/Microsoft Edge.app",
+      "screenshot": {
+        "key": "edge",
+        "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+        "exists": false
+      },
+      "error": "edge screenshot is missing"
+    }
+  },
+  "probes": {
+    "chrome": {
+      "key": "chrome",
+      "label": "Chrome",
+      "platform": "darwin",
+      "installed": true,
+      "path": "/Applications/Google Chrome.app",
+      "version": "148.0.7778.216"
+    },
+    "firefox": {
+      "key": "firefox",
+      "label": "Firefox",
+      "platform": "darwin",
+      "installed": true,
+      "path": "/Applications/Firefox.app",
+      "version": "151.0.3"
+    },
+    "edge": {
+      "key": "edge",
+      "label": "Edge",
+      "platform": "darwin",
+      "installed": true,
+      "path": "/Applications/Microsoft Edge.app",
+      "version": "148.0.3967.96"
+    }
+  },
+  "screenshots": {
+    "chrome": {
+      "key": "chrome",
+      "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png",
+      "exists": true
+    },
+    "firefox": {
+      "key": "firefox",
+      "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png",
+      "exists": true
+    },
+    "edge": {
+      "key": "edge",
+      "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+      "exists": false
+    }
+  },
+  "screenshotDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05",
+  "requireScreenshots": true,
+  "screenshotsSatisfied": false,
+  "probeInstalled": true,
+  "requireInstalled": true,
+  "operatorChecklist": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-operator-checklist-2026-06-05.md",
+  "notes": "Installed Firefox and Microsoft Edge via Homebrew on 2026-06-05. Chrome and Firefox produced screenshots against Express local production service http://127.0.0.1:5304/. Edge is installed and version is readable from Info.plist, but automation/GUI launch probes hung and edge-home.png is missing; keep browser-matrix NO-GO until Edge can be manually opened or reinstalled/fixed with system permissions.",
+  "errors": [
+    "edge screenshot is missing"
+  ]
+}

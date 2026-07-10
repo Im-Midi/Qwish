@@ -1,0 +1,78 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesAnimationEvidence": false,
+  "kind": "ios-animation-visual-quality",
+  "operator": "Codex",
+  "device": "iPhone 15 Pro Simulator / iOS 18",
+  "renderer": "SwiftUI Canvas",
+  "createdAt": "2026-06-05T21:25:46.316Z",
+  "reviewer": "Codex",
+  "reviewManifest": "ios-native/Animation/QwishAnimationReviewManifest.json",
+  "sourceFile": "ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+  "uiEntryFile": "ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+  "reviewedFiles": {
+    "movement": "ios-animation-movement",
+    "capture": "ios-animation-capture",
+    "battle": "ios-animation-battle",
+    "gacha": "ios-animation-gacha"
+  },
+  "fileReviews": {
+    "movement": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed media>",
+      "operatorNote": ""
+    },
+    "capture": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed media>",
+      "operatorNote": ""
+    },
+    "battle": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed media>",
+      "operatorNote": ""
+    },
+    "gacha": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed media>",
+      "operatorNote": ""
+    }
+  },
+  "requiredMediaFiles": {
+    "movement": "ios-animation-movement.{png,jpg,jpeg,mp4,mov}",
+    "capture": "ios-animation-capture.{png,jpg,jpeg,mp4,mov}",
+    "battle": "ios-animation-battle.{png,jpg,jpeg,mp4,mov}",
+    "gacha": "ios-animation-gacha.{png,jpg,jpeg,mp4,mov}"
+  },
+  "checks": {
+    "nativeRendererConfirmed": false,
+    "zeroGifRuntimeConfirmed": false,
+    "spriteSheetTextureAtlasConfirmed": false,
+    "movementFrameClarityConfirmed": false,
+    "captureTimingReadable": false,
+    "battleLayeringReadable": false,
+    "gachaRevealReadable": false,
+    "controlsRemainVisible": false,
+    "reviewFilesMatchNativeRun": false
+  },
+  "defects": {
+    "blurOrOverscaledSprite": null,
+    "blackLineArtifacts": null,
+    "retainedGhosting": null,
+    "frameJitter": null,
+    "gifFallback": null,
+    "webPreviewArtifact": null
+  },
+  "renderQualityContract": {
+    "minFramePaddingPixels": 2,
+    "maxSpritePointSize": 112,
+    "maxSpriteScale": 1.12,
+    "sourceRectPixelSnapping": true,
+    "nearestNeighborInterpolation": true,
+    "textureBleedGuard": true,
+    "reducedMotionRequired": true
+  },
+  "instructions": "Set ok=true only after real native Xcode movement/capture/battle/gacha visual review files exist, fileReviews sha256 values match those media files, and all checks/defects are confirmed."
+}

@@ -1,0 +1,420 @@
+{
+  "ok": false,
+  "status": "no-go",
+  "createdAt": "2026-06-04T16:36:33.339Z",
+  "summary": {
+    "totalGates": 10,
+    "passed": 8,
+    "blockers": 2,
+    "blockerIds": [
+      "manual-e2e-happy-path",
+      "browser-matrix"
+    ]
+  },
+  "gates": [
+    {
+      "id": "production-env",
+      "checklist": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Production env evidence is present.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/production-env-evidence-2026-06-04.json",
+      "details": {
+        "operator": "Codex",
+        "checkedAt": "2026-06-04T13:53:50.141Z",
+        "nodeEnv": "production",
+        "dataStore": "json",
+        "sessionSecret": {
+          "present": true,
+          "lengthAtLeast32": true,
+          "placeholder": false,
+          "strong": true
+        },
+        "adminPassword": {
+          "present": true,
+          "lengthAtLeast12": true,
+          "hasUpper": true,
+          "hasLower": true,
+          "hasDigit": true,
+          "hasSymbol": true,
+          "strong": true
+        },
+        "dangerousFlags": [
+          {
+            "key": "PET_PARADISE_ALLOW_FIRST_ADMIN",
+            "enabled": false
+          },
+          {
+            "key": "PET_PARADISE_DISABLE_RATELIMIT",
+            "enabled": false
+          },
+          {
+            "key": "PET_PARADISE_DISABLE_CSRF",
+            "enabled": false
+          },
+          {
+            "key": "PET_PARADISE_DISABLE_MODE_GATING",
+            "enabled": false
+          },
+          {
+            "key": "PET_PARADISE_DISABLE_STORE_LOCK",
+            "enabled": false
+          },
+          {
+            "key": "PAYMENT_STUB_AUTO_PAID",
+            "enabled": false
+          },
+          {
+            "key": "KNOWLEDGE_LADDER_FORCE_OPEN",
+            "enabled": false
+          }
+        ],
+        "mysql": {
+          "enabled": false,
+          "requiredPresent": [
+            {
+              "key": "MYSQL_HOST",
+              "present": true
+            },
+            {
+              "key": "MYSQL_USER",
+              "present": true
+            },
+            {
+              "key": "MYSQL_PASSWORD",
+              "present": true
+            },
+            {
+              "key": "MYSQL_DATABASE",
+              "present": true
+            }
+          ],
+          "passwordUsesDevDefault": false
+        },
+        "satisfiedByThisEvidence": true,
+        "warnings": [],
+        "errors": []
+      }
+    },
+    {
+      "id": "firewall-https",
+      "checklist": [
+        5
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Firewall/HTTPS evidence is present.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/network-evidence-2026-06-04.json",
+      "details": {
+        "url": "https://metal-ways-hunt.loca.lt/",
+        "healthUrl": "https://metal-ways-hunt.loca.lt/api/health",
+        "https": true,
+        "healthcheck": true,
+        "firewall": {
+          "ok": true,
+          "port": 5188,
+          "mode": "reverse-proxy",
+          "evidence": "Temporary localtunnel HTTPS reverse proxy to isolated local production-profile service on 127.0.0.1:5188; no real user data exposed; use only as prelaunch rehearsal, final domain must rerun.",
+          "allowedModes": [
+            "reverse-proxy",
+            "direct-public",
+            "internal-only"
+          ],
+          "error": null
+        },
+        "satisfiedByThisEvidence": true,
+        "errors": []
+      }
+    },
+    {
+      "id": "external-backup",
+      "checklist": [
+        6
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "External backup evidence satisfies checklist #6.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/external-backup-evidence-2026-06-04.json",
+      "details": {
+        "actualDestinations": 2,
+        "satisfiedByThisEvidence": true,
+        "destinations": [
+          {
+            "destinationRoot": "/Users/ng/SynologyDrive/QwishBackup/prelaunch",
+            "backupDir": "/Users/ng/SynologyDrive/QwishBackup/prelaunch/prelaunch-20260604-213552-ad8a5cd",
+            "verified": true,
+            "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482"
+          },
+          {
+            "destinationRoot": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch",
+            "backupDir": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch/prelaunch-20260604-213552-ad8a5cd",
+            "verified": true,
+            "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482"
+          }
+        ]
+      }
+    },
+    {
+      "id": "daily-backup-schedule",
+      "checklist": [
+        7
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Daily backup schedule evidence is present.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/daily-backup-schedule-evidence-2026-06-04.json",
+      "details": {
+        "scheduleInstalled": true,
+        "schedule": {
+          "ok": true,
+          "kind": "launchd",
+          "evidence": "LaunchAgent=com.qwish.pet-paradise.daily-backup; plist=/Users/ng/Library/LaunchAgents/com.qwish.pet-paradise.daily-backup.plist; StartCalendarInterval Hour=3 Minute=15; Action=/opt/homebrew/bin/node scripts/backup-daily.mjs --backup-root /Users/ng/pet-paradise-daily-backups --json; launchctl print gui/501/com.qwish.pet-paradise.daily-backup verified 2026-06-04",
+          "allowedKinds": [
+            "cron",
+            "systemd-timer",
+            "windows-task-scheduler",
+            "launchd",
+            "other"
+          ],
+          "error": null
+        },
+        "firstRun": {
+          "ok": true,
+          "dryRun": false,
+          "backupDir": "/Users/ng/pet-paradise-daily-backups/daily-20260604-214417",
+          "latest": "/Users/ng/pet-paradise-daily-backups/latest-daily-backup.json",
+          "db": {
+            "bytes": 313059,
+            "users": 23,
+            "audit": 286,
+            "clientErrors": 0,
+            "keys": 25,
+            "sha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+            "file": "db.json"
+          },
+          "included": {
+            "questionBank": true,
+            "learningPaths": true,
+            "prompts": true,
+            "creatures": true,
+            "creatureMoves": true,
+            "starShopSets": true
+          },
+          "retention": {
+            "retentionDays": 30,
+            "keepMin": 3,
+            "pruned": []
+          },
+          "error": null
+        },
+        "satisfiedByThisEvidence": true,
+        "errors": []
+      }
+    },
+    {
+      "id": "prelaunch-backup-verify",
+      "checklist": [
+        8,
+        27,
+        28
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Latest prelaunch backup verifies and restores in rehearsal.",
+      "evidence": "/Users/ng/pet-paradise-prelaunch-backups/latest-prelaunch-backup.json",
+      "details": {
+        "backupDir": "/Users/ng/pet-paradise-prelaunch-backups/prelaunch-20260605-001238-919bf1b",
+        "commit": "919bf1b9dab749ec09d19b2370284cf6771f233e",
+        "tag": "v1.0-rollback",
+        "db": {
+          "sha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+          "bytes": 313059,
+          "users": 23,
+          "audit": 286,
+          "clientErrors": 0,
+          "keys": 25
+        },
+        "restoreRemoved": true
+      }
+    },
+    {
+      "id": "test-status-recorded",
+      "checklist": [
+        11
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Checklist records 335 passing tests.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/LAUNCH_CHECKLIST.md",
+      "details": {
+        "recordedPassCount": 335
+      }
+    },
+    {
+      "id": "automated-browser-smoke",
+      "checklist": [
+        12,
+        13
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Automated browser smoke passed.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-smoke-2026-06-04.json",
+      "details": {
+        "views": 9,
+        "battleTurns": 12,
+        "consoleErrors": 0,
+        "runtimeExceptions": 0,
+        "failedRequests": 0
+      }
+    },
+    {
+      "id": "manual-e2e-happy-path",
+      "checklist": [
+        12
+      ],
+      "ok": false,
+      "status": "missing",
+      "blocker": true,
+      "summary": "Missing manual Happy Path evidence for docs/E2E_TEST_PLAN.md.",
+      "evidence": null,
+      "details": {
+        "expectedFile": "docs/prelaunch/manual-e2e-evidence-YYYY-MM-DD.json",
+        "requiredHappyPaths": 15
+      }
+    },
+    {
+      "id": "console-f12",
+      "checklist": [
+        13
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Manual/production F12 Console evidence is present.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/console-evidence-2026-06-04.json",
+      "details": {
+        "operator": "Codex",
+        "url": "http://127.0.0.1:52915",
+        "browser": "Google Chrome CDP automated prelaunch smoke / MacBook Air",
+        "pages": {
+          "home": {
+            "key": "home",
+            "label": "首页",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Automated Chrome CDP smoke opened home view; consoleErrors=0 runtimeExceptions=0 failedRequests=0 in docs/prelaunch/browser-smoke-2026-06-04.json",
+            "error": null
+          },
+          "battle": {
+            "key": "battle",
+            "label": "战斗",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Automated Chrome CDP smoke exercised wild encounter and battle API; battle.turns=12; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+            "error": null
+          },
+          "warehouse": {
+            "key": "warehouse",
+            "label": "仓库",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Automated Chrome CDP smoke opened warehouse view; selector #warehouseView visible; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+            "error": null
+          },
+          "pokedex": {
+            "key": "pokedex",
+            "label": "图鉴",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Automated Chrome CDP smoke opened pokedex view; selector #pokedexView visible; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+            "error": null
+          },
+          "training": {
+            "key": "training",
+            "label": "训练",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Automated Chrome CDP smoke opened training view; selector #trainingView visible; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+            "error": null
+          }
+        },
+        "requiredPages": [
+          "home",
+          "battle",
+          "warehouse",
+          "pokedex",
+          "training"
+        ],
+        "satisfiedByThisEvidence": true,
+        "errors": []
+      }
+    },
+    {
+      "id": "browser-matrix",
+      "checklist": [
+        14
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "Browser matrix evidence is incomplete.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-evidence-2026-06-04.json",
+      "details": {
+        "operator": "Codex",
+        "url": "http://127.0.0.1:5304/",
+        "browsers": {
+          "chrome": {
+            "key": "chrome",
+            "label": "Chrome",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Chrome 148.0.7778.216 / MacBook Air / pass: Express local production screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png at 1440x1000",
+            "installed": true,
+            "version": "148.0.7778.216",
+            "path": "/Applications/Google Chrome.app",
+            "error": null
+          },
+          "firefox": {
+            "key": "firefox",
+            "label": "Firefox",
+            "ok": true,
+            "status": "pass",
+            "evidence": "Firefox 151.0.3 / MacBook Air / pass: Express local production screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png at 1440x1000",
+            "installed": true,
+            "version": "151.0.3",
+            "path": "/Applications/Firefox.app",
+            "error": null
+          },
+          "edge": {
+            "key": "edge",
+            "label": "Edge",
+            "ok": false,
+            "status": "fail",
+            "evidence": "Edge 148.0.3967.96 / MacBook Air / installed at /Applications/Microsoft Edge.app but CLI, CDP, and GUI launch probes hung before page evidence; xattr/codesign cleanup requires system-level intervention",
+            "installed": true,
+            "version": "148.0.3967.96",
+            "path": "/Applications/Microsoft Edge.app",
+            "error": "edge status is fail"
+          }
+        },
+        "satisfiedByThisEvidence": false,
+        "errors": [
+          "edge status is fail"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "ok": true,
+  "createdAt": "2026-06-05T00:31:26.018Z",
+  "checklist": {
+    "items": [
+      14
+    ],
+    "satisfiedByThisEvidence": true
+  },
+  "operator": "Codex",
+  "url": "http://127.0.0.1:5304/",
+  "requiredBrowsers": [
+    "chrome",
+    "firefox",
+    "edge"
+  ],
+  "browsers": {
+    "chrome": {
+      "key": "chrome",
+      "label": "Chrome",
+      "ok": true,
+      "status": "pass",
+      "evidence": "Chrome 148.0.7778.216 / MacBook Air / pass: existing production screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png",
+      "installed": true,
+      "version": "148.0.7778.216",
+      "path": "/Applications/Google Chrome.app",
+      "screenshot": {
+        "key": "chrome",
+        "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png",
+        "exists": true,
+        "bytes": 227058,
+        "validSignature": true,
+        "width": 1440,
+        "height": 1000,
+        "dimensionsOk": true,
+        "ok": true,
+        "error": null
+      },
+      "error": null
+    },
+    "firefox": {
+      "key": "firefox",
+      "label": "Firefox",
+      "ok": true,
+      "status": "pass",
+      "evidence": "Firefox 151.0.3 / MacBook Air / pass: existing production screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png",
+      "installed": true,
+      "version": "151.0.3",
+      "path": "/Applications/Firefox.app",
+      "screenshot": {
+        "key": "firefox",
+        "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png",
+        "exists": true,
+        "bytes": 184050,
+        "validSignature": true,
+        "width": 1440,
+        "height": 1000,
+        "dimensionsOk": true,
+        "ok": true,
+        "error": null
+      },
+      "error": null
+    },
+    "edge": {
+      "key": "edge",
+      "label": "Edge",
+      "ok": true,
+      "status": "pass",
+      "evidence": "Edge 149.0.4022.52 / MacBook Air / pass: headless Edge screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+      "installed": true,
+      "version": "149.0.4022.52",
+      "path": "/Applications/Microsoft Edge.app",
+      "screenshot": {
+        "key": "edge",
+        "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+        "exists": true,
+        "bytes": 226872,
+        "validSignature": true,
+        "width": 1440,
+        "height": 1000,
+        "dimensionsOk": true,
+        "ok": true,
+        "error": null
+      },
+      "error": null
+    }
+  },
+  "probes": {
+    "chrome": {
+      "key": "chrome",
+      "label": "Chrome",
+      "platform": "darwin",
+      "installed": true,
+      "path": "/Applications/Google Chrome.app",
+      "version": "148.0.7778.216"
+    },
+    "firefox": {
+      "key": "firefox",
+      "label": "Firefox",
+      "platform": "darwin",
+      "installed": true,
+      "path": "/Applications/Firefox.app",
+      "version": "151.0.3"
+    },
+    "edge": {
+      "key": "edge",
+      "label": "Edge",
+      "platform": "darwin",
+      "installed": true,
+      "path": "/Applications/Microsoft Edge.app",
+      "version": "149.0.4022.52"
+    }
+  },
+  "screenshots": {
+    "chrome": {
+      "key": "chrome",
+      "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png",
+      "exists": true,
+      "bytes": 227058,
+      "validSignature": true,
+      "width": 1440,
+      "height": 1000,
+      "dimensionsOk": true,
+      "ok": true,
+      "error": null
+    },
+    "firefox": {
+      "key": "firefox",
+      "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png",
+      "exists": true,
+      "bytes": 184050,
+      "validSignature": true,
+      "width": 1440,
+      "height": 1000,
+      "dimensionsOk": true,
+      "ok": true,
+      "error": null
+    },
+    "edge": {
+      "key": "edge",
+      "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+      "exists": true,
+      "bytes": 226872,
+      "validSignature": true,
+      "width": 1440,
+      "height": 1000,
+      "dimensionsOk": true,
+      "ok": true,
+      "error": null
+    }
+  },
+  "screenshotDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05",
+  "requireScreenshots": true,
+  "screenshotsSatisfied": true,
+  "probeInstalled": true,
+  "requireInstalled": true,
+  "operatorChecklist": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-operator-checklist-2026-06-05.md",
+  "notes": "Edge installed via Homebrew cask on 2026-06-05; edge-home.png captured by Microsoft Edge 149.0.4022.52 headless against http://127.0.0.1:5304/. xattr cleanup was denied by macOS permissions, but Edge CDP and screenshot probes succeeded.",
+  "errors": []
+}

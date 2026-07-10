@@ -1,0 +1,110 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "kind": "ios-storekit-membership-purchase",
+  "operator": "NG",
+  "device": "Pending Xcode 26 iPhone simulator",
+  "backendUrl": "https://qwish.example.com",
+  "createdAt": "2026-07-10T00:49:27.884Z",
+  "sourceOfTruth": "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+  "localStoreKit": "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+  "productIds": [
+    "com.qwish.membership.v1",
+    "com.qwish.membership.v2",
+    "com.qwish.membership.v3"
+  ],
+  "requiredFields": [
+    "ok=true",
+    "reviewedAt",
+    "productIds includes V1/V2/V3",
+    "transactionId + originalTransactionId + orderId",
+    "signedTransactionInfoCaptured=true",
+    "fulfillments include membershipTier/membershipExpiresAt for each tier",
+    "idempotencyReviewed=true"
+  ],
+  "notes": [
+    "One evidence file must prove all three membership tiers were purchased through StoreKit 2."
+  ],
+  "fulfillmentContract": {
+    "com.qwish.membership.v1": {
+      "kind": "membership",
+      "tier": "v1",
+      "months": 1,
+      "idempotencyRequired": true,
+      "proofFields": [
+        "transactionId",
+        "originalTransactionId",
+        "orderId",
+        "membershipTier",
+        "membershipExpiresAt"
+      ]
+    },
+    "com.qwish.membership.v2": {
+      "kind": "membership",
+      "tier": "v2",
+      "months": 1,
+      "idempotencyRequired": true,
+      "proofFields": [
+        "transactionId",
+        "originalTransactionId",
+        "orderId",
+        "membershipTier",
+        "membershipExpiresAt"
+      ]
+    },
+    "com.qwish.membership.v3": {
+      "kind": "membership",
+      "tier": "v3",
+      "months": 1,
+      "idempotencyRequired": true,
+      "proofFields": [
+        "transactionId",
+        "originalTransactionId",
+        "orderId",
+        "membershipTier",
+        "membershipExpiresAt"
+      ]
+    }
+  },
+  "transactionId": null,
+  "originalTransactionId": null,
+  "orderId": null,
+  "signedTransactionInfoCaptured": false,
+  "fulfillments": [
+    {
+      "productId": "com.qwish.membership.v1",
+      "transactionId": null,
+      "originalTransactionId": null,
+      "orderId": null,
+      "signedTransactionInfoCaptured": false,
+      "fulfilled": false,
+      "idempotencyReviewed": false,
+      "membershipTier": "v1",
+      "membershipExpiresAt": null
+    },
+    {
+      "productId": "com.qwish.membership.v2",
+      "transactionId": null,
+      "originalTransactionId": null,
+      "orderId": null,
+      "signedTransactionInfoCaptured": false,
+      "fulfilled": false,
+      "idempotencyReviewed": false,
+      "membershipTier": "v2",
+      "membershipExpiresAt": null
+    },
+    {
+      "productId": "com.qwish.membership.v3",
+      "transactionId": null,
+      "originalTransactionId": null,
+      "orderId": null,
+      "signedTransactionInfoCaptured": false,
+      "fulfilled": false,
+      "idempotencyReviewed": false,
+      "membershipTier": "v3",
+      "membershipExpiresAt": null
+    }
+  ]
+}

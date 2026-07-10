@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- 11: 班主任男 西装领带、严肃稳重 -->
+  <rect width="64" height="64" fill="#f5fff8"/>
+  <!-- 短发整齐 -->
+  <rect x="18" y="12" width="28" height="4" fill="#2a1a10"/>
+  <rect x="16" y="16" width="32" height="6" fill="#2a1a10"/>
+  <rect x="16" y="22" width="6" height="3" fill="#2a1a10"/>
+  <rect x="42" y="22" width="6" height="3" fill="#2a1a10"/>
+  <!-- 脸 -->
+  <rect x="20" y="22" width="24" height="18" fill="#f5d6b0"/>
+  <!-- 眉 -->
+  <rect x="24" y="26" width="4" height="1" fill="#2a1a10"/>
+  <rect x="36" y="26" width="4" height="1" fill="#2a1a10"/>
+  <!-- 眼 严肃 -->
+  <rect x="24" y="28" width="4" height="3" fill="#222"/>
+  <rect x="36" y="28" width="4" height="3" fill="#222"/>
+  <!-- 嘴 平 -->
+  <rect x="28" y="36" width="8" height="2" fill="#7a3030"/>
+  <!-- 脖子 -->
+  <rect x="28" y="40" width="8" height="4" fill="#f5d6b0"/>
+  <!-- 西装外套 -->
+  <rect x="14" y="44" width="36" height="20" fill="#2a2a3a"/>
+  <rect x="10" y="44" width="4" height="10" fill="#2a2a3a"/>
+  <rect x="50" y="44" width="4" height="10" fill="#2a2a3a"/>
+  <!-- 衬衫 V -->
+  <rect x="28" y="44" width="8" height="6" fill="#ffffff"/>
+  <!-- 领带 红 -->
+  <rect x="30" y="46" width="4" height="14" fill="#a83838"/>
+  <rect x="29" y="46" width="6" height="2" fill="#a83838"/>
+  <!-- 西装领翻折 -->
+  <rect x="24" y="44" width="4" height="8" fill="#1a1a2a"/>
+  <rect x="36" y="44" width="4" height="8" fill="#1a1a2a"/>
+</svg>
