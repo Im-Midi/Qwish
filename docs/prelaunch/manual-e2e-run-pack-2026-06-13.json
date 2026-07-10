@@ -1,0 +1,306 @@
+{
+  "ok": true,
+  "status": "ready-for-human-run",
+  "createdAt": "2026-06-13T11:33:06.267Z",
+  "reportFile": "docs/prelaunch/manual-e2e-run-pack-2026-06-13.json",
+  "markdownFile": "docs/prelaunch/manual-e2e-run-pack-2026-06-13.md",
+  "fieldCaptureShell": "docs/prelaunch/manual-e2e-field-capture-2026-06-13.sh",
+  "notLaunchEvidence": true,
+  "replacesManualEvidence": false,
+  "replacesManualSignoff": false,
+  "requiresManualEvidence": true,
+  "operator": "Codex",
+  "url": "https://metal-ways-hunt.loca.lt",
+  "browser": "Chrome / MacBook Air",
+  "operatorChecklist": "docs/prelaunch/manual-e2e-operator-checklist-2026-06-13.md",
+  "operatorChecklistResult": {
+    "file": "docs/prelaunch/manual-e2e-operator-checklist-2026-06-13.md",
+    "written": false,
+    "preserved": true
+  },
+  "artifactManifest": {
+    "ok": true,
+    "file": "docs/E2E_ARTIFACT_MANIFEST.json",
+    "requiredCases": 15,
+    "requiredExtensions": [
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".mp4",
+      ".mov"
+    ],
+    "errors": []
+  },
+  "requiredHappyPaths": 15,
+  "artifactDir": "docs/prelaunch/manual-e2e-artifacts-2026-06-13",
+  "launchReadinessFile": "docs/prelaunch/manual-e2e-artifacts-2026-06-13/manual-e2e-launch-readiness.json",
+  "finalEvidenceFile": "docs/prelaunch/manual-e2e-evidence-2026-06-13.json",
+  "preflights": [
+    {
+      "id": "fixture-readiness",
+      "label": "Manual E2E fixture readiness",
+      "file": "docs/prelaunch/manual-e2e-fixtures-2026-06-05.json",
+      "ok": true,
+      "present": true,
+      "summary": "hpReadiness=17/17",
+      "replacesManualEvidence": false,
+      "replacesManualSignoff": false,
+      "errors": []
+    },
+    {
+      "id": "api-readiness",
+      "label": "Manual E2E API readiness",
+      "file": "docs/prelaunch/manual-e2e-api-readiness-2026-06-05.json",
+      "ok": true,
+      "present": true,
+      "summary": "apiReadiness=12/12",
+      "replacesManualEvidence": false,
+      "replacesManualSignoff": false,
+      "errors": []
+    },
+    {
+      "id": "browser-readiness",
+      "label": "Manual E2E browser readiness",
+      "file": "docs/prelaunch/manual-e2e-readiness-2026-06-05.json",
+      "ok": true,
+      "present": true,
+      "summary": "readyCases=15/15",
+      "screenshotDir": "docs/prelaunch/manual-e2e-readiness-artifacts-2026-06-05",
+      "replacesManualEvidence": false,
+      "replacesManualSignoff": false,
+      "errors": []
+    }
+  ],
+  "preflightSummary": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "failedIds": []
+  },
+  "launchReadinessTemplate": {
+    "ok": false,
+    "template": true,
+    "notLaunchEvidence": true,
+    "replacesManualEvidence": false,
+    "reviewer": "Codex",
+    "url": "https://metal-ways-hunt.loca.lt",
+    "browser": "Chrome / MacBook Air",
+    "reviewedAt": null,
+    "requiredManualRunMetadata": [
+      "manualRunSessionId",
+      "testedUrl",
+      "browser",
+      "deviceProfile",
+      "appCommit",
+      "accountPool",
+      "startedAt",
+      "completedAt",
+      "allCasesFromSameRunConfirmed",
+      "allArtifactsFromSameRunConfirmed"
+    ],
+    "manualRun": {
+      "manualRunSessionId": "<stable id for this manual Happy Path run>",
+      "testedUrl": "https://metal-ways-hunt.loca.lt",
+      "browser": "Chrome / MacBook Air",
+      "deviceProfile": "<MacBook Air 1440x800 or reviewed device>",
+      "appCommit": "<git commit hash of reviewed build>",
+      "accountPool": [
+        "<QA account labels used in this run>"
+      ],
+      "startedAt": null,
+      "completedAt": null,
+      "allCasesFromSameRunConfirmed": false,
+      "allArtifactsFromSameRunConfirmed": false
+    },
+    "instructions": [
+      "Fill this file only after a human has run all 15 Happy Paths from docs/E2E_TEST_PLAN.md.",
+      "Use one manualRun.manualRunSessionId for the whole Happy Path run and bind it to the tested URL, browser/device, app commit, QA accounts, and formal artifacts.",
+      "Set ok=true only after every required formal artifact exists, every check is true, and every defect is false.",
+      "This template is intentionally fail-closed and does not satisfy launch:gate."
+    ],
+    "checks": {
+      "zodiacWildCaptureBlocked": false,
+      "wildCaptureUsesUnifiedRules": false,
+      "zeroGifRuntimeConfirmed": false,
+      "webpSheetCssStepsConfirmed": false,
+      "shopGachaMacBookAirFitConfirmed": false,
+      "gachaUiQualityReviewed": false,
+      "assetLinksRendered": false,
+      "animationVisualQualityReviewed": false,
+      "rewardQuotaMathReviewed": false
+    },
+    "defects": {
+      "brokenImages": null,
+      "oversizedShopOrGachaLayout": null,
+      "gachaUiConfusing": null,
+      "gifRuntimeDependency": null,
+      "zodiacWildCaptureAllowed": null,
+      "animationGhostingOrBlackLine": null,
+      "rewardOrQuotaMismatch": null
+    },
+    "caseReviews": {
+      "E2E-PP-HP-01": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-02": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-03": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-04": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-05": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-06": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-07": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-08": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-09": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-10": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-11": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-12": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-13": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-14": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-15": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      }
+    }
+  },
+  "commands": {
+    "preflight": [
+      "npm run prelaunch:manual-e2e-fixtures -- \\",
+      "  --db-file server/data/db.json \\",
+      "  --report docs/prelaunch/manual-e2e-fixtures-2026-06-13.json \\",
+      "  --json",
+      "",
+      "npm run prelaunch:manual-e2e-api-readiness -- \\",
+      "  --report docs/prelaunch/manual-e2e-api-readiness-2026-06-13.json \\",
+      "  --json",
+      "",
+      "npm run prelaunch:manual-e2e-readiness -- \\",
+      "  --url https://metal-ways-hunt.loca.lt \\",
+      "  --browser \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" \\",
+      "  --screenshot-dir docs/prelaunch/manual-e2e-readiness-artifacts-2026-06-13 \\",
+      "  --report docs/prelaunch/manual-e2e-readiness-2026-06-13.json \\",
+      "  --json"
+    ],
+    "formalEvidence": [
+      "npm run prelaunch:manual-e2e-artifact-pack -- \\",
+      "  --operator \"Codex\" \\",
+      "  --url https://metal-ways-hunt.loca.lt \\",
+      "  --browser \"Chrome / MacBook Air\" \\",
+      "  --artifact-dir docs/prelaunch/manual-e2e-artifacts-2026-06-13 \\",
+      "  --output-dir docs/prelaunch \\",
+      "  --json",
+      "",
+      "npm run prelaunch:manual-e2e-candidate-artifacts -- \\",
+      "  --url https://metal-ways-hunt.loca.lt \\",
+      "  --timeout-ms 60000 \\",
+      "  --artifact-dir docs/prelaunch/manual-e2e-artifacts-2026-06-13 \\",
+      "  --report docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-13.json \\",
+      "  --json",
+      "",
+      "npm run prelaunch:manual-e2e-readiness-template -- \\",
+      "  --operator \"Codex\" \\",
+      "  --url https://metal-ways-hunt.loca.lt \\",
+      "  --browser \"Chrome / MacBook Air\" \\",
+      "  --artifact-dir docs/prelaunch/manual-e2e-artifacts-2026-06-13 \\",
+      "  --json",
+      "",
+      "npm run prelaunch:manual-e2e-review-board -- \\",
+      "  --operator \"Codex\" \\",
+      "  --url https://metal-ways-hunt.loca.lt \\",
+      "  --browser \"Chrome / MacBook Air\" \\",
+      "  --artifact-dir docs/prelaunch/manual-e2e-artifacts-2026-06-13 \\",
+      "  --candidate-dir docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-13 \\",
+      "  --output-dir docs/prelaunch \\",
+      "  --json",
+      "",
+      "npm run prelaunch:manual-e2e-evidence -- \\",
+      "  --operator \"Codex\" \\",
+      "  --url https://metal-ways-hunt.loca.lt \\",
+      "  --browser \"Chrome / MacBook Air\" \\",
+      "  --operator-checklist docs/prelaunch/manual-e2e-operator-checklist-2026-06-13.md \\",
+      "  --all-pass \\",
+      "  --animation-reviewed \\",
+      "  --rewards-reviewed \\",
+      "  --feel-reviewed \\",
+      "  --artifact-dir docs/prelaunch/manual-e2e-artifacts-2026-06-13 \\",
+      "  --require-artifacts \\",
+      "  --notes \"artifacts: docs/prelaunch/manual-e2e-artifacts-2026-06-13/; launch readiness: manual-e2e-launch-readiness.json\" \\",
+      "  --report docs/prelaunch/manual-e2e-evidence-2026-06-13.json \\",
+      "  --json"
+    ],
+    "launchGate": [
+      "npm run launch:gate -- \\",
+      "  --manual-e2e-evidence docs/prelaunch/manual-e2e-evidence-2026-06-13.json \\",
+      "  --json"
+    ]
+  },
+  "errors": []
+}

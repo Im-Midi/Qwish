@@ -1,0 +1,355 @@
+{
+  "generatedAt": "2026-05-19T13:55:52.800Z",
+  "ok": 967,
+  "total": 1025,
+  "failed": [
+    {
+      "id": 386,
+      "name": "deoxys-normal",
+      "slug": "deoxysnormal",
+      "ok": false
+    },
+    {
+      "id": 413,
+      "name": "wormadam-plant",
+      "slug": "wormadamplant",
+      "ok": false
+    },
+    {
+      "id": 487,
+      "name": "giratina-altered",
+      "slug": "giratinaaltered",
+      "ok": false
+    },
+    {
+      "id": 492,
+      "name": "shaymin-land",
+      "slug": "shayminland",
+      "ok": false
+    },
+    {
+      "id": 550,
+      "name": "basculin-red-striped",
+      "slug": "basculinredstriped",
+      "ok": false
+    },
+    {
+      "id": 555,
+      "name": "darmanitan-standard",
+      "slug": "darmanitanstandard",
+      "ok": false
+    },
+    {
+      "id": 592,
+      "name": "frillish-male",
+      "slug": "frillishm",
+      "ok": false
+    },
+    {
+      "id": 593,
+      "name": "jellicent-male",
+      "slug": "jellicentm",
+      "ok": false
+    },
+    {
+      "id": 641,
+      "name": "tornadus-incarnate",
+      "slug": "tornadusincarnate",
+      "ok": false
+    },
+    {
+      "id": 642,
+      "name": "thundurus-incarnate",
+      "slug": "thundurusincarnate",
+      "ok": false
+    },
+    {
+      "id": 645,
+      "name": "landorus-incarnate",
+      "slug": "landorusincarnate",
+      "ok": false
+    },
+    {
+      "id": 647,
+      "name": "keldeo-ordinary",
+      "slug": "keldeoordinary",
+      "ok": false
+    },
+    {
+      "id": 648,
+      "name": "meloetta-aria",
+      "slug": "meloettaaria",
+      "ok": false
+    },
+    {
+      "id": 668,
+      "name": "pyroar-male",
+      "slug": "pyroarm",
+      "ok": false
+    },
+    {
+      "id": 678,
+      "name": "meowstic-male",
+      "slug": "meowsticm",
+      "ok": false
+    },
+    {
+      "id": 681,
+      "name": "aegislash-shield",
+      "slug": "aegislashshield",
+      "ok": false
+    },
+    {
+      "id": 710,
+      "name": "pumpkaboo-average",
+      "slug": "pumpkabooaverage",
+      "ok": false
+    },
+    {
+      "id": 711,
+      "name": "gourgeist-average",
+      "slug": "gourgeistaverage",
+      "ok": false
+    },
+    {
+      "id": 718,
+      "name": "zygarde-50",
+      "slug": "zygarde50",
+      "ok": false
+    },
+    {
+      "id": 741,
+      "name": "oricorio-baile",
+      "slug": "oricoriobaile",
+      "ok": false
+    },
+    {
+      "id": 745,
+      "name": "lycanroc-midday",
+      "slug": "lycanrocmidday",
+      "ok": false
+    },
+    {
+      "id": 746,
+      "name": "wishiwashi-solo",
+      "slug": "wishiwashisolo",
+      "ok": false
+    },
+    {
+      "id": 774,
+      "name": "minior-red-meteor",
+      "slug": "miniorredmeteor",
+      "ok": false
+    },
+    {
+      "id": 778,
+      "name": "mimikyu-disguised",
+      "slug": "mimikyudisguised",
+      "ok": false
+    },
+    {
+      "id": 849,
+      "name": "toxtricity-amped",
+      "slug": "toxtricityamped",
+      "ok": false
+    },
+    {
+      "id": 875,
+      "name": "eiscue-ice",
+      "slug": "eiscueice",
+      "ok": false
+    },
+    {
+      "id": 876,
+      "name": "indeedee-male",
+      "slug": "indeedeem",
+      "ok": false
+    },
+    {
+      "id": 877,
+      "name": "morpeko-full-belly",
+      "slug": "morpekofullbelly",
+      "ok": false
+    },
+    {
+      "id": 892,
+      "name": "urshifu-single-strike",
+      "slug": "urshifusinglestrike",
+      "ok": false
+    },
+    {
+      "id": 902,
+      "name": "basculegion-male",
+      "slug": "basculegionm",
+      "ok": false
+    },
+    {
+      "id": 905,
+      "name": "enamorus-incarnate",
+      "slug": "enamorusincarnate",
+      "ok": false
+    },
+    {
+      "id": 916,
+      "name": "oinkologne-male",
+      "slug": "oinkolognem",
+      "ok": false
+    },
+    {
+      "id": 925,
+      "name": "maushold-family-of-four",
+      "slug": "mausholdfamilyoffour",
+      "ok": false
+    },
+    {
+      "id": 931,
+      "name": "squawkabilly-green-plumage",
+      "slug": "squawkabillygreenplumage",
+      "ok": false
+    },
+    {
+      "id": 964,
+      "name": "palafin-zero",
+      "slug": "palafinzero",
+      "ok": false
+    },
+    {
+      "id": 978,
+      "name": "tatsugiri-curly",
+      "slug": "tatsugiricurly",
+      "ok": false
+    },
+    {
+      "id": 982,
+      "name": "dudunsparce-two-segment",
+      "slug": "dudunsparcetwosegment",
+      "ok": false
+    },
+    {
+      "id": 990,
+      "name": "iron-treads",
+      "slug": "irontreads",
+      "ok": false
+    },
+    {
+      "id": 991,
+      "name": "iron-bundle",
+      "slug": "ironbundle",
+      "ok": false
+    },
+    {
+      "id": 992,
+      "name": "iron-hands",
+      "slug": "ironhands",
+      "ok": false
+    },
+    {
+      "id": 993,
+      "name": "iron-jugulis",
+      "slug": "ironjugulis",
+      "ok": false
+    },
+    {
+      "id": 994,
+      "name": "iron-moth",
+      "slug": "ironmoth",
+      "ok": false
+    },
+    {
+      "id": 995,
+      "name": "iron-thorns",
+      "slug": "ironthorns",
+      "ok": false
+    },
+    {
+      "id": 1001,
+      "name": "wo-chien",
+      "slug": "wochien",
+      "ok": false
+    },
+    {
+      "id": 1002,
+      "name": "chien-pao",
+      "slug": "chienpao",
+      "ok": false
+    },
+    {
+      "id": 1003,
+      "name": "ting-lu",
+      "slug": "tinglu",
+      "ok": false
+    },
+    {
+      "id": 1004,
+      "name": "chi-yu",
+      "slug": "chiyu",
+      "ok": false
+    },
+    {
+      "id": 1006,
+      "name": "iron-valiant",
+      "slug": "ironvaliant",
+      "ok": false
+    },
+    {
+      "id": 1008,
+      "name": "miraidon",
+      "slug": "miraidon",
+      "ok": false
+    },
+    {
+      "id": 1010,
+      "name": "iron-leaves",
+      "slug": "ironleaves",
+      "ok": false
+    },
+    {
+      "id": 1014,
+      "name": "okidogi",
+      "slug": "okidogi",
+      "ok": false
+    },
+    {
+      "id": 1015,
+      "name": "munkidori",
+      "slug": "munkidori",
+      "ok": false
+    },
+    {
+      "id": 1016,
+      "name": "fezandipiti",
+      "slug": "fezandipiti",
+      "ok": false
+    },
+    {
+      "id": 1017,
+      "name": "ogerpon",
+      "slug": "ogerpon",
+      "ok": false
+    },
+    {
+      "id": 1022,
+      "name": "iron-boulder",
+      "slug": "ironboulder",
+      "ok": false
+    },
+    {
+      "id": 1023,
+      "name": "iron-crown",
+      "slug": "ironcrown",
+      "ok": false
+    },
+    {
+      "id": 1024,
+      "name": "terapagos",
+      "slug": "terapagos",
+      "ok": false
+    },
+    {
+      "id": 1025,
+      "name": "pecharunt",
+      "slug": "pecharunt",
+      "ok": false
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "dryRun": false,
+  "mirroredAt": "2026-06-05T11:07:08.722Z",
+  "source": {
+    "latest": "/Users/ng/pet-paradise-prelaunch-backups/latest-prelaunch-backup.json",
+    "backupDir": "/Users/ng/pet-paradise-prelaunch-backups/prelaunch-20260605-190129-b0c87c1",
+    "manifest": "/Users/ng/pet-paradise-prelaunch-backups/prelaunch-20260605-190129-b0c87c1/backup-manifest.json",
+    "restoreNotes": "/Users/ng/pet-paradise-prelaunch-backups/prelaunch-20260605-190129-b0c87c1/ROLLBACK_RESTORE.md",
+    "commit": "b0c87c13068a8cf2abe5dfb6ea61781f0b1a1096",
+    "tag": "v1.0-rollback",
+    "dirtyEntryCount": 0,
+    "db": {
+      "sha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+      "bytes": 313059,
+      "users": 23,
+      "audit": 286,
+      "clientErrors": 0,
+      "keys": 25
+    },
+    "included": {
+      "questionBank": true,
+      "learningPaths": true,
+      "prompts": true,
+      "creatures": true,
+      "creatureMoves": true,
+      "starShopSets": true
+    }
+  },
+  "destinations": [
+    {
+      "ok": true,
+      "dryRun": false,
+      "destinationRoot": "/Users/ng/SynologyDrive/QwishBackup/prelaunch",
+      "backupDir": "/Users/ng/SynologyDrive/QwishBackup/prelaunch/prelaunch-20260605-190129-b0c87c1",
+      "manifest": "/Users/ng/SynologyDrive/QwishBackup/prelaunch/prelaunch-20260605-190129-b0c87c1/backup-manifest.json",
+      "latest": "/Users/ng/SynologyDrive/QwishBackup/prelaunch/latest-prelaunch-backup.json",
+      "restoreNotes": "/Users/ng/SynologyDrive/QwishBackup/prelaunch/prelaunch-20260605-190129-b0c87c1/MIRROR_RESTORE.md",
+      "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+      "verified": true,
+      "restored": {
+        "rehearsed": true,
+        "restoreDir": "/var/folders/3n/r97jnn413rs1mvz72j9gfdb00000gn/T/pet-paradise-restore-verify-1780657629174-40bbf1e24a82e",
+        "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+        "users": 23,
+        "audit": 286,
+        "clientErrors": 0,
+        "keys": 25
+      }
+    },
+    {
+      "ok": true,
+      "dryRun": false,
+      "destinationRoot": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch",
+      "backupDir": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch/prelaunch-20260605-190129-b0c87c1",
+      "manifest": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch/prelaunch-20260605-190129-b0c87c1/backup-manifest.json",
+      "latest": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch/latest-prelaunch-backup.json",
+      "restoreNotes": "/Users/ng/Library/Mobile Documents/com~apple~CloudDocs/QwishBackup/prelaunch/prelaunch-20260605-190129-b0c87c1/MIRROR_RESTORE.md",
+      "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+      "verified": true,
+      "restored": {
+        "rehearsed": true,
+        "restoreDir": "/var/folders/3n/r97jnn413rs1mvz72j9gfdb00000gn/T/pet-paradise-restore-verify-1780657629419-f6869fec26a94",
+        "dbSha256": "486413ae915c52ab92fbea15d66604d9d93f425b637d537f716b77879a4ac482",
+        "users": 23,
+        "audit": 286,
+        "clientErrors": 0,
+        "keys": 25
+      }
+    }
+  ],
+  "checklist": {
+    "item": 6,
+    "satisfiedByThisEvidence": true,
+    "requiredDestinations": 2,
+    "actualDestinations": 2
+  }
+}

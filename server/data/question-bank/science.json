@@ -1,0 +1,2532 @@
+{
+  "subject": "science",
+  "templates": [
+    {
+      "id": "animal-class",
+      "kind": "science-animal-class",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "animal-class-g1-base",
+      "kind": "science-animal-class",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "animal-class-g2-mid",
+      "kind": "science-animal-class",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "animal-class-g3-extend",
+      "kind": "science-animal-class",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "animal-class-g4-advanced",
+      "kind": "science-animal-class",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "animal-class-g5-deep",
+      "kind": "science-animal-class",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "animal-class-g6-deep",
+      "kind": "science-animal-class",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "planet-order",
+      "kind": "science-planet-order",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "planet-order-g2-base",
+      "kind": "science-planet-order",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "planet-order-g3-mid",
+      "kind": "science-planet-order",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "planet-order-g4-extend",
+      "kind": "science-planet-order",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "planet-order-g5-advanced",
+      "kind": "science-planet-order",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "planet-order-g6-deep",
+      "kind": "science-planet-order",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "state-change",
+      "kind": "science-state-change",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "state-change-g3-base",
+      "kind": "science-state-change",
+      "minGrade": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": "state-change-g4-mid",
+      "kind": "science-state-change",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "state-change-g5-extend",
+      "kind": "science-state-change",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "state-change-g6-advanced",
+      "kind": "science-state-change",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "body-system",
+      "kind": "science-body-system",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "body-system-g3-base",
+      "kind": "science-body-system",
+      "minGrade": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": "body-system-g4-mid",
+      "kind": "science-body-system",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "body-system-g5-extend",
+      "kind": "science-body-system",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "body-system-g6-advanced",
+      "kind": "science-body-system",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "animal-fill-g2",
+      "kind": "science-animal-fill",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "animal-fill-g4",
+      "kind": "science-animal-fill",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "animal-fill-g6",
+      "kind": "science-animal-fill",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "planet-tf-g3",
+      "kind": "science-planet-tf",
+      "minGrade": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": "planet-tf-g5",
+      "kind": "science-planet-tf",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "state-explain-sa-g4",
+      "kind": "science-explain-sa",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "state-explain-sa-g6",
+      "kind": "science-explain-sa",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics-mechanics-g7",
+      "kind": "science-physics-mechanics",
+      "minGrade": 7,
+      "difficulty": "medium"
+    },
+    {
+      "id": "physics-mechanics-g8",
+      "kind": "science-physics-mechanics",
+      "minGrade": 8,
+      "difficulty": "hard"
+    },
+    {
+      "id": "physics-electricity-g8",
+      "kind": "science-physics-electricity",
+      "minGrade": 8,
+      "difficulty": "hard"
+    },
+    {
+      "id": "chemistry-element-g8",
+      "kind": "science-chemistry-element",
+      "minGrade": 8,
+      "difficulty": "medium"
+    },
+    {
+      "id": "chemistry-equation-g9",
+      "kind": "science-chemistry-equation",
+      "minGrade": 9,
+      "difficulty": "hard"
+    },
+    {
+      "id": "biology-cell-g7",
+      "kind": "science-biology-cell",
+      "minGrade": 7,
+      "difficulty": "medium"
+    },
+    {
+      "id": "biology-genetics-g8",
+      "kind": "science-biology-genetics",
+      "minGrade": 8,
+      "difficulty": "hard"
+    }
+  ],
+  "words": [
+    {
+      "animal": "青蛙",
+      "class": "两栖动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "麻雀",
+      "class": "鸟类",
+      "planet": "金星",
+      "order": 2,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "鲫鱼",
+      "class": "鱼类",
+      "planet": "地球",
+      "order": 3,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "胃",
+      "system": "消化系统"
+    },
+    {
+      "animal": "熊猫",
+      "class": "哺乳动物",
+      "planet": "火星",
+      "order": 4,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "大脑",
+      "system": "神经系统"
+    },
+    {
+      "animal": "蜥蜴",
+      "class": "爬行动物",
+      "planet": "木星",
+      "order": 5,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "骨骼",
+      "system": "运动系统"
+    },
+    {
+      "animal": "鲸",
+      "class": "哺乳动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "肺",
+      "system": "呼吸系统",
+      "id": "science-material-6"
+    },
+    {
+      "animal": "麻雀",
+      "class": "鸟类",
+      "planet": "地球",
+      "order": 3,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "胃",
+      "system": "消化系统",
+      "id": "science-material-7"
+    },
+    {
+      "animal": "鲤鱼",
+      "class": "鱼类",
+      "planet": "火星",
+      "order": 4,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "大脑",
+      "system": "神经系统",
+      "id": "science-material-8"
+    },
+    {
+      "animal": "蛇",
+      "class": "爬行动物",
+      "planet": "木星",
+      "order": 5,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "骨骼",
+      "system": "运动系统",
+      "id": "science-material-9"
+    },
+    {
+      "animal": "蝴蝶",
+      "class": "昆虫",
+      "planet": "土星",
+      "order": 6,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "肾脏",
+      "system": "泌尿系统",
+      "id": "science-material-10"
+    },
+    {
+      "animal": "海豚",
+      "class": "哺乳动物",
+      "planet": "天王星",
+      "order": 7,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "皮肤",
+      "system": "保护系统",
+      "id": "science-material-11"
+    },
+    {
+      "animal": "企鹅",
+      "class": "鸟类",
+      "planet": "海王星",
+      "order": 8,
+      "from": "铁水",
+      "to": "铁块",
+      "change": "凝固",
+      "organ": "血管",
+      "system": "循环系统",
+      "id": "science-material-12"
+    },
+    {
+      "animal": "乌龟",
+      "class": "爬行动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "冰",
+      "to": "水蒸气",
+      "change": "升华",
+      "organ": "气管",
+      "system": "呼吸系统",
+      "id": "science-material-13"
+    },
+    {
+      "animal": "熊猫",
+      "class": "哺乳动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "老虎",
+      "class": "哺乳动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "大象",
+      "class": "哺乳动物",
+      "planet": "地球",
+      "order": 3,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "胃",
+      "system": "消化系统"
+    },
+    {
+      "animal": "鲸鱼",
+      "class": "哺乳动物",
+      "planet": "火星",
+      "order": 4,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "大脑",
+      "system": "神经系统"
+    },
+    {
+      "animal": "海豚",
+      "class": "哺乳动物",
+      "planet": "木星",
+      "order": 5,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "骨骼",
+      "system": "运动系统"
+    },
+    {
+      "animal": "狮子",
+      "class": "哺乳动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "肾脏",
+      "system": "泌尿系统"
+    },
+    {
+      "animal": "袋鼠",
+      "class": "哺乳动物",
+      "planet": "天王星",
+      "order": 7,
+      "from": "酒精",
+      "to": "酒精蒸气",
+      "change": "汽化",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "狐狸",
+      "class": "哺乳动物",
+      "planet": "海王星",
+      "order": 8,
+      "from": "蜡油",
+      "to": "蜡块",
+      "change": "凝固",
+      "organ": "血管",
+      "system": "循环系统"
+    },
+    {
+      "animal": "兔子",
+      "class": "哺乳动物",
+      "planet": "地球",
+      "order": 3,
+      "from": "雪",
+      "to": "水",
+      "change": "熔化",
+      "organ": "小肠",
+      "system": "消化系统"
+    },
+    {
+      "animal": "松鼠",
+      "class": "哺乳动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "热水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "气管",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "麻雀",
+      "class": "鸟类",
+      "planet": "金星",
+      "order": 2,
+      "from": "水蒸气",
+      "to": "露水",
+      "change": "液化",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "老鹰",
+      "class": "鸟类",
+      "planet": "火星",
+      "order": 4,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "企鹅",
+      "class": "鸟类",
+      "planet": "海王星",
+      "order": 8,
+      "from": "铁水",
+      "to": "铁块",
+      "change": "凝固",
+      "organ": "血管",
+      "system": "循环系统"
+    },
+    {
+      "animal": "鸽子",
+      "class": "鸟类",
+      "planet": "地球",
+      "order": 3,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "骨骼",
+      "system": "运动系统"
+    },
+    {
+      "animal": "燕子",
+      "class": "鸟类",
+      "planet": "木星",
+      "order": 5,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "神经",
+      "system": "神经系统"
+    },
+    {
+      "animal": "鹦鹉",
+      "class": "鸟类",
+      "planet": "土星",
+      "order": 6,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "胃",
+      "system": "消化系统"
+    },
+    {
+      "animal": "猫头鹰",
+      "class": "鸟类",
+      "planet": "天王星",
+      "order": 7,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "眼睛",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "鲤鱼",
+      "class": "鱼类",
+      "planet": "火星",
+      "order": 4,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "大脑",
+      "system": "神经系统"
+    },
+    {
+      "animal": "金鱼",
+      "class": "鱼类",
+      "planet": "水星",
+      "order": 1,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "鲨鱼",
+      "class": "鱼类",
+      "planet": "木星",
+      "order": 5,
+      "from": "蜡油",
+      "to": "蜡块",
+      "change": "凝固",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "鳗鱼",
+      "class": "鱼类",
+      "planet": "金星",
+      "order": 2,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "气管",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "蛇",
+      "class": "爬行动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "肾脏",
+      "system": "泌尿系统"
+    },
+    {
+      "animal": "乌龟",
+      "class": "爬行动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "冰",
+      "to": "水蒸气",
+      "change": "升华",
+      "organ": "气管",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "鳄鱼",
+      "class": "爬行动物",
+      "planet": "海王星",
+      "order": 8,
+      "from": "铁水",
+      "to": "铁块",
+      "change": "凝固",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "青蛙",
+      "class": "两栖动物",
+      "planet": "地球",
+      "order": 3,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "小肠",
+      "system": "消化系统"
+    },
+    {
+      "animal": "蟾蜍",
+      "class": "两栖动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "蝾螈",
+      "class": "两栖动物",
+      "planet": "火星",
+      "order": 4,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "蝴蝶",
+      "class": "昆虫",
+      "planet": "土星",
+      "order": 6,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "肾脏",
+      "system": "泌尿系统"
+    },
+    {
+      "animal": "蜜蜂",
+      "class": "昆虫",
+      "planet": "金星",
+      "order": 2,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "气管",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "蚂蚁",
+      "class": "昆虫",
+      "planet": "地球",
+      "order": 3,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "神经",
+      "system": "神经系统"
+    },
+    {
+      "animal": "蜻蜓",
+      "class": "昆虫",
+      "planet": "木星",
+      "order": 5,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "眼睛",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "蚊子",
+      "class": "昆虫",
+      "planet": "水星",
+      "order": 1,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "瓢虫",
+      "class": "昆虫",
+      "planet": "火星",
+      "order": 4,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "蟋蟀",
+      "class": "昆虫",
+      "planet": "天王星",
+      "order": 7,
+      "from": "酒精",
+      "to": "酒精蒸气",
+      "change": "汽化",
+      "organ": "神经",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "蜘蛛",
+      "class": "节肢动物",
+      "planet": "海王星",
+      "order": 8,
+      "from": "铁水",
+      "to": "铁块",
+      "change": "凝固",
+      "organ": "骨骼",
+      "system": "运动系统"
+    },
+    {
+      "animal": "海星",
+      "class": "棘皮动物",
+      "planet": "木星",
+      "order": 5,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "胃",
+      "system": "消化系统"
+    },
+    {
+      "animal": "水母",
+      "class": "腔肠动物",
+      "planet": "海王星",
+      "order": 8,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "神经",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "蜗牛",
+      "class": "软体动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "骨骼",
+      "system": "保护系统"
+    },
+    {
+      "animal": "章鱼",
+      "class": "软体动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "大脑",
+      "system": "神经系统"
+    },
+    {
+      "animal": "蜂鸟",
+      "class": "鸟类",
+      "planet": "火星",
+      "order": 4,
+      "from": "雪",
+      "to": "水蒸气",
+      "change": "升华",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "骆驼",
+      "class": "哺乳动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "汗水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "北极熊",
+      "class": "哺乳动物",
+      "planet": "海王星",
+      "order": 8,
+      "from": "雪",
+      "to": "水",
+      "change": "熔化",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "河马",
+      "class": "哺乳动物",
+      "planet": "木星",
+      "order": 5,
+      "from": "水蒸气",
+      "to": "云",
+      "change": "液化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "长颈鹿",
+      "class": "哺乳动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "斑马",
+      "class": "哺乳动物",
+      "planet": "火星",
+      "order": 4,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "肌肉",
+      "system": "运动系统"
+    },
+    {
+      "animal": "考拉",
+      "class": "哺乳动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "露水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "小肠",
+      "system": "消化系统"
+    },
+    {
+      "animal": "海豹",
+      "class": "哺乳动物",
+      "planet": "天王星",
+      "order": 7,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "皮肤",
+      "system": "泌尿系统"
+    },
+    {
+      "animal": "蝙蝠",
+      "class": "哺乳动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "耳朵",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "蜂鸟",
+      "class": "鸟类",
+      "planet": "水星",
+      "order": 1,
+      "from": "酒精",
+      "to": "酒精蒸气",
+      "change": "汽化",
+      "organ": "神经",
+      "system": "神经系统"
+    },
+    {
+      "animal": "海马",
+      "class": "鱼类",
+      "planet": "土星",
+      "order": 6,
+      "from": "雪",
+      "to": "水",
+      "change": "熔化",
+      "organ": "骨骼",
+      "system": "运动系统"
+    },
+    {
+      "animal": "变色龙",
+      "class": "爬行动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "眼睛",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "蝌蚪",
+      "class": "两栖动物",
+      "planet": "海王星",
+      "order": 8,
+      "from": "热水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "神经",
+      "system": "泌尿系统"
+    },
+    {
+      "animal": "猫",
+      "class": "哺乳动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "狗",
+      "class": "哺乳动物",
+      "planet": "地球",
+      "order": 3,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "牛",
+      "class": "哺乳动物",
+      "planet": "火星",
+      "order": 4,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "胃",
+      "system": "消化系统"
+    },
+    {
+      "animal": "羊",
+      "class": "哺乳动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "小肠",
+      "system": "消化系统"
+    },
+    {
+      "animal": "猪",
+      "class": "哺乳动物",
+      "planet": "木星",
+      "order": 5,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "肾脏",
+      "system": "泌尿系统"
+    },
+    {
+      "animal": "马",
+      "class": "哺乳动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "肌肉",
+      "system": "运动系统"
+    },
+    {
+      "animal": "猴子",
+      "class": "哺乳动物",
+      "planet": "天王星",
+      "order": 7,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "大脑",
+      "system": "神经系统"
+    },
+    {
+      "animal": "驴",
+      "class": "哺乳动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "蜡油",
+      "to": "蜡块",
+      "change": "凝固",
+      "organ": "耳朵",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "刺猬",
+      "class": "哺乳动物",
+      "planet": "火星",
+      "order": 4,
+      "from": "雪",
+      "to": "水",
+      "change": "熔化",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "犀牛",
+      "class": "哺乳动物",
+      "planet": "海王星",
+      "order": 8,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "骨骼",
+      "system": "运动系统"
+    },
+    {
+      "animal": "豹",
+      "class": "哺乳动物",
+      "planet": "木星",
+      "order": 5,
+      "from": "酒精",
+      "to": "酒精蒸气",
+      "change": "汽化",
+      "organ": "眼睛",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "狼",
+      "class": "哺乳动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "神经",
+      "system": "神经系统"
+    },
+    {
+      "animal": "鹿",
+      "class": "哺乳动物",
+      "planet": "地球",
+      "order": 3,
+      "from": "水蒸气",
+      "to": "云",
+      "change": "液化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "猩猩",
+      "class": "哺乳动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "大脑",
+      "system": "神经系统"
+    },
+    {
+      "animal": "穿山甲",
+      "class": "哺乳动物",
+      "planet": "天王星",
+      "order": 7,
+      "from": "热水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "鸵鸟",
+      "class": "鸟类",
+      "planet": "金星",
+      "order": 2,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "腿",
+      "system": "运动系统"
+    },
+    {
+      "animal": "天鹅",
+      "class": "鸟类",
+      "planet": "地球",
+      "order": 3,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "孔雀",
+      "class": "鸟类",
+      "planet": "火星",
+      "order": 4,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "黄鹂",
+      "class": "鸟类",
+      "planet": "木星",
+      "order": 5,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "气管",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "啄木鸟",
+      "class": "鸟类",
+      "planet": "土星",
+      "order": 6,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "嘴",
+      "system": "消化系统"
+    },
+    {
+      "animal": "白鹭",
+      "class": "鸟类",
+      "planet": "天王星",
+      "order": 7,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "羽毛",
+      "system": "保护系统"
+    },
+    {
+      "animal": "鹌鹑",
+      "class": "鸟类",
+      "planet": "水星",
+      "order": 1,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "胃",
+      "system": "消化系统"
+    },
+    {
+      "animal": "海鸥",
+      "class": "鸟类",
+      "planet": "海王星",
+      "order": 8,
+      "from": "雪",
+      "to": "水",
+      "change": "熔化",
+      "organ": "眼睛",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "鹈鹕",
+      "class": "鸟类",
+      "planet": "土星",
+      "order": 6,
+      "from": "蜡油",
+      "to": "蜡块",
+      "change": "凝固",
+      "organ": "嘴",
+      "system": "消化系统"
+    },
+    {
+      "animal": "麻雀",
+      "class": "鸟类",
+      "planet": "火星",
+      "order": 4,
+      "from": "酒精",
+      "to": "酒精蒸气",
+      "change": "汽化",
+      "organ": "翅膀",
+      "system": "运动系统"
+    },
+    {
+      "animal": "壁虎",
+      "class": "爬行动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "巨蜥",
+      "class": "爬行动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "眼镜蛇",
+      "class": "爬行动物",
+      "planet": "火星",
+      "order": 4,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "神经",
+      "system": "神经系统"
+    },
+    {
+      "animal": "海龟",
+      "class": "爬行动物",
+      "planet": "地球",
+      "order": 3,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "蟒蛇",
+      "class": "爬行动物",
+      "planet": "木星",
+      "order": 5,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "肌肉",
+      "system": "运动系统"
+    },
+    {
+      "animal": "鳄龟",
+      "class": "爬行动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "嘴",
+      "system": "消化系统"
+    },
+    {
+      "animal": "草鱼",
+      "class": "鱼类",
+      "planet": "水星",
+      "order": 1,
+      "from": "热水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "鳃",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "鲈鱼",
+      "class": "鱼类",
+      "planet": "地球",
+      "order": 3,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "鳍",
+      "system": "运动系统"
+    },
+    {
+      "animal": "带鱼",
+      "class": "鱼类",
+      "planet": "土星",
+      "order": 6,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "鳕鱼",
+      "class": "鱼类",
+      "planet": "海王星",
+      "order": 8,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "比目鱼",
+      "class": "鱼类",
+      "planet": "天王星",
+      "order": 7,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "眼睛",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "鳐鱼",
+      "class": "鱼类",
+      "planet": "木星",
+      "order": 5,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "神经",
+      "system": "神经系统"
+    },
+    {
+      "animal": "石斑鱼",
+      "class": "鱼类",
+      "planet": "火星",
+      "order": 4,
+      "from": "蜡油",
+      "to": "蜡块",
+      "change": "凝固",
+      "organ": "胃",
+      "system": "消化系统"
+    },
+    {
+      "animal": "牛蛙",
+      "class": "两栖动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "树蛙",
+      "class": "两栖动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "大鲵",
+      "class": "两栖动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "鳃",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "螳螂",
+      "class": "昆虫",
+      "planet": "金星",
+      "order": 2,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "眼睛",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "蝉",
+      "class": "昆虫",
+      "planet": "火星",
+      "order": 4,
+      "from": "酒精",
+      "to": "酒精蒸气",
+      "change": "汽化",
+      "organ": "翅膀",
+      "system": "运动系统"
+    },
+    {
+      "animal": "蚱蜢",
+      "class": "昆虫",
+      "planet": "地球",
+      "order": 3,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "腿",
+      "system": "运动系统"
+    },
+    {
+      "animal": "苍蝇",
+      "class": "昆虫",
+      "planet": "天王星",
+      "order": 7,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "眼睛",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "蝗虫",
+      "class": "昆虫",
+      "planet": "海王星",
+      "order": 8,
+      "from": "雪",
+      "to": "水蒸气",
+      "change": "升华",
+      "organ": "嘴",
+      "system": "消化系统"
+    },
+    {
+      "animal": "甲虫",
+      "class": "昆虫",
+      "planet": "土星",
+      "order": 6,
+      "from": "铁水",
+      "to": "铁块",
+      "change": "凝固",
+      "organ": "外骨骼",
+      "system": "保护系统"
+    },
+    {
+      "animal": "蜘蛛",
+      "class": "节肢动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "眼睛",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "蝎子",
+      "class": "节肢动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "尾巴",
+      "system": "保护系统"
+    },
+    {
+      "animal": "螃蟹",
+      "class": "节肢动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "鳃",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "虾",
+      "class": "节肢动物",
+      "planet": "地球",
+      "order": 3,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "龙虾",
+      "class": "节肢动物",
+      "planet": "火星",
+      "order": 4,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "外骨骼",
+      "system": "保护系统"
+    },
+    {
+      "animal": "蚯蚓",
+      "class": "环节动物",
+      "planet": "地球",
+      "order": 3,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "皮肤",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "水蛭",
+      "class": "环节动物",
+      "planet": "金星",
+      "order": 2,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "海葵",
+      "class": "腔肠动物",
+      "planet": "海王星",
+      "order": 8,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "触手",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "珊瑚",
+      "class": "腔肠动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "外骨骼",
+      "system": "保护系统"
+    },
+    {
+      "animal": "海参",
+      "class": "棘皮动物",
+      "planet": "木星",
+      "order": 5,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "海胆",
+      "class": "棘皮动物",
+      "planet": "天王星",
+      "order": 7,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "刺",
+      "system": "保护系统"
+    },
+    {
+      "animal": "贝壳",
+      "class": "软体动物",
+      "planet": "火星",
+      "order": 4,
+      "from": "水蒸气",
+      "to": "霜",
+      "change": "凝华",
+      "organ": "外壳",
+      "system": "保护系统"
+    },
+    {
+      "animal": "乌贼",
+      "class": "软体动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "大脑",
+      "system": "神经系统"
+    },
+    {
+      "animal": "鱿鱼",
+      "class": "软体动物",
+      "planet": "地球",
+      "order": 3,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "扇贝",
+      "class": "软体动物",
+      "planet": "海王星",
+      "order": 8,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "外壳",
+      "system": "保护系统"
+    },
+    {
+      "animal": "黑熊",
+      "class": "哺乳动物",
+      "planet": "土星",
+      "order": 6,
+      "from": "雪",
+      "to": "水蒸气",
+      "change": "升华",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "羚羊",
+      "class": "哺乳动物",
+      "planet": "火星",
+      "order": 4,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "汽化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "猞猁",
+      "class": "哺乳动物",
+      "planet": "水星",
+      "order": 1,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "眼睛",
+      "system": "感觉系统"
+    },
+    {
+      "animal": "矮行星冥王星",
+      "class": "哺乳动物",
+      "planet": "冥王星",
+      "order": 9,
+      "from": "水",
+      "to": "水蒸气",
+      "change": "蒸发",
+      "organ": "心脏",
+      "system": "循环系统"
+    },
+    {
+      "animal": "卫星月亮",
+      "class": "哺乳动物",
+      "planet": "月球",
+      "order": 10,
+      "from": "水蒸气",
+      "to": "水",
+      "change": "液化",
+      "organ": "肺",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "矮行星谷神星",
+      "class": "鱼类",
+      "planet": "谷神星",
+      "order": 11,
+      "from": "冰",
+      "to": "水",
+      "change": "熔化",
+      "organ": "鳃",
+      "system": "呼吸系统"
+    },
+    {
+      "animal": "矮行星阋神星",
+      "class": "爬行动物",
+      "planet": "阋神星",
+      "order": 12,
+      "from": "水",
+      "to": "冰",
+      "change": "凝固",
+      "organ": "皮肤",
+      "system": "保护系统"
+    },
+    {
+      "animal": "卫星木卫一",
+      "class": "鸟类",
+      "planet": "木卫一",
+      "order": 13,
+      "from": "干冰",
+      "to": "二氧化碳气体",
+      "change": "升华",
+      "organ": "翅膀",
+      "system": "运动系统"
+    },
+    {
+      "kind": "science-physics-mechanics",
+      "scenario": "一个 2kg 的物体在水平面上以 4m/s² 加速度运动，所受合力 F=ma",
+      "formula": "F = ma",
+      "value": 8,
+      "unit": "N",
+      "answer": "8 N",
+      "distractors": ["6 N", "2 N", "0.5 N"]
+    },
+    {
+      "kind": "science-physics-mechanics",
+      "scenario": "质量 5kg 的物体受到重力 G=mg (g=10N/kg)，重力大小",
+      "formula": "G = mg",
+      "value": 50,
+      "unit": "N",
+      "answer": "50 N",
+      "distractors": ["5 N", "15 N", "0.5 N"]
+    },
+    {
+      "kind": "science-physics-mechanics",
+      "scenario": "汽车以 20m/s 速度匀速行驶 30 秒，行驶距离 s=vt",
+      "formula": "s = vt",
+      "value": 600,
+      "unit": "m",
+      "answer": "600 m",
+      "distractors": ["50 m", "10 m", "1500 m"]
+    },
+    {
+      "kind": "science-physics-mechanics",
+      "scenario": "对物体做功 W=Fs，用 50N 力推物体前进 4m",
+      "formula": "W = Fs",
+      "value": 200,
+      "unit": "J",
+      "answer": "200 J",
+      "distractors": ["54 J", "12.5 J", "46 J"]
+    },
+    {
+      "kind": "science-physics-mechanics",
+      "scenario": "功率 P=W/t，在 10 秒内做 500J 的功",
+      "formula": "P = W/t",
+      "value": 50,
+      "unit": "W",
+      "answer": "50 W",
+      "distractors": ["5000 W", "510 W", "490 W"]
+    },
+    {
+      "kind": "science-physics-mechanics",
+      "scenario": "压强 p=F/S，100N 力压在 0.5m² 面积上",
+      "formula": "p = F/S",
+      "value": 200,
+      "unit": "Pa",
+      "answer": "200 Pa",
+      "distractors": ["50 Pa", "100.5 Pa", "99.5 Pa"]
+    },
+    {
+      "kind": "science-physics-mechanics",
+      "scenario": "动能 Ek=½mv²，2kg 物体以 10m/s 运动的动能",
+      "formula": "Ek = ½mv²",
+      "value": 100,
+      "unit": "J",
+      "answer": "100 J",
+      "distractors": ["200 J", "20 J", "10 J"]
+    },
+    {
+      "kind": "science-physics-mechanics",
+      "scenario": "重力势能 Ep=mgh，1kg 物体在 5m 高处 (g=10N/kg)",
+      "formula": "Ep = mgh",
+      "value": 50,
+      "unit": "J",
+      "answer": "50 J",
+      "distractors": ["15 J", "5 J", "500 J"]
+    },
+    {
+      "kind": "science-physics-mechanics",
+      "scenario": "杠杆平衡 F1L1=F2L2，动力 10N 力臂 2m，阻力臂 5m 时阻力",
+      "formula": "F1L1 = F2L2",
+      "value": 4,
+      "unit": "N",
+      "answer": "4 N",
+      "distractors": ["25 N", "20 N", "2 N"]
+    },
+    {
+      "kind": "science-physics-mechanics",
+      "scenario": "浮力 F浮=ρgV，水中浸没体积 0.001m³ 物体（ρ水=1000kg/m³, g=10N/kg）",
+      "formula": "F浮 = ρgV",
+      "value": 10,
+      "unit": "N",
+      "answer": "10 N",
+      "distractors": ["1 N", "100 N", "0.01 N"]
+    },
+    {
+      "kind": "science-physics-electricity",
+      "scenario": "欧姆定律 U=IR，电阻 5Ω 通电流 2A，两端电压",
+      "value": 10,
+      "unit": "V",
+      "answer": "10 V",
+      "distractors": ["2.5 V", "7 V", "0.4 V"]
+    },
+    {
+      "kind": "science-physics-electricity",
+      "scenario": "欧姆定律 I=U/R，6V 电压加在 3Ω 电阻上电流",
+      "value": 2,
+      "unit": "A",
+      "answer": "2 A",
+      "distractors": ["18 A", "0.5 A", "9 A"]
+    },
+    {
+      "kind": "science-physics-electricity",
+      "scenario": "欧姆定律 R=U/I，6V 电压通过 0.5A 电流的电阻",
+      "value": 12,
+      "unit": "Ω",
+      "answer": "12 Ω",
+      "distractors": ["3 Ω", "5.5 Ω", "6.5 Ω"]
+    },
+    {
+      "kind": "science-physics-electricity",
+      "scenario": "电功 W=UIt，220V/0.5A 电器工作 10 秒消耗电能",
+      "value": 1100,
+      "unit": "J",
+      "answer": "1100 J",
+      "distractors": ["230.5 J", "44 J", "11 J"]
+    },
+    {
+      "kind": "science-physics-electricity",
+      "scenario": "电功率 P=UI，220V/2A 电热水壶功率",
+      "value": 440,
+      "unit": "W",
+      "answer": "440 W",
+      "distractors": ["222 W", "110 W", "218 W"]
+    },
+    {
+      "kind": "science-physics-electricity",
+      "scenario": "焦耳定律 Q=I²Rt，2A 通过 5Ω 电阻 10 秒发热",
+      "value": 200,
+      "unit": "J",
+      "answer": "200 J",
+      "distractors": ["100 J", "50 J", "20 J"]
+    },
+    {
+      "kind": "science-physics-electricity",
+      "scenario": "串联电路总电阻：5Ω + 3Ω + 2Ω",
+      "value": 10,
+      "unit": "Ω",
+      "answer": "10 Ω",
+      "distractors": ["0.97 Ω", "5 Ω", "30 Ω"]
+    },
+    {
+      "kind": "science-physics-electricity",
+      "scenario": "并联电路总电阻：两个 6Ω 电阻并联",
+      "value": 3,
+      "unit": "Ω",
+      "answer": "3 Ω",
+      "distractors": ["12 Ω", "6 Ω", "36 Ω"]
+    },
+    {
+      "kind": "science-physics-electricity",
+      "scenario": "家用电压 220V 加在 110Ω 的电热器上电流",
+      "value": 2,
+      "unit": "A",
+      "answer": "2 A",
+      "distractors": ["330 A", "0.5 A", "55 A"]
+    },
+    {
+      "kind": "science-physics-electricity",
+      "scenario": "电源电压 9V 串联两个 3Ω 电阻，干路电流",
+      "value": 1.5,
+      "unit": "A",
+      "answer": "1.5 A",
+      "distractors": ["3 A", "27 A", "0.33 A"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "氢",
+      "symbol": "H",
+      "valence": "+1",
+      "answer": "H",
+      "distractors": ["He", "Hg", "Hf"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "氧",
+      "symbol": "O",
+      "valence": "-2",
+      "answer": "O",
+      "distractors": ["Os", "Og", "C"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "碳",
+      "symbol": "C",
+      "valence": "+4",
+      "answer": "C",
+      "distractors": ["Ca", "Cu", "Cl"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "氮",
+      "symbol": "N",
+      "valence": "-3",
+      "answer": "N",
+      "distractors": ["Na", "Ni", "Ne"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "钠",
+      "symbol": "Na",
+      "valence": "+1",
+      "answer": "Na",
+      "distractors": ["N", "Ni", "Ne"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "镁",
+      "symbol": "Mg",
+      "valence": "+2",
+      "answer": "Mg",
+      "distractors": ["Mn", "Mo", "Hg"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "铝",
+      "symbol": "Al",
+      "valence": "+3",
+      "answer": "Al",
+      "distractors": ["Ag", "Au", "Ar"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "硅",
+      "symbol": "Si",
+      "valence": "+4",
+      "answer": "Si",
+      "distractors": ["S", "Sn", "Sb"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "磷",
+      "symbol": "P",
+      "valence": "+5",
+      "answer": "P",
+      "distractors": ["Pb", "Pt", "Pd"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "硫",
+      "symbol": "S",
+      "valence": "-2",
+      "answer": "S",
+      "distractors": ["Si", "Sn", "Sc"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "氯",
+      "symbol": "Cl",
+      "valence": "-1",
+      "answer": "Cl",
+      "distractors": ["Cu", "Co", "Cr"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "钾",
+      "symbol": "K",
+      "valence": "+1",
+      "answer": "K",
+      "distractors": ["Kr", "Ka", "Ku"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "钙",
+      "symbol": "Ca",
+      "valence": "+2",
+      "answer": "Ca",
+      "distractors": ["C", "Co", "Cu"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "铁",
+      "symbol": "Fe",
+      "valence": "+2/+3",
+      "answer": "Fe",
+      "distractors": ["F", "Fm", "Fr"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "铜",
+      "symbol": "Cu",
+      "valence": "+2",
+      "answer": "Cu",
+      "distractors": ["Co", "Cr", "Cs"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "锌",
+      "symbol": "Zn",
+      "valence": "+2",
+      "answer": "Zn",
+      "distractors": ["Zr", "Hg", "Sn"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "银",
+      "symbol": "Ag",
+      "valence": "+1",
+      "answer": "Ag",
+      "distractors": ["Au", "Al", "As"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "金",
+      "symbol": "Au",
+      "valence": "+3",
+      "answer": "Au",
+      "distractors": ["Ag", "Al", "Ar"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "汞",
+      "symbol": "Hg",
+      "valence": "+2",
+      "answer": "Hg",
+      "distractors": ["H", "He", "Ho"]
+    },
+    {
+      "kind": "science-chemistry-element",
+      "element": "氟",
+      "symbol": "F",
+      "valence": "-1",
+      "answer": "F",
+      "distractors": ["Fe", "Fr", "Fm"]
+    },
+    {
+      "kind": "science-chemistry-equation",
+      "reactants": "2H₂ + O₂",
+      "products": "2H₂O",
+      "answer": "2H₂ + O₂ → 2H₂O",
+      "distractors": ["H₂ + O₂ → H₂O", "2H₂ + O₂ → H₂O", "H₂ + O → H₂O"]
+    },
+    {
+      "kind": "science-chemistry-equation",
+      "reactants": "C + O₂",
+      "products": "CO₂",
+      "answer": "C + O₂ → CO₂",
+      "distractors": ["2C + O₂ → 2CO₂", "C + 2O₂ → CO₂", "C + O₂ → CO"]
+    },
+    {
+      "kind": "science-chemistry-equation",
+      "reactants": "2C + O₂",
+      "products": "2CO",
+      "answer": "2C + O₂ → 2CO",
+      "distractors": ["C + O₂ → 2CO", "2C + 2O₂ → 2CO", "C + O₂ → CO"]
+    },
+    {
+      "kind": "science-chemistry-equation",
+      "reactants": "CaCO₃",
+      "products": "CaO + CO₂",
+      "answer": "CaCO₃ → CaO + CO₂",
+      "distractors": ["2CaCO₃ → CaO + CO₂", "CaCO₃ → Ca + CO₂", "CaCO₃ → CaO + C + O₂"]
+    },
+    {
+      "kind": "science-chemistry-equation",
+      "reactants": "Fe + CuSO₄",
+      "products": "Cu + FeSO₄",
+      "answer": "Fe + CuSO₄ → Cu + FeSO₄",
+      "distractors": ["2Fe + CuSO₄ → Cu + Fe₂SO₄", "Fe + CuSO₄ → FeCu + SO₄", "Fe + CuSO₄ → Cu + Fe₂(SO₄)₃"]
+    },
+    {
+      "kind": "science-chemistry-equation",
+      "reactants": "Zn + 2HCl",
+      "products": "ZnCl₂ + H₂",
+      "answer": "Zn + 2HCl → ZnCl₂ + H₂",
+      "distractors": ["Zn + HCl → ZnCl + H", "2Zn + HCl → ZnCl₂ + H₂", "Zn + 2HCl → ZnCl + H₂"]
+    },
+    {
+      "kind": "science-chemistry-equation",
+      "reactants": "CH₄ + 2O₂",
+      "products": "CO₂ + 2H₂O",
+      "answer": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+      "distractors": ["CH₄ + O₂ → CO₂ + H₂O", "CH₄ + 2O₂ → CO + 2H₂O", "2CH₄ + 2O₂ → 2CO₂ + H₂O"]
+    },
+    {
+      "kind": "science-chemistry-equation",
+      "reactants": "NaOH + HCl",
+      "products": "NaCl + H₂O",
+      "answer": "NaOH + HCl → NaCl + H₂O",
+      "distractors": ["2NaOH + HCl → Na₂Cl + H₂O", "NaOH + 2HCl → NaCl₂ + H₂O", "NaOH + HCl → Na + Cl + H₂O"]
+    },
+    {
+      "kind": "science-chemistry-equation",
+      "reactants": "2KClO₃",
+      "products": "2KCl + 3O₂",
+      "answer": "2KClO₃ → 2KCl + 3O₂",
+      "distractors": ["KClO₃ → KCl + O₂", "2KClO₃ → 2KCl + O₂", "KClO₃ → KCl + 3O₂"]
+    },
+    {
+      "kind": "science-chemistry-equation",
+      "reactants": "Mg + 2HCl",
+      "products": "MgCl₂ + H₂",
+      "answer": "Mg + 2HCl → MgCl₂ + H₂",
+      "distractors": ["Mg + HCl → MgCl + H", "2Mg + HCl → MgCl₂ + H₂", "Mg + 2HCl → MgCl + H₂"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "细胞膜",
+      "function": "控制物质进出细胞",
+      "answer": "控制物质进出细胞",
+      "distractors": ["合成蛋白质", "储存遗传信息", "进行光合作用"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "细胞核",
+      "function": "储存遗传信息并控制细胞活动",
+      "answer": "储存遗传信息并控制细胞活动",
+      "distractors": ["合成蛋白质", "控制物质进出", "进行呼吸作用"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "细胞质",
+      "function": "进行多种生命活动的场所",
+      "answer": "进行多种生命活动的场所",
+      "distractors": ["保护细胞", "合成 DNA", "传递遗传信息"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "线粒体",
+      "function": "细胞的能量工厂（呼吸作用）",
+      "answer": "细胞的能量工厂（呼吸作用）",
+      "distractors": ["进行光合作用", "合成蛋白质", "储存遗传物质"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "叶绿体",
+      "function": "进行光合作用合成有机物",
+      "answer": "进行光合作用合成有机物",
+      "distractors": ["进行呼吸作用", "储存遗传物质", "合成蛋白质"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "液泡",
+      "function": "储存细胞液（植物细胞特有）",
+      "answer": "储存细胞液（植物细胞特有）",
+      "distractors": ["合成蛋白质", "进行呼吸作用", "控制遗传"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "细胞壁",
+      "function": "支持和保护植物细胞",
+      "answer": "支持和保护植物细胞",
+      "distractors": ["控制物质进出", "进行光合作用", "储存遗传信息"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "核糖体",
+      "function": "合成蛋白质",
+      "answer": "合成蛋白质",
+      "distractors": ["合成 DNA", "进行光合作用", "储存能量"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "DNA",
+      "function": "携带遗传信息的物质",
+      "answer": "携带遗传信息的物质",
+      "distractors": ["合成蛋白质", "提供能量", "组成细胞膜"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "染色体",
+      "function": "由 DNA 和蛋白质组成，承载基因",
+      "answer": "由 DNA 和蛋白质组成，承载基因",
+      "distractors": ["合成蛋白质的场所", "细胞分裂中心", "进行呼吸作用"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "内质网",
+      "function": "参与物质合成与运输",
+      "answer": "参与物质合成与运输",
+      "distractors": ["进行光合作用", "储存遗传物质", "细胞分裂"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "高尔基体",
+      "function": "对蛋白质进行加工、分类和运输",
+      "answer": "对蛋白质进行加工、分类和运输",
+      "distractors": ["合成 DNA", "进行光合作用", "提供能量"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "中心体",
+      "function": "与动物细胞有丝分裂有关",
+      "answer": "与动物细胞有丝分裂有关",
+      "distractors": ["进行光合作用", "储存细胞液", "支持细胞"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "溶酶体",
+      "function": "分解细胞内大分子和废物",
+      "answer": "分解细胞内大分子和废物",
+      "distractors": ["合成蛋白质", "进行光合作用", "传递信号"]
+    },
+    {
+      "kind": "science-biology-cell",
+      "structure": "细胞分裂",
+      "function": "由 1 个细胞分裂为 2 个，维持生长发育",
+      "answer": "由 1 个细胞分裂为 2 个，维持生长发育",
+      "distractors": ["产生能量", "进行呼吸作用", "合成有机物"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "豌豆高茎对矮茎",
+      "mechanism": "显性遗传（D 对 d 显性）",
+      "answer": "显性遗传（D 对 d 显性）",
+      "distractors": ["隐性遗传", "共显性遗传", "性连锁遗传"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "人的卷舌与不卷舌",
+      "mechanism": "常染色体显性遗传",
+      "answer": "常染色体显性遗传",
+      "distractors": ["X 染色体隐性", "Y 染色体连锁", "母系遗传"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "色盲遗传",
+      "mechanism": "X 染色体隐性遗传",
+      "answer": "X 染色体隐性遗传",
+      "distractors": ["常染色体显性", "Y 染色体显性", "线粒体遗传"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "ABO 血型",
+      "mechanism": "多等位基因共显性遗传",
+      "answer": "多等位基因共显性遗传",
+      "distractors": ["单基因显性", "X 染色体连锁", "环境决定"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "白化病",
+      "mechanism": "常染色体隐性遗传",
+      "answer": "常染色体隐性遗传",
+      "distractors": ["常染色体显性", "X 连锁显性", "Y 连锁遗传"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "血友病",
+      "mechanism": "X 染色体隐性遗传",
+      "answer": "X 染色体隐性遗传",
+      "distractors": ["常染色体显性", "Y 连锁遗传", "线粒体遗传"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "孟德尔分离定律",
+      "mechanism": "杂合子产生配子时等位基因彼此分离",
+      "answer": "杂合子产生配子时等位基因彼此分离",
+      "distractors": ["基因连锁遗传", "基因自由组合", "基因突变随机"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "孟德尔自由组合定律",
+      "mechanism": "非同源染色体上非等位基因自由组合",
+      "answer": "非同源染色体上非等位基因自由组合",
+      "distractors": ["同源染色体配对", "基因突变定向", "等位基因分离"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "性别决定（人类）",
+      "mechanism": "XY 型，男 XY 女 XX",
+      "answer": "XY 型，男 XY 女 XX",
+      "distractors": ["ZW 型", "XO 型", "环境决定型"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "基因突变",
+      "mechanism": "DNA 碱基序列发生改变",
+      "answer": "DNA 碱基序列发生改变",
+      "distractors": ["染色体数目改变", "等位基因分离", "基因自由组合"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "染色体变异",
+      "mechanism": "染色体结构或数目发生改变",
+      "answer": "染色体结构或数目发生改变",
+      "distractors": ["DNA 碱基改变", "等位基因分离", "基因表达调控"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "杂交优势",
+      "mechanism": "杂合子比纯合子有更强适应性",
+      "answer": "杂合子比纯合子有更强适应性",
+      "distractors": ["纯合子更优", "随机突变累积", "基因丢失"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "DNA 半保留复制",
+      "mechanism": "每个新 DNA 含一条母链一条新链",
+      "answer": "每个新 DNA 含一条母链一条新链",
+      "distractors": ["全保留复制", "完全重新合成", "分散式复制"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "中心法则",
+      "mechanism": "DNA→RNA→蛋白质",
+      "answer": "DNA→RNA→蛋白质",
+      "distractors": ["蛋白质→DNA→RNA", "RNA→DNA→蛋白质", "DNA→蛋白质→RNA"]
+    },
+    {
+      "kind": "science-biology-genetics",
+      "trait": "克隆羊多莉",
+      "mechanism": "体细胞核移植技术",
+      "answer": "体细胞核移植技术",
+      "distractors": ["有性生殖", "孢子生殖", "出芽生殖"]
+    },
+    {"animal":"狒狒","class":"哺乳动物","planet":"地球","order":3,"from":"水","to":"水蒸气","change":"汽化","organ":"心脏","system":"循环系统"},
+    {"animal":"羚牛","class":"哺乳动物","planet":"金星","order":2,"from":"水蒸气","to":"水","change":"液化","organ":"肺","system":"呼吸系统"},
+    {"animal":"野猪","class":"哺乳动物","planet":"火星","order":4,"from":"冰","to":"水","change":"熔化","organ":"胃","system":"消化系统"},
+    {"animal":"水牛","class":"哺乳动物","planet":"土星","order":6,"from":"水","to":"冰","change":"凝固","organ":"小肠","system":"消化系统"},
+    {"animal":"麋鹿","class":"哺乳动物","planet":"木星","order":5,"from":"干冰","to":"二氧化碳气体","change":"升华","organ":"肌肉","system":"运动系统"},
+    {"animal":"豪猪","class":"哺乳动物","planet":"水星","order":1,"from":"水蒸气","to":"霜","change":"凝华","organ":"皮肤","system":"保护系统"},
+    {"animal":"獾","class":"哺乳动物","planet":"天王星","order":7,"from":"水","to":"水蒸气","change":"蒸发","organ":"鼻子","system":"感觉系统"},
+    {"animal":"水獭","class":"哺乳动物","planet":"海王星","order":8,"from":"水","to":"冰","change":"凝固","organ":"皮毛","system":"保护系统"},
+    {"animal":"麝牛","class":"哺乳动物","planet":"地球","order":3,"from":"雪","to":"水","change":"熔化","organ":"心脏","system":"循环系统"},
+    {"animal":"羊驼","class":"哺乳动物","planet":"金星","order":2,"from":"露水","to":"水蒸气","change":"汽化","organ":"肠","system":"消化系统"},
+    {"animal":"丹顶鹤","class":"鸟类","planet":"地球","order":3,"from":"水蒸气","to":"水","change":"液化","organ":"翅膀","system":"运动系统"},
+    {"animal":"白鹤","class":"鸟类","planet":"金星","order":2,"from":"冰","to":"水","change":"熔化","organ":"心脏","system":"循环系统"},
+    {"animal":"喜鹊","class":"鸟类","planet":"水星","order":1,"from":"水","to":"水蒸气","change":"汽化","organ":"肺","system":"呼吸系统"},
+    {"animal":"画眉","class":"鸟类","planet":"火星","order":4,"from":"水","to":"冰","change":"凝固","organ":"嘴","system":"消化系统"},
+    {"animal":"乌鸦","class":"鸟类","planet":"木星","order":5,"from":"干冰","to":"二氧化碳气体","change":"升华","organ":"大脑","system":"神经系统"},
+    {"animal":"火烈鸟","class":"鸟类","planet":"土星","order":6,"from":"水蒸气","to":"霜","change":"凝华","organ":"腿","system":"运动系统"},
+    {"animal":"信天翁","class":"鸟类","planet":"天王星","order":7,"from":"水","to":"水蒸气","change":"蒸发","organ":"翅膀","system":"运动系统"},
+    {"animal":"鹤鸵","class":"鸟类","planet":"海王星","order":8,"from":"雪","to":"水","change":"熔化","organ":"腿","system":"运动系统"},
+    {"animal":"鸬鹚","class":"鸟类","planet":"水星","order":1,"from":"水蒸气","to":"水","change":"液化","organ":"鳃","system":"呼吸系统"},
+    {"animal":"伯劳","class":"鸟类","planet":"金星","order":2,"from":"水","to":"水蒸气","change":"蒸发","organ":"眼睛","system":"感觉系统"},
+    {"animal":"蜥蜴","class":"爬行动物","planet":"火星","order":4,"from":"水","to":"水蒸气","change":"蒸发","organ":"皮肤","system":"保护系统"},
+    {"animal":"避役","class":"爬行动物","planet":"金星","order":2,"from":"水蒸气","to":"霜","change":"凝华","organ":"眼睛","system":"感觉系统"},
+    {"animal":"水蛇","class":"爬行动物","planet":"地球","order":3,"from":"冰","to":"水","change":"熔化","organ":"肌肉","system":"运动系统"},
+    {"animal":"竹叶青","class":"爬行动物","planet":"木星","order":5,"from":"干冰","to":"二氧化碳气体","change":"升华","organ":"神经","system":"神经系统"},
+    {"animal":"鳖","class":"爬行动物","planet":"水星","order":1,"from":"水","to":"水蒸气","change":"汽化","organ":"心脏","system":"循环系统"},
+    {"animal":"金枪鱼","class":"鱼类","planet":"地球","order":3,"from":"水","to":"冰","change":"凝固","organ":"鳃","system":"呼吸系统"},
+    {"animal":"鲶鱼","class":"鱼类","planet":"金星","order":2,"from":"水蒸气","to":"水","change":"液化","organ":"鳍","system":"运动系统"},
+    {"animal":"沙丁鱼","class":"鱼类","planet":"火星","order":4,"from":"冰","to":"水","change":"熔化","organ":"心脏","system":"循环系统"},
+    {"animal":"三文鱼","class":"鱼类","planet":"土星","order":6,"from":"水","to":"水蒸气","change":"蒸发","organ":"鳃","system":"呼吸系统"},
+    {"animal":"罗非鱼","class":"鱼类","planet":"木星","order":5,"from":"干冰","to":"二氧化碳气体","change":"升华","organ":"皮肤","system":"保护系统"},
+    {"animal":"娃娃鱼","class":"两栖动物","planet":"水星","order":1,"from":"水蒸气","to":"霜","change":"凝华","organ":"皮肤","system":"保护系统"},
+    {"animal":"雨蛙","class":"两栖动物","planet":"地球","order":3,"from":"水","to":"水蒸气","change":"蒸发","organ":"肺","system":"呼吸系统"},
+    {"animal":"林蛙","class":"两栖动物","planet":"火星","order":4,"from":"冰","to":"水","change":"熔化","organ":"皮肤","system":"保护系统"},
+    {"animal":"金龟子","class":"昆虫","planet":"水星","order":1,"from":"水","to":"水蒸气","change":"汽化","organ":"翅膀","system":"运动系统"},
+    {"animal":"萤火虫","class":"昆虫","planet":"地球","order":3,"from":"水蒸气","to":"水","change":"液化","organ":"腹部","system":"感觉系统"},
+    {"animal":"蝼蛄","class":"昆虫","planet":"火星","order":4,"from":"水","to":"冰","change":"凝固","organ":"前足","system":"运动系统"},
+    {"animal":"白蚁","class":"昆虫","planet":"金星","order":2,"from":"酒精","to":"酒精蒸气","change":"汽化","organ":"嘴","system":"消化系统"},
+    {"animal":"蜈蚣","class":"节肢动物","planet":"土星","order":6,"from":"水蒸气","to":"水","change":"液化","organ":"足","system":"运动系统"},
+    {"animal":"千足虫","class":"节肢动物","planet":"木星","order":5,"from":"干冰","to":"二氧化碳气体","change":"升华","organ":"外骨骼","system":"保护系统"},
+    {"animal":"沙蚕","class":"环节动物","planet":"金星","order":2,"from":"冰","to":"水","change":"熔化","organ":"心脏","system":"循环系统"},
+    {"animal":"水熊虫","class":"节肢动物","planet":"火星","order":4,"from":"水","to":"冰","change":"凝固","organ":"皮肤","system":"保护系统"},
+    {"animal":"海蛞蝓","class":"软体动物","planet":"海王星","order":8,"from":"水蒸气","to":"霜","change":"凝华","organ":"鳃","system":"呼吸系统"},
+    {"animal":"海绵","class":"多孔动物","planet":"土星","order":6,"from":"水","to":"水蒸气","change":"蒸发","organ":"孔","system":"保护系统"},
+    {"animal":"水螅","class":"腔肠动物","planet":"水星","order":1,"from":"水蒸气","to":"水","change":"液化","organ":"触手","system":"感觉系统"},
+    {"animal":"血吸虫","class":"扁形动物","planet":"地球","order":3,"from":"冰","to":"水","change":"熔化","organ":"皮肤","system":"消化系统"},
+    {"animal":"蛔虫","class":"线形动物","planet":"金星","order":2,"from":"水","to":"水蒸气","change":"蒸发","organ":"嘴","system":"消化系统"},
+    {"animal":"猎豹","class":"哺乳动物","planet":"火星","order":4,"from":"水蒸气","to":"水","change":"液化","organ":"肌肉","system":"运动系统"},
+    {"animal":"鼯鼠","class":"哺乳动物","planet":"木星","order":5,"from":"水","to":"水蒸气","change":"汽化","organ":"皮肤","system":"运动系统"},
+    {"animal":"星鼻鼹","class":"哺乳动物","planet":"土星","order":6,"from":"冰","to":"水","change":"熔化","organ":"鼻","system":"感觉系统"},
+    {"animal":"鸭嘴兽","class":"哺乳动物","planet":"金星","order":2,"from":"水","to":"冰","change":"凝固","organ":"嘴","system":"感觉系统"},
+    {"animal":"针鼹","class":"哺乳动物","planet":"水星","order":1,"from":"雪","to":"水蒸气","change":"升华","organ":"皮肤","system":"保护系统"},
+    {"kind":"science-physics-mechanics","scenario":"100g 苹果重力 G=mg (g=10N/kg)","formula":"G = mg","value":1,"unit":"N","answer":"1 N","distractors":["10 N","100 N","0.1 N"]},
+    {"kind":"science-physics-mechanics","scenario":"3kg 物体匀速运动 5s 移动 15m，速度 v=s/t","formula":"v = s/t","value":3,"unit":"m/s","answer":"3 m/s","distractors":["75 m/s","5 m/s","8 m/s"]},
+    {"kind":"science-physics-mechanics","scenario":"密度 ρ=m/V，200g 物体体积 100cm³","formula":"ρ = m/V","value":2,"unit":"g/cm³","answer":"2 g/cm³","distractors":["20000 g/cm³","0.5 g/cm³","300 g/cm³"]},
+    {"kind":"science-physics-mechanics","scenario":"动滑轮省一半力，提升 100N 物体所需拉力（不计摩擦）","formula":"F = G/2","value":50,"unit":"N","answer":"50 N","distractors":["100 N","200 N","25 N"]},
+    {"kind":"science-physics-mechanics","scenario":"自由落体 t=2s 落距 (g=10m/s²)，h=½gt²","formula":"h = ½gt²","value":20,"unit":"m","answer":"20 m","distractors":["10 m","40 m","4 m"]},
+    {"kind":"science-physics-mechanics","scenario":"光速 c=3×10⁸ m/s，光在 1s 内传播距离","formula":"s = ct","value":300000000,"unit":"m","answer":"3×10⁸ m","distractors":["3×10⁶ m","3×10⁵ m","3×10⁷ m"]},
+    {"kind":"science-physics-mechanics","scenario":"声音在空气中速度约 340m/s，2s 后听见回声距离（去返）","formula":"s = vt/2","value":340,"unit":"m","answer":"340 m","distractors":["680 m","170 m","17 m"]},
+    {"kind":"science-physics-mechanics","scenario":"温度计读数：0℃ 时水的冰点（标况）","formula":"T = 0°C","value":0,"unit":"°C","answer":"0 °C","distractors":["32 °C","100 °C","-273 °C"]},
+    {"kind":"science-physics-mechanics","scenario":"水的沸点（标况）","formula":"T_boil","value":100,"unit":"°C","answer":"100 °C","distractors":["0 °C","50 °C","273 °C"]},
+    {"kind":"science-physics-mechanics","scenario":"杠杆原理：动力 20N 力臂 3m，阻力臂 2m 时阻力","formula":"F1L1 = F2L2","value":30,"unit":"N","answer":"30 N","distractors":["120 N","13 N","60 N"]},
+    {"kind":"science-physics-electricity","scenario":"额定 220V 电压下 1100W 电热水壶电流","value":5,"unit":"A","answer":"5 A","distractors":["50 A","0.5 A","220 A"]},
+    {"kind":"science-physics-electricity","scenario":"5A 通过 4Ω 电阻产生电压","value":20,"unit":"V","answer":"20 V","distractors":["0.8 V","9 V","1 V"]},
+    {"kind":"science-physics-electricity","scenario":"两个 4Ω 电阻并联总电阻","value":2,"unit":"Ω","answer":"2 Ω","distractors":["8 Ω","4 Ω","16 Ω"]},
+    {"kind":"science-physics-electricity","scenario":"220V/100W 灯泡正常工作电流","value":0.45,"unit":"A","answer":"0.45 A","distractors":["22000 A","2.2 A","100 A"]},
+    {"kind":"science-physics-electricity","scenario":"电荷量 Q=It，2A 电流通 30s","value":60,"unit":"C","answer":"60 C","distractors":["15 C","32 C","0.067 C"]},
+    {"kind":"science-physics-electricity","scenario":"100W 灯泡 1h 耗电","value":0.1,"unit":"kWh","answer":"0.1 kWh","distractors":["100 kWh","1 kWh","10 kWh"]},
+    {"kind":"science-physics-electricity","scenario":"电源电压 12V 电阻 4Ω 电流","value":3,"unit":"A","answer":"3 A","distractors":["48 A","0.33 A","16 A"]},
+    {"kind":"science-physics-electricity","scenario":"串联 6V 加 3Ω 与 6Ω 电阻总电流","value":0.667,"unit":"A","answer":"0.67 A","distractors":["3 A","2 A","18 A"]},
+    {"kind":"science-physics-electricity","scenario":"并联 6V 加 3Ω 与 6Ω 电阻干路电流","value":3,"unit":"A","answer":"3 A","distractors":["0.67 A","18 A","9 A"]},
+    {"kind":"science-physics-electricity","scenario":"白炽灯额定 220V/40W 电阻","value":1210,"unit":"Ω","answer":"1210 Ω","distractors":["180 Ω","8800 Ω","60 Ω"]},
+    {"kind":"science-chemistry-element","element":"溴","symbol":"Br","valence":"-1","answer":"Br","distractors":["B","Ba","Bi"]},
+    {"kind":"science-chemistry-element","element":"碘","symbol":"I","valence":"-1","answer":"I","distractors":["In","Ir","Ic"]},
+    {"kind":"science-chemistry-element","element":"锰","symbol":"Mn","valence":"+2/+4/+7","answer":"Mn","distractors":["Mg","Mo","Mt"]},
+    {"kind":"science-chemistry-element","element":"铬","symbol":"Cr","valence":"+3/+6","answer":"Cr","distractors":["Cl","Co","Cu"]},
+    {"kind":"science-chemistry-element","element":"镍","symbol":"Ni","valence":"+2","answer":"Ni","distractors":["N","Nb","Na"]},
+    {"kind":"science-chemistry-element","element":"锡","symbol":"Sn","valence":"+2/+4","answer":"Sn","distractors":["S","Sb","Sc"]},
+    {"kind":"science-chemistry-element","element":"铅","symbol":"Pb","valence":"+2","answer":"Pb","distractors":["P","Pt","Pd"]},
+    {"kind":"science-chemistry-element","element":"钡","symbol":"Ba","valence":"+2","answer":"Ba","distractors":["B","Be","Br"]},
+    {"kind":"science-chemistry-element","element":"氩","symbol":"Ar","valence":"0","answer":"Ar","distractors":["As","Au","Al"]},
+    {"kind":"science-chemistry-element","element":"氖","symbol":"Ne","valence":"0","answer":"Ne","distractors":["N","Na","Ni"]},
+    {"kind":"science-chemistry-element","element":"氦","symbol":"He","valence":"0","answer":"He","distractors":["H","Hg","Ho"]},
+    {"kind":"science-chemistry-element","element":"硒","symbol":"Se","valence":"-2","answer":"Se","distractors":["S","Si","Sn"]},
+    {"kind":"science-chemistry-element","element":"砷","symbol":"As","valence":"-3","answer":"As","distractors":["Ar","Au","Al"]},
+    {"kind":"science-chemistry-element","element":"铂","symbol":"Pt","valence":"+2/+4","answer":"Pt","distractors":["P","Pd","Pb"]},
+    {"kind":"science-chemistry-element","element":"铀","symbol":"U","valence":"+6","answer":"U","distractors":["V","W","Y"]},
+    {"kind":"science-chemistry-equation","reactants":"H₂CO₃","products":"H₂O + CO₂","answer":"H₂CO₃ → H₂O + CO₂","distractors":["H₂CO₃ → H₂ + CO₃","2H₂CO₃ → 2H₂O + CO₂","H₂CO₃ → H₂O + C + O₂"]},
+    {"kind":"science-chemistry-equation","reactants":"2Cu + O₂","products":"2CuO","answer":"2Cu + O₂ → 2CuO","distractors":["Cu + O₂ → CuO","2Cu + O₂ → CuO","Cu + 2O₂ → CuO₂"]},
+    {"kind":"science-chemistry-equation","reactants":"Fe + S","products":"FeS","answer":"Fe + S → FeS","distractors":["2Fe + S → Fe₂S","Fe + 2S → FeS₂","Fe + S → Fe₂S₃"]},
+    {"kind":"science-chemistry-equation","reactants":"H₂SO₄ + 2NaOH","products":"Na₂SO₄ + 2H₂O","answer":"H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O","distractors":["H₂SO₄ + NaOH → NaSO₄ + H₂O","2H₂SO₄ + NaOH → Na₂SO₄ + H₂O","H₂SO₄ + 2NaOH → Na₂SO + H₂O"]},
+    {"kind":"science-chemistry-equation","reactants":"AgNO₃ + NaCl","products":"AgCl + NaNO₃","answer":"AgNO₃ + NaCl → AgCl + NaNO₃","distractors":["2AgNO₃ + NaCl → Ag₂Cl + NaNO₃","AgNO₃ + 2NaCl → AgCl₂ + NaNO₃","AgNO₃ + NaCl → Ag + Cl + NaNO₃"]},
+    {"kind":"science-chemistry-equation","reactants":"Ba(OH)₂ + H₂SO₄","products":"BaSO₄ + 2H₂O","answer":"Ba(OH)₂ + H₂SO₄ → BaSO₄ + 2H₂O","distractors":["Ba(OH)₂ + H₂SO₄ → BaSO₄ + H₂O","Ba(OH) + H₂SO₄ → BaSO₄ + H₂O","Ba(OH)₂ + 2H₂SO₄ → Ba(SO₄)₂ + 2H₂O"]},
+    {"kind":"science-chemistry-equation","reactants":"3Fe + 2O₂","products":"Fe₃O₄","answer":"3Fe + 2O₂ → Fe₃O₄","distractors":["Fe + O₂ → FeO₂","2Fe + O₂ → Fe₂O","Fe + 2O₂ → FeO₄"]},
+    {"kind":"science-chemistry-equation","reactants":"4P + 5O₂","products":"2P₂O₅","answer":"4P + 5O₂ → 2P₂O₅","distractors":["P + O₂ → PO₂","2P + 3O₂ → P₂O₆","P + 5O₂ → P₂O₅"]},
+    {"kind":"science-chemistry-equation","reactants":"Na₂CO₃ + 2HCl","products":"2NaCl + H₂O + CO₂","answer":"Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂","distractors":["Na₂CO₃ + HCl → NaCl + H₂O + CO₂","Na₂CO₃ + 2HCl → Na₂Cl₂ + H₂CO₃","2Na₂CO₃ + HCl → 2NaCl + H₂O"]},
+    {"kind":"science-chemistry-equation","reactants":"CuO + H₂","products":"Cu + H₂O","answer":"CuO + H₂ → Cu + H₂O","distractors":["CuO + 2H₂ → Cu + 2H₂O","2CuO + H₂ → 2Cu + H₂O","CuO + H₂ → CuH + O"]},
+    {"kind":"science-biology-cell","structure":"突触","function":"神经元之间传递信号","answer":"神经元之间传递信号","distractors":["合成蛋白质","进行光合作用","储存遗传信息"]},
+    {"kind":"science-biology-cell","structure":"神经元","function":"接收和传导神经冲动","answer":"接收和传导神经冲动","distractors":["合成 DNA","进行呼吸作用","储存能量"]},
+    {"kind":"science-biology-cell","structure":"红细胞","function":"运输氧气和二氧化碳","answer":"运输氧气和二氧化碳","distractors":["免疫防御","凝血","分泌激素"]},
+    {"kind":"science-biology-cell","structure":"白细胞","function":"参与免疫防御","answer":"参与免疫防御","distractors":["运输氧气","凝血","分泌胰岛素"]},
+    {"kind":"science-biology-cell","structure":"血小板","function":"参与血液凝固","answer":"参与血液凝固","distractors":["运输氧气","免疫防御","传递信号"]},
+    {"kind":"science-biology-cell","structure":"肝脏","function":"代谢解毒和储存","answer":"代谢解毒和储存","distractors":["分泌激素","传递神经信号","制造抗体"]},
+    {"kind":"science-biology-cell","structure":"肾小球","function":"过滤血液形成原尿","answer":"过滤血液形成原尿","distractors":["合成蛋白质","储存胆汁","分泌胰岛素"]},
+    {"kind":"science-biology-cell","structure":"肺泡","function":"进行气体交换","answer":"进行气体交换","distractors":["分泌消化液","过滤血液","运输氧气"]},
+    {"kind":"science-biology-cell","structure":"小肠绒毛","function":"扩大表面积吸收营养","answer":"扩大表面积吸收营养","distractors":["排出废物","传递信号","凝血"]},
+    {"kind":"science-biology-cell","structure":"胰岛 β 细胞","function":"分泌胰岛素调节血糖","answer":"分泌胰岛素调节血糖","distractors":["分泌肾上腺素","制造抗体","过滤血液"]},
+    {"kind":"science-biology-cell","structure":"叶绿素","function":"吸收光能进行光合作用","answer":"吸收光能进行光合作用","distractors":["分解有机物","储存能量","传递信号"]},
+    {"kind":"science-biology-cell","structure":"气孔","function":"叶片气体交换和蒸腾","answer":"叶片气体交换和蒸腾","distractors":["吸收水分","传递信号","合成淀粉"]},
+    {"kind":"science-biology-cell","structure":"根毛","function":"吸收水分和无机盐","answer":"吸收水分和无机盐","distractors":["合成淀粉","进行光合作用","传递信号"]},
+    {"kind":"science-biology-cell","structure":"花药","function":"产生花粉（雄性配子）","answer":"产生花粉（雄性配子）","distractors":["保护雌蕊","产生胚珠","吸收水分"]},
+    {"kind":"science-biology-cell","structure":"胚珠","function":"受精后发育成种子","answer":"受精后发育成种子","distractors":["产生花粉","进行光合作用","传递信号"]},
+    {"kind":"science-biology-genetics","trait":"豌豆圆粒对皱粒","mechanism":"显性遗传（R 对 r 显性）","answer":"显性遗传（R 对 r 显性）","distractors":["隐性遗传","共显性","X 连锁遗传"]},
+    {"kind":"science-biology-genetics","trait":"耳垂有无","mechanism":"常染色体显性遗传","answer":"常染色体显性遗传","distractors":["X 染色体隐性","Y 染色体连锁","线粒体遗传"]},
+    {"kind":"science-biology-genetics","trait":"双眼皮单眼皮","mechanism":"常染色体显性遗传","answer":"常染色体显性遗传","distractors":["X 连锁隐性","Y 连锁","共显性"]},
+    {"kind":"science-biology-genetics","trait":"PTC 苦味敏感","mechanism":"常染色体显性遗传","answer":"常染色体显性遗传","distractors":["X 连锁隐性","线粒体遗传","环境决定"]},
+    {"kind":"science-biology-genetics","trait":"镰刀型贫血","mechanism":"常染色体不完全显性","answer":"常染色体不完全显性","distractors":["X 染色体隐性","Y 染色体连锁","线粒体遗传"]},
+    {"kind":"science-biology-genetics","trait":"地中海贫血","mechanism":"常染色体隐性遗传","answer":"常染色体隐性遗传","distractors":["X 连锁隐性","常染色体显性","Y 连锁"]},
+    {"kind":"science-biology-genetics","trait":"亨廷顿舞蹈症","mechanism":"常染色体显性遗传","answer":"常染色体显性遗传","distractors":["常染色体隐性","X 连锁隐性","线粒体遗传"]},
+    {"kind":"science-biology-genetics","trait":"线粒体疾病","mechanism":"母系遗传（线粒体 DNA）","answer":"母系遗传（线粒体 DNA）","distractors":["常染色体显性","X 染色体显性","Y 连锁遗传"]},
+    {"kind":"science-biology-genetics","trait":"达尔文进化论","mechanism":"自然选择适者生存","answer":"自然选择适者生存","distractors":["拉马克用进废退","神创论","环境主动改变"]},
+    {"kind":"science-biology-genetics","trait":"病毒结构","mechanism":"蛋白质外壳包裹核酸（非细胞结构）","answer":"蛋白质外壳包裹核酸（非细胞结构）","distractors":["完整细胞结构","细胞壁加核","双层膜结构"]},
+    {"kind":"science-biology-genetics","trait":"细菌生殖","mechanism":"二分裂（无性生殖）","answer":"二分裂（无性生殖）","distractors":["有丝分裂","减数分裂","出芽生殖"]},
+    {"kind":"science-biology-genetics","trait":"减数分裂","mechanism":"染色体数目减半，产生配子","answer":"染色体数目减半，产生配子","distractors":["染色体加倍","等位基因合并","DNA 复制三次"]},
+    {"kind":"science-biology-genetics","trait":"有丝分裂","mechanism":"染色体数目不变，产生体细胞","answer":"染色体数目不变，产生体细胞","distractors":["染色体减半","染色体加倍","等位基因分离"]},
+    {"kind":"science-biology-genetics","trait":"光合作用","mechanism":"CO₂ + H₂O →(光) 有机物 + O₂","answer":"CO₂ + H₂O →(光) 有机物 + O₂","distractors":["有机物 + O₂ → CO₂ + H₂O","CO₂ → C + O₂","H₂O → H₂ + O"]},
+    {"kind":"science-biology-genetics","trait":"呼吸作用","mechanism":"有机物 + O₂ → CO₂ + H₂O + 能量","answer":"有机物 + O₂ → CO₂ + H₂O + 能量","distractors":["CO₂ + H₂O → 有机物","O₂ → O₃","H₂O 分解"]},
+    {"animal":"金钱豹","class":"哺乳动物","planet":"火星","order":4,"from":"水","to":"水蒸气","change":"蒸发","organ":"肌肉","system":"运动系统"},
+    {"animal":"雪豹","class":"哺乳动物","planet":"海王星","order":8,"from":"雪","to":"水","change":"熔化","organ":"皮毛","system":"保护系统"},
+    {"animal":"东北虎","class":"哺乳动物","planet":"金星","order":2,"from":"水蒸气","to":"水","change":"液化","organ":"心脏","system":"循环系统"},
+    {"animal":"小熊猫","class":"哺乳动物","planet":"地球","order":3,"from":"冰","to":"水","change":"熔化","organ":"皮肤","system":"保护系统"},
+    {"animal":"白头海雕","class":"鸟类","planet":"土星","order":6,"from":"水蒸气","to":"霜","change":"凝华","organ":"翅膀","system":"运动系统"},
+    {"animal":"非洲灰鹦","class":"鸟类","planet":"木星","order":5,"from":"干冰","to":"二氧化碳气体","change":"升华","organ":"嘴","system":"消化系统"},
+    {"animal":"巨嘴鸟","class":"鸟类","planet":"水星","order":1,"from":"水","to":"水蒸气","change":"汽化","organ":"嘴","system":"消化系统"},
+    {"animal":"鼓眼鱼","class":"鱼类","planet":"金星","order":2,"from":"水","to":"冰","change":"凝固","organ":"鳃","system":"呼吸系统"},
+    {"animal":"刺鳐","class":"鱼类","planet":"火星","order":4,"from":"水蒸气","to":"水","change":"液化","organ":"皮肤","system":"保护系统"},
+    {"animal":"翻车鱼","class":"鱼类","planet":"天王星","order":7,"from":"冰","to":"水","change":"熔化","organ":"心脏","system":"循环系统"},
+    {"kind":"science-physics-mechanics","scenario":"水的密度 1g/cm³，体积 500cm³ 水的质量","value":500,"unit":"g","answer":"500 g","distractors":["0.002 g","250 g","5000 g"]},
+    {"kind":"science-physics-mechanics","scenario":"声速 340m/s 在 5s 内空气中传播距离","value":1700,"unit":"m","answer":"1700 m","distractors":["68 m","340 m","850 m"]},
+    {"kind":"science-physics-mechanics","scenario":"质量 10kg 重力 (g=10N/kg)","value":100,"unit":"N","answer":"100 N","distractors":["1 N","10 N","1000 N"]},
+    {"kind":"science-chemistry-element","element":"钛","symbol":"Ti","valence":"+4","answer":"Ti","distractors":["T","Ta","Tl"]},
+    {"kind":"science-chemistry-element","element":"钒","symbol":"V","valence":"+5","answer":"V","distractors":["U","W","Y"]},
+    {"kind":"science-chemistry-element","element":"钴","symbol":"Co","valence":"+2","answer":"Co","distractors":["C","Cu","Cr"]},
+    {"kind":"science-chemistry-equation","reactants":"2Mg + O₂","products":"2MgO","answer":"2Mg + O₂ → 2MgO","distractors":["Mg + O₂ → MgO","Mg + 2O₂ → MgO₂","2Mg + 2O₂ → 2MgO"]},
+    {"kind":"science-chemistry-equation","reactants":"Ca(OH)₂ + CO₂","products":"CaCO₃ + H₂O","answer":"Ca(OH)₂ + CO₂ → CaCO₃ + H₂O","distractors":["Ca(OH)₂ + 2CO₂ → CaCO₃ + 2H₂O","CaOH + CO₂ → CaCO₃ + H₂O","Ca(OH)₂ + CO₂ → Ca + CO₃ + H₂O"]},
+    {"kind":"science-chemistry-equation","reactants":"2H₂O","products":"2H₂ + O₂","answer":"2H₂O → 2H₂ + O₂","distractors":["H₂O → H₂ + O","H₂O → 2H + O","2H₂O → H₂ + 2O₂"]},
+    {"kind":"science-biology-cell","structure":"骨髓","function":"造血（红细胞 / 白细胞）","answer":"造血（红细胞 / 白细胞）","distractors":["运输氧气","免疫防御","凝血"]},
+    {"kind":"science-biology-cell","structure":"淋巴结","function":"过滤淋巴液和免疫防御","answer":"过滤淋巴液和免疫防御","distractors":["造血","分泌激素","凝血"]},
+    {"kind":"science-biology-cell","structure":"胆囊","function":"储存和浓缩胆汁","answer":"储存和浓缩胆汁","distractors":["分泌胰岛素","过滤血液","造血"]},
+    {"kind":"science-biology-genetics","trait":"伴 X 显性遗传","mechanism":"X 染色体上显性基因控制","answer":"X 染色体上显性基因控制","distractors":["常染色体显性","Y 连锁","线粒体遗传"]},
+    {"kind":"science-biology-genetics","trait":"自然选择学说","mechanism":"过度繁殖、生存斗争、遗传变异、适者生存","answer":"过度繁殖、生存斗争、遗传变异、适者生存","distractors":["用进废退","定向变异","拉马克获得性遗传"]},
+
+    { "_meta_v153_shenze": "v1.5.3 沈喆（NG 题库扩充）— science 38 题，覆盖小学到高中" },
+    {"kind":"science-planet-tf","statement":"地球是太阳系中唯一已知存在生命的行星","answer":"正确","distractors":["错误"]},
+    {"kind":"science-planet-tf","statement":"木星是太阳系中最大的行星","answer":"正确","distractors":["错误"]},
+    {"kind":"science-planet-tf","statement":"水星离太阳最近","answer":"正确","distractors":["错误"]},
+    {"kind":"science-planet-tf","statement":"火星上的大气主要成分是氧气","answer":"错误","distractors":["正确"]},
+    {"kind":"science-planet-order","order":["水星","金星","地球","火星"],"prompt":"按距太阳由近及远排序前 4 颗行星","answer":"水星-金星-地球-火星","distractors":["金星-水星-地球-火星","地球-金星-水星-火星","水星-地球-金星-火星"]},
+
+    {"kind":"science-animal-class","animal":"鲸","class":"哺乳类","distractors":["鱼类","爬行类","两栖类"]},
+    {"kind":"science-animal-class","animal":"蝙蝠","class":"哺乳类","distractors":["鸟类","爬行类","昆虫"]},
+    {"kind":"science-animal-class","animal":"乌龟","class":"爬行类","distractors":["两栖类","鱼类","哺乳类"]},
+    {"kind":"science-animal-class","animal":"青蛙","class":"两栖类","distractors":["爬行类","鱼类","哺乳类"]},
+    {"kind":"science-animal-class","animal":"企鹅","class":"鸟类","distractors":["哺乳类","爬行类","鱼类"]},
+
+    {"kind":"science-state-change","change":"水变成冰","name":"凝固","distractors":["熔化","汽化","升华"]},
+    {"kind":"science-state-change","change":"冰变成水","name":"熔化","distractors":["凝固","汽化","液化"]},
+    {"kind":"science-state-change","change":"水变成水蒸气","name":"汽化","distractors":["熔化","凝固","升华"]},
+    {"kind":"science-state-change","change":"水蒸气变成小水滴","name":"液化","distractors":["凝华","汽化","熔化"]},
+    {"kind":"science-state-change","change":"碘晶体直接变成碘蒸气","name":"升华","distractors":["熔化","汽化","凝华"]},
+
+    {"kind":"science-body-system","system":"消化系统","organ":"小肠","function":"主要吸收营养物质","distractors":["运输血液","过滤血液","制造激素"]},
+    {"kind":"science-body-system","system":"呼吸系统","organ":"肺","function":"进行气体交换","distractors":["分泌胆汁","泵血","排泄废物"]},
+    {"kind":"science-body-system","system":"循环系统","organ":"心脏","function":"泵血循环全身","distractors":["产生胆汁","吸收营养","调节体温"]},
+    {"kind":"science-body-system","system":"神经系统","organ":"大脑","function":"指挥全身活动","distractors":["分泌胰岛素","制造红细胞","过滤毒素"]},
+    {"kind":"science-body-system","system":"内分泌系统","organ":"胰腺","function":"分泌胰岛素调节血糖","distractors":["净化血液","传导神经信号","收缩血管"]},
+
+    {"kind":"science-chemistry-element","element":"氧","symbol":"O","property":"助燃，约占空气体积的21%","distractors":["氮 N","氢 H","氯 Cl"]},
+    {"kind":"science-chemistry-element","element":"氢","symbol":"H","property":"最轻元素，可燃","distractors":["氧 O","氦 He","氮 N"]},
+    {"kind":"science-chemistry-element","element":"碳","symbol":"C","property":"有机化合物的基础","distractors":["硅 Si","氮 N","硫 S"]},
+    {"kind":"science-chemistry-element","element":"钠","symbol":"Na","property":"碱金属，与水反应剧烈","distractors":["钾 K","钙 Ca","镁 Mg"]},
+    {"kind":"science-chemistry-element","element":"铁","symbol":"Fe","property":"过渡金属，在地壳中含量丰富","distractors":["铜 Cu","铝 Al","锌 Zn"]},
+
+    {"kind":"science-chemistry-equation","equation":"2H₂ + O₂ → 2H₂O","name":"氢气燃烧","answer":"氢气燃烧生成水","distractors":["碳燃烧生成二氧化碳","钠与水反应","酸碱中和"]},
+    {"kind":"science-chemistry-equation","equation":"CaCO₃ → CaO + CO₂","name":"碳酸钙分解","answer":"高温分解为氧化钙和二氧化碳","distractors":["氢气燃烧","硫酸与铁反应","酸碱中和"]},
+    {"kind":"science-chemistry-equation","equation":"NaOH + HCl → NaCl + H₂O","name":"酸碱中和","answer":"氢氧化钠与盐酸生成氯化钠和水","distractors":["氧化反应","置换反应","分解反应"]},
+
+    {"kind":"science-physics-mechanics","scenario":"一辆质量 1000kg 的汽车以 5m/s² 加速，所受合力 F=ma","formula":"F = ma","value":5000,"unit":"N","answer":"5000 N","distractors":["200 N","500 N","2000 N"]},
+    {"kind":"science-physics-mechanics","scenario":"自由下落 2s 后的速度（g=10m/s²）","formula":"v = gt","value":20,"unit":"m/s","answer":"20 m/s","distractors":["10 m/s","5 m/s","40 m/s"]},
+    {"kind":"science-physics-mechanics","scenario":"质量 3kg 物体升高 4m 所做功 W=mgh（g=10）","formula":"W = mgh","value":120,"unit":"J","answer":"120 J","distractors":["12 J","30 J","40 J"]},
+
+    {"kind":"science-physics-electricity","scenario":"电压 6V 电阻 3Ω 的电路电流","formula":"I = U / R","value":2,"unit":"A","answer":"2 A","distractors":["0.5 A","1.5 A","18 A"]},
+    {"kind":"science-physics-electricity","scenario":"电阻 4Ω 通过电流 3A 时的功率","formula":"P = I²R","value":36,"unit":"W","answer":"36 W","distractors":["12 W","7 W","144 W"]},
+    {"kind":"science-physics-electricity","scenario":"两个 6Ω 电阻并联后的等效电阻","formula":"R = (R1·R2)/(R1+R2)","value":3,"unit":"Ω","answer":"3 Ω","distractors":["12 Ω","6 Ω","2 Ω"]},
+
+    {"kind":"science-biology-cell","structure":"线粒体","function":"细胞有氧呼吸的主要场所，产生 ATP","answer":"产生能量 ATP","distractors":["合成蛋白质","储存遗传信息","进行光合作用"]},
+    {"kind":"science-biology-cell","structure":"叶绿体","function":"植物细胞光合作用的场所","answer":"进行光合作用","distractors":["有氧呼吸","蛋白质合成","信息储存"]},
+    {"kind":"science-biology-cell","structure":"细胞核","function":"储存遗传物质 DNA、调控细胞活动","answer":"储存遗传物质","distractors":["产生能量","光合作用","包裹细胞"]},
+
+    {"kind":"science-biology-genetics","trait":"孟德尔分离定律","mechanism":"杂合子产生配子时等位基因彼此分离进入不同配子","answer":"等位基因在形成配子时彼此分离","distractors":["染色体互换","非等位基因自由组合","基因连锁"]},
+    {"kind":"science-biology-genetics","trait":"DNA 双螺旋结构发现者","mechanism":"沃森与克里克 1953 年提出","answer":"沃森与克里克","distractors":["孟德尔","达尔文","摩尔根"]}
+  ]
+}

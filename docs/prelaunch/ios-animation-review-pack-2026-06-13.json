@@ -1,0 +1,201 @@
+{
+  "ok": false,
+  "status": "blocked-before-native-animation-recording",
+  "createdAt": "2026-06-13T13:10:58.285Z",
+  "reportFile": "docs/prelaunch/ios-animation-review-pack-2026-06-13.json",
+  "markdownFile": "docs/prelaunch/ios-animation-review-pack-2026-06-13.md",
+  "operatorChecklist": "docs/prelaunch/ios-animation-operator-checklist-2026-06-13.md",
+  "operatorChecklistWritten": false,
+  "operatorChecklistPreserved": true,
+  "recordingShell": "docs/prelaunch/ios-animation-recording-2026-06-13.sh",
+  "visualQualityBindingHelper": "docs/prelaunch/ios-animation-bind-quality-2026-06-13.mjs",
+  "reviewDir": "docs/prelaunch/ios-animation-review-2026-06-13",
+  "captureSessionManifest": "docs/prelaunch/ios-animation-review-2026-06-13/ios-animation-capture-session.json",
+  "notLaunchEvidence": true,
+  "replacesAnimationEvidence": false,
+  "requiresFullXcode": true,
+  "requiresNativeMedia": true,
+  "requiresVisualQualityAttestation": true,
+  "requiresHumanNavigation": true,
+  "requiresHumanReview": true,
+  "supportsAutomatedRecording": true,
+  "autoRecord": false,
+  "recordDurationSeconds": 8,
+  "recordWarmupSeconds": 3,
+  "operator": "Codex",
+  "device": "iPhone 15 Pro / Xcode native simulator",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "backendUrlOk": true,
+  "renderer": "SwiftUI Canvas",
+  "scheme": "Qwish",
+  "configuration": "Debug",
+  "dateLabel": "2026-06-13",
+  "reviewManifest": "ios-native/Animation/QwishAnimationReviewManifest.json",
+  "requiredReviews": [
+    "movement",
+    "capture",
+    "battle",
+    "gacha"
+  ],
+  "requiredMediaFiles": [
+    "ios-animation-movement{.png,.jpg,.jpeg,.mp4,.mov}",
+    "ios-animation-capture{.png,.jpg,.jpeg,.mp4,.mov}",
+    "ios-animation-battle{.png,.jpg,.jpeg,.mp4,.mov}",
+    "ios-animation-gacha{.png,.jpg,.jpeg,.mp4,.mov}"
+  ],
+  "visualDefectRubric": {
+    "movement": [
+      {
+        "key": "spriteClarity",
+        "requiredObservation": "Review walking/path movement at normal speed and after route turns.",
+        "passCondition": "Sprite edges remain crisp with no overscaled blur, no eye-line artifacts, and no frame jitter.",
+        "blockingDefects": [
+          "blurOrOverscaledSprite",
+          "blackLineArtifacts",
+          "frameJitter",
+          "gifFallback",
+          "webPreviewArtifact"
+        ]
+      },
+      {
+        "key": "nativePlayback",
+        "requiredObservation": "Confirm the recording comes from QwishNative.xcodeproj on simulator/device.",
+        "passCondition": "Playback uses the native sprite sheet renderer, not a browser preview or GIF fallback.",
+        "blockingDefects": [
+          "gifFallback",
+          "webPreviewArtifact"
+        ]
+      }
+    ],
+    "capture": [
+      {
+        "key": "throwAndResolve",
+        "requiredObservation": "Review the capture card throw, hit feedback, and success/fail resolve.",
+        "passCondition": "Timing is readable and previous motion paths do not remain as ghost layers.",
+        "blockingDefects": [
+          "retainedGhosting",
+          "frameJitter",
+          "gifFallback",
+          "webPreviewArtifact"
+        ]
+      },
+      {
+        "key": "controlsVisibility",
+        "requiredObservation": "Check that capture controls, HP, and prompts stay visible during effects.",
+        "passCondition": "Effects do not hide or cover required native controls.",
+        "blockingDefects": [
+          "webPreviewArtifact"
+        ]
+      }
+    ],
+    "battle": [
+      {
+        "key": "impactLayering",
+        "requiredObservation": "Review attack, hit, damage, and PK effect layering.",
+        "passCondition": "Effects read clearly without black frame lines, retained ghosting, or jitter.",
+        "blockingDefects": [
+          "blackLineArtifacts",
+          "retainedGhosting",
+          "frameJitter",
+          "gifFallback",
+          "webPreviewArtifact"
+        ]
+      },
+      {
+        "key": "spriteIntegrity",
+        "requiredObservation": "Pause during heavy effects and inspect creature eyes/edges.",
+        "passCondition": "No black-line frame artifact appears on eyes or sprite edges.",
+        "blockingDefects": [
+          "blackLineArtifacts",
+          "blurOrOverscaledSprite"
+        ]
+      }
+    ],
+    "gacha": [
+      {
+        "key": "revealClarity",
+        "requiredObservation": "Review card flip, summon reveal, rare glow, and final pet pose.",
+        "passCondition": "Reveal is readable, crisp, and does not leave old angle/layer residue.",
+        "blockingDefects": [
+          "blurOrOverscaledSprite",
+          "blackLineArtifacts",
+          "retainedGhosting",
+          "gifFallback",
+          "webPreviewArtifact"
+        ]
+      },
+      {
+        "key": "nativeUiFit",
+        "requiredObservation": "Check MacBook Air-sized layout equivalent and iPhone safe-area fit in native UI.",
+        "passCondition": "Animation stays inside native bounds and controls remain visible.",
+        "blockingDefects": [
+          "webPreviewArtifact"
+        ]
+      }
+    ]
+  },
+  "qualityAttestationFile": "ios-animation-visual-quality.json",
+  "manifestCheck": {
+    "ok": true,
+    "rendererAllowed": true,
+    "rendererMatchesManifest": true,
+    "missingReviews": [],
+    "missingRequiredFiles": [],
+    "missingQualityChecks": [],
+    "missingDefectFlags": [],
+    "missingCaptureMetadata": [],
+    "renderQualityErrors": [],
+    "errors": []
+  },
+  "xcodeProbe": {
+    "ok": false,
+    "skipped": true,
+    "developerDir": null,
+    "version": null,
+    "project": {
+      "ok": false,
+      "schemes": [],
+      "targets": []
+    },
+    "simulators": [],
+    "errors": [
+      "Xcode probe skipped; animation review pack is not launch evidence"
+    ]
+  },
+  "operatorChecklistResult": {
+    "file": "docs/prelaunch/ios-animation-operator-checklist-2026-06-13.md",
+    "written": false,
+    "preserved": true
+  },
+  "templates": [
+    {
+      "file": "docs/prelaunch/ios-animation-review-2026-06-13/ios-animation-review-guide.md",
+      "written": false,
+      "preserved": true
+    },
+    {
+      "file": "docs/prelaunch/ios-animation-review-2026-06-13/ios-animation-visual-quality.json",
+      "written": false,
+      "preserved": true
+    },
+    {
+      "file": "docs/prelaunch/ios-animation-recording-2026-06-13.sh",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-animation-bind-quality-2026-06-13.mjs",
+      "written": true,
+      "preserved": false
+    }
+  ],
+  "nextCommands": [
+    "bash docs/prelaunch/ios-animation-recording-2026-06-13.sh",
+    "node docs/prelaunch/ios-animation-bind-quality-2026-06-13.mjs",
+    "npm run ios:animation-evidence -- --operator \"Codex\" --device \"iPhone 15 Pro / Xcode native simulator\" --renderer \"SwiftUI Canvas\" --review-dir docs/prelaunch/ios-animation-review-2026-06-13 --operator-checklist docs/prelaunch/ios-animation-operator-checklist-2026-06-13.md --report docs/prelaunch/ios-animation-evidence-2026-06-13.json --json",
+    "npm run ios:gate -- --json"
+  ],
+  "errors": [
+    "Xcode probe skipped; animation review pack is not launch evidence"
+  ]
+}

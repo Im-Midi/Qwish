@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "createdAt": "2026-06-04T14:09:17.595Z",
+  "checklist": {
+    "items": [
+      13
+    ],
+    "satisfiedByThisEvidence": true
+  },
+  "operator": "Codex",
+  "url": "http://127.0.0.1:52915",
+  "browser": "Google Chrome CDP automated prelaunch smoke / MacBook Air",
+  "requiredPages": [
+    "home",
+    "battle",
+    "warehouse",
+    "pokedex",
+    "training"
+  ],
+  "pages": {
+    "home": {
+      "key": "home",
+      "label": "首页",
+      "ok": true,
+      "status": "pass",
+      "evidence": "Automated Chrome CDP smoke opened home view; consoleErrors=0 runtimeExceptions=0 failedRequests=0 in docs/prelaunch/browser-smoke-2026-06-04.json",
+      "error": null
+    },
+    "battle": {
+      "key": "battle",
+      "label": "战斗",
+      "ok": true,
+      "status": "pass",
+      "evidence": "Automated Chrome CDP smoke exercised wild encounter and battle API; battle.turns=12; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+      "error": null
+    },
+    "warehouse": {
+      "key": "warehouse",
+      "label": "仓库",
+      "ok": true,
+      "status": "pass",
+      "evidence": "Automated Chrome CDP smoke opened warehouse view; selector #warehouseView visible; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+      "error": null
+    },
+    "pokedex": {
+      "key": "pokedex",
+      "label": "图鉴",
+      "ok": true,
+      "status": "pass",
+      "evidence": "Automated Chrome CDP smoke opened pokedex view; selector #pokedexView visible; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+      "error": null
+    },
+    "training": {
+      "key": "training",
+      "label": "训练",
+      "ok": true,
+      "status": "pass",
+      "evidence": "Automated Chrome CDP smoke opened training view; selector #trainingView visible; consoleErrors=0 runtimeExceptions=0 failedRequests=0",
+      "error": null
+    }
+  },
+  "notes": "This evidence is derived from the recorded automated Chrome CDP smoke report, not a human manual F12 pass. It satisfies console health for launch gate while manual Happy Path and browser matrix remain separate blockers.",
+  "errors": []
+}

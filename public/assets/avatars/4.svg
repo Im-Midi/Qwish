@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- 4: 中学女生 蓝校服、长发、平静 -->
+  <rect width="64" height="64" fill="#f5fff8"/>
+  <!-- 长发 -->
+  <rect x="14" y="22" width="8" height="22" fill="#3a2818"/>
+  <rect x="42" y="22" width="8" height="22" fill="#3a2818"/>
+  <rect x="18" y="10" width="28" height="4" fill="#3a2818"/>
+  <rect x="16" y="14" width="32" height="10" fill="#3a2818"/>
+  <!-- 刘海 -->
+  <rect x="18" y="22" width="6" height="6" fill="#3a2818"/>
+  <rect x="40" y="22" width="6" height="6" fill="#3a2818"/>
+  <!-- 脸 -->
+  <rect x="22" y="22" width="20" height="18" fill="#fde7c8"/>
+  <rect x="24" y="22" width="16" height="6" fill="#fde7c8"/>
+  <!-- 眼 平静 -->
+  <rect x="24" y="28" width="4" height="4" fill="#222"/>
+  <rect x="36" y="28" width="4" height="4" fill="#222"/>
+  <!-- 嘴 -->
+  <rect x="28" y="36" width="8" height="2" fill="#a04040"/>
+  <!-- 脖子 -->
+  <rect x="28" y="40" width="8" height="4" fill="#fde7c8"/>
+  <!-- 蓝校服 -->
+  <rect x="16" y="44" width="32" height="20" fill="#3a5a8a"/>
+  <rect x="12" y="44" width="4" height="10" fill="#3a5a8a"/>
+  <rect x="48" y="44" width="4" height="10" fill="#3a5a8a"/>
+  <!-- 校服领 -->
+  <rect x="24" y="44" width="16" height="3" fill="#ffffff"/>
+  <rect x="28" y="44" width="8" height="6" fill="#ff5566"/>
+  <rect x="30" y="46" width="4" height="2" fill="#ffffff"/>
+</svg>

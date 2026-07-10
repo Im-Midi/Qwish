@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "createdAt": "2026-06-04T11:33:21.539Z",
+  "baseUrl": "http://127.0.0.1:52915",
+  "browserPath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "account": {
+    "ok": true,
+    "phone": "13972797370",
+    "username": "smoke_72797370",
+    "userId": 1,
+    "petCount": 1,
+    "bagCount": 10,
+    "starter": {
+      "id": 322,
+      "name": "蓝孔虫崽"
+    }
+  },
+  "home": {
+    "ok": true,
+    "viewText": "WELCOME ABOARD\n欢迎来到校园宠物-Qwish，smoke_72797370！\n新手召唤胶囊 已完成 ✓\n到 学习训练 完成今日 10 题，让伙伴升级。\n累计正确 8 题，解锁每日奖励（经验糖 + 超级捕捉卡）。\n去精灵仓库\nT",
+    "userbox": "休闲版 · casual\n当前用户：\nsmoke_72797370\n\n角色：student\n校园：未加入\n年龄/年级：9 岁 / 三年级\n答题：0/0\n会员：\n免费\n我的 ID：\n1\n复制\n用于老师邀请你加入班级\n👑\n会员中心\n退出"
+  },
+  "views": [
+    {
+      "view": "home",
+      "selector": "#homeView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "WELCOME ABOARD\n欢迎来到校园宠物-Qwish，smoke_72797370！\n新手召唤胶囊 已完成 ✓\n到 学习训练 完成今日 10 题，让伙伴升级。\n累计正确 8 题，解锁每日奖励（经验糖 + 超级捕捉卡）。\n去精灵仓库\nTODAY ADVENTURE\nsmoke_72797370，今天和伙伴上岛\n\n今日目标：prelaunch browse"
+    },
+    {
+      "view": "warehouse",
+      "selector": "#warehouseView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "精灵仓库\n\n点击左侧/下方任意精灵，右侧像图鉴一样更新详情；不会弹出遮挡全屏的大窗口，适合以后展示很多只精灵。\n\n⭐ 一键合并升星\n\n一键合并升星：自动把仓库里【相同名称、相同星级】的伙伴两两合成升星（0★+0★→1★，依次到 5★+5★→6★）。只有完全相同的精灵能合成；出战中的伙伴不会被当作材料消耗。升星后该伙伴六维属性提升，但等级回到 1 级。\n\n生肖"
+    },
+    {
+      "view": "bag",
+      "selector": "#bagView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "背包\n\n卡牌用于捕捉；经验糖果可喂给当前伙伴；进化道具会在进化条件满足时自动消耗。\n\n改名卡\nspecial × 1\n\n消耗 1 张可修改一次用户名。在星辉商城以 ¥10 购买，新注册用户赠送 1 张。\n\n用途：修改用户名（消耗 1 张）\n\n使用（改名）\n迅捷莓果\nin-a-pinch × 3\n\nHeld: Consumed at 1/4 max HP wh"
+    },
+    {
+      "view": "wild",
+      "selector": "#wildView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "星辉野外保护区\n图鉴\n晨露草坡\nGrass / Normal / Bug\n月潮浅滩\nWater / Ice / Flying\n晶岩洞口\nRock / Ground / Fire\n古星遗迹\nPsychic / Ghost / Dragon\n新手草丛\n微光花田\n月潮浅滩\n晶岩矿脉\n古星石台\n连续捕捉\n0\n最佳纪录\n0\n蓝孔虫崽\nHP 100/100\n初心草地 ·"
+    },
+    {
+      "view": "pokedex",
+      "selector": "#pokedexView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "捕捉图鉴\n\n只展示已遇见精灵；遭遇即 seen，捕获成功才 caught。\n\nSeen 0\nCaught 0\nTotal 438\n🔍\n图鉴等着你来填满 — 去野外探索吧！\n每捕捉一只精灵都会在这里留下条目。\n前往野外"
+    },
+    {
+      "view": "training",
+      "selector": "#trainingView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "LEARNING MAP\n学习地图\n\n把训练、每日任务、错题和副本压到同一张地图：先看今日训练，再冲下一节点。\n\n0今日训练\n0今日答对\n0%总正确率\n今日训练\n开始 数学 D2 的 5 题训练\n下一节点\n数感热身：加减法\n错题复习\n重练薄弱点\n副本入口\n主题连战\n1\n数感热身：加减法\n可挑战\n2\n英语词汇：颜色与校园\n待解锁\n3\n语文基础：拼音与量词\n待解"
+    },
+    {
+      "view": "daily",
+      "selector": "#dailyView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "每日任务\n\n今日目标：完成 10 题，答对 8 题。\n\n0/10\n\n已答题\n\n0/8\n\n已答对\n\n进行中\n\n奖励：经验糖果M + 超级捕捉卡\n\n领取今日奖励"
+    },
+    {
+      "view": "dungeon",
+      "selector": "#dungeonView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "学习副本\n\n选择主题副本开始一组训练题。副本会绑定科目、难度、题数和通关奖励；文字区域都使用自适应布局，避免遮挡。\n\n出战宠物\n蓝孔虫崽 Lv.1\n语文书院\n\n练习拼音、近义词和基础语文知识。\n\n语文 · D2 · 5 题\n\n通关奖励：经验糖果S\n进入副本\n数学森林\n\n练习计算、应用题和面积，通关后获得经验糖果。\n\n数学 · D3 · 6 题\n\n通关奖励：经"
+    },
+    {
+      "view": "shop",
+      "selector": "#shopView",
+      "ok": true,
+      "visible": true,
+      "sampleText": "✨ 星辉商城\n\n选择要前往的区域\n\n🛡️\n装备商城\n5 套装备从低到高 · 套装羁绊 · 功能道具\n🎴\n抽卡\n消耗金币召唤精灵 · 单抽 / 十连 · 越稀有越炫"
+    }
+  ],
+  "battle": {
+    "ok": true,
+    "encounter": {
+      "id": 325,
+      "level": 8
+    },
+    "battle": {
+      "won": false,
+      "turns": 12,
+      "canCatch": false
+    }
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "runtimeExceptions": [],
+  "failedRequests": [],
+  "notes": [
+    "This smoke is automated evidence for core rendering and console health.",
+    "It does not replace manual animation/reward/browser-matrix sign-off in docs/E2E_TEST_PLAN.md."
+  ]
+}

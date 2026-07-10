@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "checkedAt": "2026-06-04T13:53:50.141Z",
+  "operator": "Codex",
+  "notes": "Local prelaunch production profile stored outside repo at /Users/ng/.pet-paradise-production.env; secrets are not committed.",
+  "environment": {
+    "nodeEnv": "production",
+    "dataStore": "json"
+  },
+  "redacted": {
+    "sessionSecret": {
+      "present": true,
+      "lengthAtLeast32": true,
+      "placeholder": false,
+      "strong": true
+    },
+    "adminPassword": {
+      "present": true,
+      "lengthAtLeast12": true,
+      "hasUpper": true,
+      "hasLower": true,
+      "hasDigit": true,
+      "hasSymbol": true,
+      "strong": true
+    },
+    "dangerousFlags": [
+      {
+        "key": "PET_PARADISE_ALLOW_FIRST_ADMIN",
+        "enabled": false
+      },
+      {
+        "key": "PET_PARADISE_DISABLE_RATELIMIT",
+        "enabled": false
+      },
+      {
+        "key": "PET_PARADISE_DISABLE_CSRF",
+        "enabled": false
+      },
+      {
+        "key": "PET_PARADISE_DISABLE_MODE_GATING",
+        "enabled": false
+      },
+      {
+        "key": "PET_PARADISE_DISABLE_STORE_LOCK",
+        "enabled": false
+      },
+      {
+        "key": "PAYMENT_STUB_AUTO_PAID",
+        "enabled": false
+      },
+      {
+        "key": "KNOWLEDGE_LADDER_FORCE_OPEN",
+        "enabled": false
+      }
+    ],
+    "mysql": {
+      "enabled": false,
+      "requiredPresent": [
+        {
+          "key": "MYSQL_HOST",
+          "present": true
+        },
+        {
+          "key": "MYSQL_USER",
+          "present": true
+        },
+        {
+          "key": "MYSQL_PASSWORD",
+          "present": true
+        },
+        {
+          "key": "MYSQL_DATABASE",
+          "present": true
+        }
+      ],
+      "passwordUsesDevDefault": false
+    }
+  },
+  "warnings": [],
+  "errors": [],
+  "checklist": {
+    "items": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "satisfiedByThisEvidence": true
+  }
+}

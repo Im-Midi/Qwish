@@ -1,0 +1,11 @@
+[
+  {
+    "id": "default-knowledge-ladder-all-all",
+    "scenario": "knowledge-ladder",
+    "subject": null,
+    "ageBucket": null,
+    "description": "知识天梯默认 prompt（所有学科 + 全年龄段兜底）。admin 可按 (subject, ageBucket) 派生更细的版本。",
+    "systemPart": "",
+    "template": "用户档案：年龄 {{age}} 岁 / {{gradeLabel}} / 学段：{{stage}}。\n请按这个**真实学段**出 1 道 {{subject}} 学科的四选一题，难度 {{difficulty}}/5（1 最易 5 最难）。\n**关键约束**：\n- 题目深度必须真正匹配 {{age}} 岁 {{gradeLabel}} 的认知和课程范围\n- 不要降级到小学也不要拔高到研究生\n- {{ageHint}}\n- **knowledgePoint 必填**：按 \"subject.chapter.point\" 格式细分，便于以后按知识点检索\n{{avoidBlock}}\n返回示例（严格按此格式）：\n{\"question\":\"题面...\",\"choices\":[\"选项1\",\"选项2\",\"选项3\",\"选项4\"],\"answer\":\"A\",\"explanation\":\"解析...\",\"knowledgePoint\":\"{{subject}}.uncategorized\",\"difficulty\":{{difficulty}}}\n\n现在请按 {{age}} 岁 {{gradeLabel}} {{subject}} 出题{{avoidReminder}}："
+  }
+]

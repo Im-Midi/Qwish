@@ -1,0 +1,90 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "kind": "ios-animation-visual-quality",
+  "reviewer": "NG",
+  "reviewedAt": null,
+  "instructions": [
+    "Fill this file only after a real native iOS run.",
+    "Set ok=true only after every check is true, every defect is false, and required screenshots/review files exist.",
+    "This template is intentionally fail-closed and does not satisfy ios:gate."
+  ],
+  "device": "Pending Xcode 26 iPhone and iPad simulators",
+  "renderer": "SwiftUI Canvas",
+  "requiredCaptureMetadata": [
+    "nativeRunSessionId",
+    "device",
+    "renderer",
+    "reviewDir",
+    "appBuild",
+    "appCommit",
+    "screenScale",
+    "captureSource",
+    "startedAt",
+    "completedAt",
+    "sameNativeRunConfirmed",
+    "reducedMotionFallbackReviewed"
+  ],
+  "capture": {
+    "nativeRunSessionId": "<stable id from this simulator/device recording run>",
+    "device": "Pending Xcode 26 iPhone and iPad simulators",
+    "renderer": "SwiftUI Canvas",
+    "reviewDir": "docs/prelaunch/ios-animation-review-2026-07-10",
+    "appBuild": "<bundle version/build>",
+    "appCommit": "<git commit hash of reviewed native build>",
+    "screenScale": null,
+    "captureSource": "Xcode native capture on Pending Xcode 26 iPhone and iPad simulators",
+    "startedAt": null,
+    "completedAt": null,
+    "sameNativeRunConfirmed": false,
+    "reducedMotionFallbackReviewed": false
+  },
+  "reviewedFiles": {
+    "movement": "ios-animation-movement",
+    "capture": "ios-animation-capture",
+    "battle": "ios-animation-battle",
+    "gacha": "ios-animation-gacha"
+  },
+  "fileReviews": {
+    "movement": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed media>",
+      "operatorNote": ""
+    },
+    "capture": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed media>",
+      "operatorNote": ""
+    },
+    "battle": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed media>",
+      "operatorNote": ""
+    },
+    "gacha": {
+      "reviewed": false,
+      "sha256": "<sha256 of the reviewed media>",
+      "operatorNote": ""
+    }
+  },
+  "checks": {
+    "nativeRendererConfirmed": false,
+    "zeroGifRuntimeConfirmed": false,
+    "spriteSheetTextureAtlasConfirmed": false,
+    "movementFrameClarityConfirmed": false,
+    "captureTimingReadable": false,
+    "battleLayeringReadable": false,
+    "gachaRevealReadable": false,
+    "controlsRemainVisible": false,
+    "reviewFilesMatchNativeRun": false
+  },
+  "defects": {
+    "blurOrOverscaledSprite": null,
+    "blackLineArtifacts": null,
+    "retainedGhosting": null,
+    "frameJitter": null,
+    "gifFallback": null,
+    "webPreviewArtifact": null
+  }
+}

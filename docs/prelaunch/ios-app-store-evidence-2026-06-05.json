@@ -1,0 +1,315 @@
+{
+  "ok": true,
+  "createdAt": "2026-06-05T15:52:30.715Z",
+  "checklist": {
+    "items": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "satisfiedByThisEvidence": true
+  },
+  "operator": "Codex",
+  "backendUrl": "http://127.0.0.1:5177",
+  "screenshotDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-06-05",
+  "operatorChecklist": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-operator-checklist-2026-06-05.md",
+  "generation": {
+    "requested": false,
+    "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "generated": [],
+    "error": null
+  },
+  "assets": {
+    "icon": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/public/assets/ios/app-icon-1024.svg",
+      "width": 1024,
+      "height": 1024,
+      "ok": true
+    },
+    "launchScreen": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/public/assets/ios/launch-screen.svg",
+      "width": 1170,
+      "height": 2532,
+      "ok": true
+    },
+    "screenshotTemplate": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/public/assets/ios/screenshot-templates.html",
+      "ok": true
+    },
+    "screenshots": [
+      {
+        "index": 1,
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-06-05/qwish-screenshot-1.png",
+        "present": true,
+        "bytes": 861303,
+        "validSignature": true,
+        "width": 1290,
+        "height": 2796,
+        "dimensionsOk": true,
+        "ok": true,
+        "error": null
+      },
+      {
+        "index": 2,
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-06-05/qwish-screenshot-2.png",
+        "present": true,
+        "bytes": 1406884,
+        "validSignature": true,
+        "width": 1290,
+        "height": 2796,
+        "dimensionsOk": true,
+        "ok": true,
+        "error": null
+      },
+      {
+        "index": 3,
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-06-05/qwish-screenshot-3.png",
+        "present": true,
+        "bytes": 718672,
+        "validSignature": true,
+        "width": 1290,
+        "height": 2796,
+        "dimensionsOk": true,
+        "ok": true,
+        "error": null
+      },
+      {
+        "index": 4,
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-06-05/qwish-screenshot-4.png",
+        "present": true,
+        "bytes": 1170160,
+        "validSignature": true,
+        "width": 1290,
+        "height": 2796,
+        "dimensionsOk": true,
+        "ok": true,
+        "error": null
+      },
+      {
+        "index": 5,
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-06-05/qwish-screenshot-5.png",
+        "present": true,
+        "bytes": 689179,
+        "validSignature": true,
+        "width": 1290,
+        "height": 2796,
+        "dimensionsOk": true,
+        "ok": true,
+        "error": null
+      }
+    ]
+  },
+  "compliance": {
+    "privacyPolicy": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/public/privacy.html",
+      "ok": true,
+      "hasPlaceholders": false
+    },
+    "terms": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/public/terms.html",
+      "ok": true,
+      "hasPlaceholders": false
+    },
+    "submission": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/IOS_APP_STORE_SUBMISSION.md",
+      "ok": true,
+      "hasPlaceholders": false
+    },
+    "privacyLabels": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/IOS_APP_PRIVACY_LABELS.json",
+      "present": true,
+      "ok": true,
+      "version": 1,
+      "appleSourceUrl": "https://developer.apple.com/app-store/app-privacy-details/",
+      "tracking": false,
+      "dataLinkedToUser": [
+        {
+          "key": "contactInfo",
+          "appleDataType": "Contact Info",
+          "collected": true,
+          "linkedToUser": true,
+          "tracking": false,
+          "purposes": [
+            "App Functionality",
+            "Customer Support"
+          ],
+          "examples": [
+            "phone number or email when provided for login",
+            "guardian contact information when provided"
+          ],
+          "sourceEvidence": [
+            "public/privacy.html",
+            "server/index.mjs",
+            "ios-native/Sources/QwishUI/QwishNativeScreens.swift"
+          ],
+          "operatorNote": "Used for account login, guardian flows, support, and account recovery."
+        },
+        {
+          "key": "identifiers",
+          "appleDataType": "Identifiers",
+          "collected": true,
+          "linkedToUser": true,
+          "tracking": false,
+          "purposes": [
+            "App Functionality",
+            "Fraud Prevention"
+          ],
+          "examples": [
+            "internal user ID",
+            "session identifier",
+            "Apple IAP transaction and order identifiers"
+          ],
+          "sourceEvidence": [
+            "server/routes/payment-callbacks.mjs",
+            "ios-native/Sources/QwishCore/QwishStoreKitService.swift"
+          ],
+          "operatorNote": "Used to authenticate users, preserve sessions, and verify Apple IAP orders."
+        },
+        {
+          "key": "purchases",
+          "appleDataType": "Purchases",
+          "collected": true,
+          "linkedToUser": true,
+          "tracking": false,
+          "purposes": [
+            "App Functionality",
+            "Fraud Prevention"
+          ],
+          "examples": [
+            "membership tier",
+            "coin pack",
+            "star shop set",
+            "rename card purchase status"
+          ],
+          "sourceEvidence": [
+            "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+            "server/routes/payment-callbacks.mjs"
+          ],
+          "operatorNote": "Used only for Apple IAP fulfillment, restore, refunds, and duplicate-delivery prevention."
+        },
+        {
+          "key": "userContent",
+          "appleDataType": "User Content",
+          "collected": true,
+          "linkedToUser": true,
+          "tracking": false,
+          "purposes": [
+            "App Functionality",
+            "Customer Support"
+          ],
+          "examples": [
+            "nickname",
+            "class and school profile fields",
+            "optional feedback",
+            "optional identity review material"
+          ],
+          "sourceEvidence": [
+            "public/privacy.html",
+            "server/routes/routes-feedback.mjs",
+            "ios-native/Sources/QwishUI/QwishNativeScreens.swift"
+          ],
+          "operatorNote": "Used for profile display, school/guardian flows, user feedback, and moderation review."
+        },
+        {
+          "key": "usageData",
+          "appleDataType": "Usage Data",
+          "collected": true,
+          "linkedToUser": true,
+          "tracking": false,
+          "purposes": [
+            "App Functionality",
+            "Analytics"
+          ],
+          "examples": [
+            "learning progress",
+            "answer attempts",
+            "game inventory",
+            "battle state",
+            "gacha state"
+          ],
+          "sourceEvidence": [
+            "server/index.mjs",
+            "ios-native/Sources/QwishCore/QwishGameService.swift"
+          ],
+          "operatorNote": "Used to run learning recommendations, gameplay progress, rewards, and account state."
+        },
+        {
+          "key": "diagnostics",
+          "appleDataType": "Diagnostics",
+          "collected": true,
+          "linkedToUser": true,
+          "tracking": false,
+          "purposes": [
+            "App Functionality",
+            "Analytics"
+          ],
+          "examples": [
+            "client errors",
+            "crash-like diagnostics",
+            "security audit logs"
+          ],
+          "sourceEvidence": [
+            "server/routes/routes-client-errors.mjs",
+            "docs/OPERATIONS_RUNBOOK.md"
+          ],
+          "operatorNote": "Used to debug app reliability, security events, and user-reported operational issues."
+        }
+      ],
+      "dataNotCollected": [
+        {
+          "key": "preciseLocation",
+          "appleDataType": "Location",
+          "collected": false,
+          "operatorNote": "No precise or approximate location feature is part of the launch app."
+        },
+        {
+          "key": "contacts",
+          "appleDataType": "Contacts",
+          "collected": false,
+          "operatorNote": "The launch app does not request address book access."
+        },
+        {
+          "key": "microphone",
+          "appleDataType": "Audio Data",
+          "collected": false,
+          "operatorNote": "The launch app does not record microphone audio."
+        },
+        {
+          "key": "paymentCardCredentials",
+          "appleDataType": "Financial Info",
+          "collected": false,
+          "operatorNote": "iOS payment credentials are processed by Apple; Qwish stores only order and transaction proof."
+        }
+      ],
+      "requiredLinkedKeys": [
+        "contactInfo",
+        "identifiers",
+        "purchases",
+        "userContent",
+        "usageData",
+        "diagnostics"
+      ],
+      "requiredNotCollectedKeys": [
+        "preciseLocation",
+        "contacts",
+        "microphone",
+        "paymentCardCredentials"
+      ],
+      "errors": [],
+      "lastReviewedAt": "2026-06-05"
+    },
+    "accountDeletion": true,
+    "minorProtection": true
+  },
+  "icon1024": true,
+  "launchScreen": true,
+  "screenshots": true,
+  "privacyLabels": true,
+  "reviewNotes": true,
+  "accountDeletion": true,
+  "minorProtection": true,
+  "errors": []
+}

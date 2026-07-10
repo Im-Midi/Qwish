@@ -1,0 +1,47 @@
+<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <!-- 风灵鸟 飞行/风 -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 -2; 0 2; 0 -2" dur="2.4s" repeatCount="indefinite"/>
+    <!-- 头冠羽 -->
+    <rect x="36" y="8" width="4" height="4" fill="#a0d0f0"/>
+    <rect x="40" y="4" width="4" height="8" fill="#ffffff"/>
+    <rect x="44" y="8" width="4" height="4" fill="#a0d0f0"/>
+    <!-- 头 -->
+    <rect x="28" y="16" width="4" height="4" fill="#608ab0"/>
+    <rect x="32" y="12" width="20" height="4" fill="#a0d0f0"/>
+    <rect x="32" y="16" width="20" height="8" fill="#ffffff"/>
+    <rect x="52" y="16" width="4" height="4" fill="#608ab0"/>
+    <!-- 眼 -->
+    <rect x="40" y="20" width="4" height="4" fill="#202020"/>
+    <rect x="48" y="20" width="4" height="4" fill="#202020"/>
+    <!-- 喙 -->
+    <rect x="52" y="20" width="8" height="4" fill="#f0d020"/>
+    <rect x="56" y="24" width="4" height="4" fill="#c09020"/>
+    <!-- 身体 -->
+    <rect x="28" y="24" width="4" height="16" fill="#608ab0"/>
+    <rect x="32" y="24" width="24" height="20" fill="#ffffff"/>
+    <rect x="56" y="24" width="4" height="16" fill="#608ab0"/>
+    <!-- 胸蓝 -->
+    <rect x="36" y="28" width="16" height="8" fill="#a0d0f0"/>
+    <!-- 翅膀展开 -->
+    <rect x="12" y="28" width="4" height="4" fill="#608ab0">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" dur="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="16" y="24" width="4" height="12" fill="#a0d0f0"/>
+    <rect x="20" y="24" width="8" height="16" fill="#ffffff"/>
+    <rect x="20" y="32" width="8" height="4" fill="#a0d0f0"/>
+    <rect x="60" y="28" width="4" height="4" fill="#608ab0"/>
+    <rect x="64" y="24" width="4" height="12" fill="#a0d0f0"/>
+    <rect x="68" y="24" width="8" height="16" fill="#ffffff"/>
+    <rect x="68" y="32" width="8" height="4" fill="#a0d0f0"/>
+    <rect x="76" y="28" width="4" height="4" fill="#608ab0">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" dur="0.8s" repeatCount="indefinite"/>
+    </rect>
+    <!-- 尾羽 -->
+    <rect x="32" y="44" width="24" height="4" fill="#a0d0f0"/>
+    <rect x="36" y="48" width="16" height="4" fill="#608ab0"/>
+    <!-- 脚 -->
+    <rect x="36" y="48" width="4" height="8" fill="#f0d020"/>
+    <rect x="48" y="48" width="4" height="8" fill="#f0d020"/>
+  </g>
+</svg>

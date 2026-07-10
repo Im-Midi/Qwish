@@ -1,0 +1,138 @@
+{
+  "ok": false,
+  "createdAt": "2026-06-04T16:01:17.183Z",
+  "checklist": {
+    "items": [
+      13,
+      14,
+      15,
+      16,
+      28
+    ],
+    "satisfiedByThisEvidence": false
+  },
+  "operator": "Codex",
+  "device": "MacBook SwiftUI StoreKit source smoke; sandbox/TestFlight purchase pending",
+  "backendUrl": "https://metal-ways-hunt.loca.lt/",
+  "storeKit2": true,
+  "sandboxPurchase": false,
+  "restorePurchase": false,
+  "backendVerified": false,
+  "productIds": [
+    "com.qwish.membership.v1",
+    "com.qwish.membership.v2",
+    "com.qwish.membership.v3",
+    "com.qwish.coin_pack.100",
+    "com.qwish.starshop.set.starter",
+    "com.qwish.item.rename_card"
+  ],
+  "missingProductIds": [],
+  "reviewed": {
+    "productFetch": false,
+    "membershipPurchase": false,
+    "coinPackPurchase": false,
+    "starShopPurchase": false,
+    "renameCardPurchase": false,
+    "restorePurchase": false,
+    "backendVerification": false
+  },
+  "reviewDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-04",
+  "reviewFiles": [
+    {
+      "review": "productFetch",
+      "file": null,
+      "present": false,
+      "parsedJson": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "review": "membershipPurchase",
+      "file": null,
+      "present": false,
+      "parsedJson": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "review": "coinPackPurchase",
+      "file": null,
+      "present": false,
+      "parsedJson": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "review": "starShopPurchase",
+      "file": null,
+      "present": false,
+      "parsedJson": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "review": "renameCardPurchase",
+      "file": null,
+      "present": false,
+      "parsedJson": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "review": "restorePurchase",
+      "file": null,
+      "present": false,
+      "parsedJson": false,
+      "ok": false,
+      "error": null
+    },
+    {
+      "review": "backendVerification",
+      "file": null,
+      "present": false,
+      "parsedJson": false,
+      "ok": false,
+      "error": null
+    }
+  ],
+  "source": {
+    "files": {
+      "storeKit": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishStoreKitService.swift",
+      "storeKitViewModel": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishStoreKitViewModel.swift",
+      "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCoreSmoke/main.swift",
+      "uiSmoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+      "backend": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/server/routes/payment-callbacks.mjs",
+      "readme": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/README.md",
+      "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift"
+    },
+    "storeKit2": true,
+    "appleIapOrderCreation": true,
+    "backendAppleIap": true,
+    "uiAppleOnly": true,
+    "nativeStoreKitUi": true,
+    "readmeDocumentsStoreKit": true,
+    "smokeCoversIap": true,
+    "productIds": [
+      "com.qwish.membership.v1",
+      "com.qwish.membership.v2",
+      "com.qwish.membership.v3",
+      "com.qwish.coin_pack.100",
+      "com.qwish.starshop.set.starter",
+      "com.qwish.item.rename_card"
+    ],
+    "missingProductIds": []
+  },
+  "smoke": {
+    "ok": true,
+    "skipped": false,
+    "stdoutTail": "QwishCoreSmoke passed\n",
+    "stderrTail": "Another instance of SwiftPM (PID: 58736) is already running using '/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/.build', waiting until that process has finished execution...[0/1] Planning build\nBuilding for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\nBuild of product 'QwishCoreSmoke' complete! (0.57s)\n",
+    "error": null
+  },
+  "errors": [
+    "missing StoreKit product fetch sandbox review file",
+    "missing sandbox purchase review files: membership, coin pack, star shop, rename card",
+    "missing restore purchase sandbox review file",
+    "missing backend Apple IAP verification review file"
+  ]
+}

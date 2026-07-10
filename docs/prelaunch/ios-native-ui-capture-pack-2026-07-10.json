@@ -1,0 +1,81 @@
+{
+  "ok": false,
+  "status": "blocked-before-native-ui-capture",
+  "createdAt": "2026-07-10T00:49:36.263Z",
+  "reportFile": "docs/prelaunch/ios-native-ui-capture-pack-2026-07-10.json",
+  "markdownFile": "docs/prelaunch/ios-native-ui-capture-pack-2026-07-10.md",
+  "captureShell": "docs/prelaunch/ios-native-ui-capture-2026-07-10.sh",
+  "readinessBindingHelper": "docs/prelaunch/ios-native-ui-bind-readiness-2026-07-10.mjs",
+  "operatorChecklist": "docs/prelaunch/ios-native-ui-operator-checklist-2026-07-10.md",
+  "captureDir": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10",
+  "launchReadinessFile": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-launch-readiness.json",
+  "sessionManifest": "docs/prelaunch/ios-native-ui-screenshots-2026-07-10/ios-native-ui-capture-session.json",
+  "notLaunchEvidence": true,
+  "replacesNativeUiEvidence": false,
+  "requiresFullXcode": true,
+  "requiresHumanNavigation": true,
+  "requiresHumanReview": true,
+  "supportsAutomatedScreenshots": true,
+  "autoCapture": false,
+  "captureDelaySeconds": 4,
+  "supportsCaptureTargetLaunch": true,
+  "requiresLaunchReadiness": true,
+  "readinessDraftWritten": false,
+  "readinessDraftPreserved": true,
+  "operatorChecklistWritten": false,
+  "operatorChecklistPreserved": true,
+  "forceReadiness": false,
+  "operator": "NG",
+  "device": "iPhone simulator pending Xcode 26",
+  "ipadDevice": "iPad simulator pending Xcode 26",
+  "backendUrl": "https://qwish.example.com",
+  "backendUrlOk": false,
+  "scheme": "Qwish",
+  "configuration": "Debug",
+  "dateLabel": "2026-07-10",
+  "requiredScreens": [
+    "login",
+    "home",
+    "warehouse",
+    "wild",
+    "gacha",
+    "gacha-single",
+    "gacha-ten",
+    "shop",
+    "shop-membership",
+    "shop-coins",
+    "shop-starshop",
+    "profile"
+  ],
+  "requiredIpadScreens": [
+    "home",
+    "gacha",
+    "shop"
+  ],
+  "requiredScreenshots": 15,
+  "xcodeProbe": {
+    "ok": false,
+    "skipped": true,
+    "developerDir": null,
+    "version": null,
+    "project": {
+      "ok": false,
+      "schemes": [],
+      "targets": []
+    },
+    "simulators": [],
+    "errors": [
+      "Xcode probe skipped; capture pack is not launch evidence"
+    ]
+  },
+  "nextCommands": [
+    "bash docs/prelaunch/ios-native-ui-capture-2026-07-10.sh",
+    "node docs/prelaunch/ios-native-ui-bind-readiness-2026-07-10.mjs",
+    "npm run ios:native-ui-evidence -- --operator \"NG\" --device \"iPhone simulator pending Xcode 26\" --base-url https://qwish.example.com --screenshots-dir docs/prelaunch/ios-native-ui-screenshots-2026-07-10 --operator-checklist docs/prelaunch/ios-native-ui-operator-checklist-2026-07-10.md --report docs/prelaunch/ios-native-ui-evidence-2026-07-10.json --json",
+    "npm run ios:gate -- --json"
+  ],
+  "errors": [
+    "backend URL must be a real HTTPS URL and must not be an example placeholder",
+    "Xcode probe skipped; capture pack is not launch evidence"
+  ]
+}

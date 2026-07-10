@@ -1,0 +1,243 @@
+{
+  "ok": false,
+  "status": "blocked",
+  "checkedAt": "2026-06-13T14:41:26.835Z",
+  "manualE2eEvidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-evidence-2026-06-13.json",
+  "url": "https://metal-ways-hunt.loca.lt",
+  "publicUrl": {
+    "hostname": "metal-ways-hunt.loca.lt",
+    "temporaryTunnel": true,
+    "privateOrLocal": false,
+    "classification": "temporary-tunnel",
+    "productionReady": false,
+    "error": "temporary tunnel URLs are rehearsal-only; rerun manual Happy Path on the final public production domain before launch"
+  },
+  "browser": "Chrome / MacBook Air",
+  "artifactDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13",
+  "requiredHappyPaths": 15,
+  "cases": {
+    "passedAssumedForDiagnostics": 15,
+    "failed": 0,
+    "missing": 0
+  },
+  "artifactManifest": {
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/E2E_ARTIFACT_MANIFEST.json",
+    "ok": true,
+    "requiredCases": 15,
+    "requiredExtensions": [
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".mp4",
+      ".mov"
+    ],
+    "errors": []
+  },
+  "artifactValidation": {
+    "ok": false,
+    "valid": 0,
+    "total": 15,
+    "missing": [
+      "E2E-PP-HP-01",
+      "E2E-PP-HP-02",
+      "E2E-PP-HP-03",
+      "E2E-PP-HP-04",
+      "E2E-PP-HP-05",
+      "E2E-PP-HP-06",
+      "E2E-PP-HP-07",
+      "E2E-PP-HP-08",
+      "E2E-PP-HP-09",
+      "E2E-PP-HP-10",
+      "E2E-PP-HP-11",
+      "E2E-PP-HP-12",
+      "E2E-PP-HP-13",
+      "E2E-PP-HP-14",
+      "E2E-PP-HP-15"
+    ],
+    "invalid": [],
+    "duplicateGroups": [],
+    "items": [
+      {
+        "id": "E2E-PP-HP-01",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-02",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-03",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-04",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-05",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-06",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-07",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-08",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-09",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-10",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-11",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-12",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-13",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-14",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-15",
+        "file": null,
+        "exists": false,
+        "valid": false,
+        "mediaType": "image",
+        "sha256": null,
+        "error": null
+      }
+    ]
+  },
+  "readiness": {
+    "ok": false,
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/manual-e2e-launch-readiness.json",
+    "present": true,
+    "errors": [
+      "launch readiness ok must be true",
+      "launch readiness reviewedAt must be an ISO timestamp",
+      "launch readiness manualRun metadata invalid: manualRun.manualRunSessionId must be a real stable id with at least 8 characters; manualRun.deviceProfile must identify the reviewed device or viewport; manualRun.appCommit must be a real git commit hash for the reviewed build; manualRun.accountPool must list the real QA accounts used in the run; manualRun.startedAt must be an ISO timestamp; manualRun.completedAt must be an ISO timestamp; manualRun.allCasesFromSameRunConfirmed must be true; manualRun.allArtifactsFromSameRunConfirmed must be true",
+      "launch readiness checks must be true: zodiacWildCaptureBlocked, wildCaptureUsesUnifiedRules, zeroGifRuntimeConfirmed, webpSheetCssStepsConfirmed, shopGachaMacBookAirFitConfirmed, gachaUiQualityReviewed, assetLinksRendered, animationVisualQualityReviewed, rewardQuotaMathReviewed",
+      "launch readiness defects must be false: brokenImages, oversizedShopOrGachaLayout, gachaUiConfusing, gifRuntimeDependency, zodiacWildCaptureAllowed, animationGhostingOrBlackLine, rewardOrQuotaMismatch",
+      "launch readiness caseReviews invalid: E2E-PP-HP-01 caseReview.passed must be true; E2E-PP-HP-01 caseReview.artifactReviewed must be true; E2E-PP-HP-01 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-01 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-02 caseReview.passed must be true; E2E-PP-HP-02 caseReview.artifactReviewed must be true; E2E-PP-HP-02 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-02 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-03 caseReview.passed must be true; E2E-PP-HP-03 caseReview.artifactReviewed must be true; E2E-PP-HP-03 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-03 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-04 caseReview.passed must be true; E2E-PP-HP-04 caseReview.artifactReviewed must be true; E2E-PP-HP-04 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-04 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-05 caseReview.passed must be true; E2E-PP-HP-05 caseReview.artifactReviewed must be true; E2E-PP-HP-05 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-05 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-06 caseReview.passed must be true; E2E-PP-HP-06 caseReview.artifactReviewed must be true; E2E-PP-HP-06 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-06 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-07 caseReview.passed must be true; E2E-PP-HP-07 caseReview.artifactReviewed must be true; E2E-PP-HP-07 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-07 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-08 caseReview.passed must be true; E2E-PP-HP-08 caseReview.artifactReviewed must be true; E2E-PP-HP-08 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-08 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-09 caseReview.passed must be true; E2E-PP-HP-09 caseReview.artifactReviewed must be true; E2E-PP-HP-09 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-09 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-10 caseReview.passed must be true; E2E-PP-HP-10 caseReview.artifactReviewed must be true; E2E-PP-HP-10 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-10 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-11 caseReview.passed must be true; E2E-PP-HP-11 caseReview.artifactReviewed must be true; E2E-PP-HP-11 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-11 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-12 caseReview.passed must be true; E2E-PP-HP-12 caseReview.artifactReviewed must be true; E2E-PP-HP-12 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-12 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-13 caseReview.passed must be true; E2E-PP-HP-13 caseReview.artifactReviewed must be true; E2E-PP-HP-13 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-13 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-14 caseReview.passed must be true; E2E-PP-HP-14 caseReview.artifactReviewed must be true; E2E-PP-HP-14 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-14 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-15 caseReview.passed must be true; E2E-PP-HP-15 caseReview.artifactReviewed must be true; E2E-PP-HP-15 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-15 artifact sha256 is unavailable for caseReview binding"
+    ]
+  },
+  "manualE2eEvidenceErrors": [
+    "temporary tunnel URLs are rehearsal-only; rerun manual Happy Path on the final public production domain before launch",
+    "missing Happy Path artifacts: E2E-PP-HP-01, E2E-PP-HP-02, E2E-PP-HP-03, E2E-PP-HP-04, E2E-PP-HP-05, E2E-PP-HP-06, E2E-PP-HP-07, E2E-PP-HP-08, E2E-PP-HP-09, E2E-PP-HP-10, E2E-PP-HP-11, E2E-PP-HP-12, E2E-PP-HP-13, E2E-PP-HP-14, E2E-PP-HP-15",
+    "launch readiness attestation failed: launch readiness ok must be true; launch readiness reviewedAt must be an ISO timestamp; launch readiness manualRun metadata invalid: manualRun.manualRunSessionId must be a real stable id with at least 8 characters; manualRun.deviceProfile must identify the reviewed device or viewport; manualRun.appCommit must be a real git commit hash for the reviewed build; manualRun.accountPool must list the real QA accounts used in the run; manualRun.startedAt must be an ISO timestamp; manualRun.completedAt must be an ISO timestamp; manualRun.allCasesFromSameRunConfirmed must be true; manualRun.allArtifactsFromSameRunConfirmed must be true; launch readiness checks must be true: zodiacWildCaptureBlocked, wildCaptureUsesUnifiedRules, zeroGifRuntimeConfirmed, webpSheetCssStepsConfirmed, shopGachaMacBookAirFitConfirmed, gachaUiQualityReviewed, assetLinksRendered, animationVisualQualityReviewed, rewardQuotaMathReviewed; launch readiness defects must be false: brokenImages, oversizedShopOrGachaLayout, gachaUiConfusing, gifRuntimeDependency, zodiacWildCaptureAllowed, animationGhostingOrBlackLine, rewardOrQuotaMismatch; launch readiness caseReviews invalid: E2E-PP-HP-01 caseReview.passed must be true; E2E-PP-HP-01 caseReview.artifactReviewed must be true; E2E-PP-HP-01 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-01 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-02 caseReview.passed must be true; E2E-PP-HP-02 caseReview.artifactReviewed must be true; E2E-PP-HP-02 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-02 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-03 caseReview.passed must be true; E2E-PP-HP-03 caseReview.artifactReviewed must be true; E2E-PP-HP-03 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-03 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-04 caseReview.passed must be true; E2E-PP-HP-04 caseReview.artifactReviewed must be true; E2E-PP-HP-04 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-04 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-05 caseReview.passed must be true; E2E-PP-HP-05 caseReview.artifactReviewed must be true; E2E-PP-HP-05 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-05 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-06 caseReview.passed must be true; E2E-PP-HP-06 caseReview.artifactReviewed must be true; E2E-PP-HP-06 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-06 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-07 caseReview.passed must be true; E2E-PP-HP-07 caseReview.artifactReviewed must be true; E2E-PP-HP-07 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-07 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-08 caseReview.passed must be true; E2E-PP-HP-08 caseReview.artifactReviewed must be true; E2E-PP-HP-08 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-08 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-09 caseReview.passed must be true; E2E-PP-HP-09 caseReview.artifactReviewed must be true; E2E-PP-HP-09 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-09 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-10 caseReview.passed must be true; E2E-PP-HP-10 caseReview.artifactReviewed must be true; E2E-PP-HP-10 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-10 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-11 caseReview.passed must be true; E2E-PP-HP-11 caseReview.artifactReviewed must be true; E2E-PP-HP-11 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-11 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-12 caseReview.passed must be true; E2E-PP-HP-12 caseReview.artifactReviewed must be true; E2E-PP-HP-12 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-12 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-13 caseReview.passed must be true; E2E-PP-HP-13 caseReview.artifactReviewed must be true; E2E-PP-HP-13 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-13 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-14 caseReview.passed must be true; E2E-PP-HP-14 caseReview.artifactReviewed must be true; E2E-PP-HP-14 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-14 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-15 caseReview.passed must be true; E2E-PP-HP-15 caseReview.artifactReviewed must be true; E2E-PP-HP-15 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-15 artifact sha256 is unavailable for caseReview binding"
+  ],
+  "sourceErrors": [
+    "temporary tunnel URLs are rehearsal-only; rerun manual Happy Path on the final public production domain before launch",
+    "missing Happy Path artifacts: E2E-PP-HP-01, E2E-PP-HP-02, E2E-PP-HP-03, E2E-PP-HP-04, E2E-PP-HP-05, E2E-PP-HP-06, E2E-PP-HP-07, E2E-PP-HP-08, E2E-PP-HP-09, E2E-PP-HP-10, E2E-PP-HP-11, E2E-PP-HP-12, E2E-PP-HP-13, E2E-PP-HP-14, E2E-PP-HP-15",
+    "launch readiness attestation failed: launch readiness ok must be true; launch readiness reviewedAt must be an ISO timestamp; launch readiness manualRun metadata invalid: manualRun.manualRunSessionId must be a real stable id with at least 8 characters; manualRun.deviceProfile must identify the reviewed device or viewport; manualRun.appCommit must be a real git commit hash for the reviewed build; manualRun.accountPool must list the real QA accounts used in the run; manualRun.startedAt must be an ISO timestamp; manualRun.completedAt must be an ISO timestamp; manualRun.allCasesFromSameRunConfirmed must be true; manualRun.allArtifactsFromSameRunConfirmed must be true; launch readiness checks must be true: zodiacWildCaptureBlocked, wildCaptureUsesUnifiedRules, zeroGifRuntimeConfirmed, webpSheetCssStepsConfirmed, shopGachaMacBookAirFitConfirmed, gachaUiQualityReviewed, assetLinksRendered, animationVisualQualityReviewed, rewardQuotaMathReviewed; launch readiness defects must be false: brokenImages, oversizedShopOrGachaLayout, gachaUiConfusing, gifRuntimeDependency, zodiacWildCaptureAllowed, animationGhostingOrBlackLine, rewardOrQuotaMismatch; launch readiness caseReviews invalid: E2E-PP-HP-01 caseReview.passed must be true; E2E-PP-HP-01 caseReview.artifactReviewed must be true; E2E-PP-HP-01 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-01 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-02 caseReview.passed must be true; E2E-PP-HP-02 caseReview.artifactReviewed must be true; E2E-PP-HP-02 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-02 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-03 caseReview.passed must be true; E2E-PP-HP-03 caseReview.artifactReviewed must be true; E2E-PP-HP-03 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-03 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-04 caseReview.passed must be true; E2E-PP-HP-04 caseReview.artifactReviewed must be true; E2E-PP-HP-04 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-04 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-05 caseReview.passed must be true; E2E-PP-HP-05 caseReview.artifactReviewed must be true; E2E-PP-HP-05 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-05 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-06 caseReview.passed must be true; E2E-PP-HP-06 caseReview.artifactReviewed must be true; E2E-PP-HP-06 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-06 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-07 caseReview.passed must be true; E2E-PP-HP-07 caseReview.artifactReviewed must be true; E2E-PP-HP-07 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-07 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-08 caseReview.passed must be true; E2E-PP-HP-08 caseReview.artifactReviewed must be true; E2E-PP-HP-08 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-08 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-09 caseReview.passed must be true; E2E-PP-HP-09 caseReview.artifactReviewed must be true; E2E-PP-HP-09 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-09 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-10 caseReview.passed must be true; E2E-PP-HP-10 caseReview.artifactReviewed must be true; E2E-PP-HP-10 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-10 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-11 caseReview.passed must be true; E2E-PP-HP-11 caseReview.artifactReviewed must be true; E2E-PP-HP-11 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-11 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-12 caseReview.passed must be true; E2E-PP-HP-12 caseReview.artifactReviewed must be true; E2E-PP-HP-12 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-12 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-13 caseReview.passed must be true; E2E-PP-HP-13 caseReview.artifactReviewed must be true; E2E-PP-HP-13 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-13 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-14 caseReview.passed must be true; E2E-PP-HP-14 caseReview.artifactReviewed must be true; E2E-PP-HP-14 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-14 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-15 caseReview.passed must be true; E2E-PP-HP-15 caseReview.artifactReviewed must be true; E2E-PP-HP-15 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-15 artifact sha256 is unavailable for caseReview binding"
+  ],
+  "recommendations": [
+    "Rerun the manual Happy Path on the final public HTTPS production domain; temporary tunnels and private/local URLs remain rehearsal-only.",
+    "Create one valid formal PNG/JPEG/MP4/MOV artifact for each of the 15 Happy Path cases in the manual-e2e-artifacts directory, with no duplicate file content.",
+    "Fill manual-e2e-launch-readiness.json after the human run, including manualRun metadata, readiness checks, defect flags, and artifact-bound caseReviews.",
+    "Latest manual E2E evidence errors: temporary tunnel URLs are rehearsal-only; rerun manual Happy Path on the final public production domain before launch; missing Happy Path artifacts: E2E-PP-HP-01, E2E-PP-HP-02, E2E-PP-HP-03, E2E-PP-HP-04, E2E-PP-HP-05, E2E-PP-HP-06, E2E-PP-HP-07, E2E-PP-HP-08, E2E-PP-HP-09, E2E-PP-HP-10, E2E-PP-HP-11, E2E-PP-HP-12, E2E-PP-HP-13, E2E-PP-HP-14, E2E-PP-HP-15; launch readiness attestation failed: launch readiness ok must be true; launch readiness reviewedAt must be an ISO timestamp; launch readiness manualRun metadata invalid: manualRun.manualRunSessionId must be a real stable id with at least 8 characters; manualRun.deviceProfile must identify the reviewed device or viewport; manualRun.appCommit must be a real git commit hash for the reviewed build; manualRun.accountPool must list the real QA accounts used in the run; manualRun.startedAt must be an ISO timestamp; manualRun.completedAt must be an ISO timestamp; manualRun.allCasesFromSameRunConfirmed must be true; manualRun.allArtifactsFromSameRunConfirmed must be true; launch readiness checks must be true: zodiacWildCaptureBlocked, wildCaptureUsesUnifiedRules, zeroGifRuntimeConfirmed, webpSheetCssStepsConfirmed, shopGachaMacBookAirFitConfirmed, gachaUiQualityReviewed, assetLinksRendered, animationVisualQualityReviewed, rewardQuotaMathReviewed; launch readiness defects must be false: brokenImages, oversizedShopOrGachaLayout, gachaUiConfusing, gifRuntimeDependency, zodiacWildCaptureAllowed, animationGhostingOrBlackLine, rewardOrQuotaMismatch; launch readiness caseReviews invalid: E2E-PP-HP-01 caseReview.passed must be true; E2E-PP-HP-01 caseReview.artifactReviewed must be true; E2E-PP-HP-01 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-01 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-02 caseReview.passed must be true; E2E-PP-HP-02 caseReview.artifactReviewed must be true; E2E-PP-HP-02 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-02 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-03 caseReview.passed must be true; E2E-PP-HP-03 caseReview.artifactReviewed must be true; E2E-PP-HP-03 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-03 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-04 caseReview.passed must be true; E2E-PP-HP-04 caseReview.artifactReviewed must be true; E2E-PP-HP-04 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-04 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-05 caseReview.passed must be true; E2E-PP-HP-05 caseReview.artifactReviewed must be true; E2E-PP-HP-05 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-05 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-06 caseReview.passed must be true; E2E-PP-HP-06 caseReview.artifactReviewed must be true; E2E-PP-HP-06 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-06 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-07 caseReview.passed must be true; E2E-PP-HP-07 caseReview.artifactReviewed must be true; E2E-PP-HP-07 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-07 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-08 caseReview.passed must be true; E2E-PP-HP-08 caseReview.artifactReviewed must be true; E2E-PP-HP-08 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-08 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-09 caseReview.passed must be true; E2E-PP-HP-09 caseReview.artifactReviewed must be true; E2E-PP-HP-09 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-09 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-10 caseReview.passed must be true; E2E-PP-HP-10 caseReview.artifactReviewed must be true; E2E-PP-HP-10 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-10 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-11 caseReview.passed must be true; E2E-PP-HP-11 caseReview.artifactReviewed must be true; E2E-PP-HP-11 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-11 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-12 caseReview.passed must be true; E2E-PP-HP-12 caseReview.artifactReviewed must be true; E2E-PP-HP-12 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-12 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-13 caseReview.passed must be true; E2E-PP-HP-13 caseReview.artifactReviewed must be true; E2E-PP-HP-13 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-13 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-14 caseReview.passed must be true; E2E-PP-HP-14 caseReview.artifactReviewed must be true; E2E-PP-HP-14 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-14 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-15 caseReview.passed must be true; E2E-PP-HP-15 caseReview.artifactReviewed must be true; E2E-PP-HP-15 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-15 artifact sha256 is unavailable for caseReview binding",
+    "After the final-domain human run, formal artifacts, and readiness attestation are saved, rerun prelaunch:manual-e2e-evidence and then launch:gate."
+  ],
+  "nextCommand": [
+    "npm run prelaunch:manual-e2e-evidence -- \\",
+    "  --operator \"NG\" \\",
+    "  --url https://metal-ways-hunt.loca.lt \\",
+    "  --browser \"Chrome / MacBook Air\" \\",
+    "  --all-pass \\",
+    "  --animation-reviewed \\",
+    "  --rewards-reviewed \\",
+    "  --feel-reviewed \\",
+    "  --artifact-dir docs/prelaunch/manual-e2e-artifacts-2026-06-13 \\",
+    "  --require-artifacts \\",
+    "  --operator-checklist docs/prelaunch/manual-e2e-operator-checklist-YYYY-MM-DD.md \\",
+    "  --notes \"final-domain human run; artifacts and launch readiness attached\" \\",
+    "  --report docs/prelaunch/manual-e2e-evidence-YYYY-MM-DD.json \\",
+    "  --json"
+  ]
+}

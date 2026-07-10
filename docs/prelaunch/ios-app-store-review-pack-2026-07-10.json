@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "status": "app-store-review-pack-ready",
+  "createdAt": "2026-07-10T00:49:23.556Z",
+  "notLaunchEvidence": true,
+  "replacesAppStoreEvidence": false,
+  "failClosed": true,
+  "force": false,
+  "operator": "NG",
+  "backendUrl": "https://qwish.example.com",
+  "testAccountProvided": true,
+  "iapNotesProvided": true,
+  "dateLabel": "2026-07-10",
+  "outputDir": "docs/prelaunch",
+  "screenshotDir": "docs/prelaunch/ios-app-store-screenshots-2026-07-10",
+  "reviewDir": "docs/prelaunch/ios-app-store-review-2026-07-10",
+  "operatorChecklist": "docs/prelaunch/ios-app-store-operator-checklist-2026-07-10.md",
+  "submissionReadiness": "docs/prelaunch/ios-app-store-review-2026-07-10/ios-app-store-submission-readiness.json",
+  "submissionSession": "docs/prelaunch/ios-app-store-review-2026-07-10/ios-app-store-submission-session.json",
+  "screenshotHelper": "docs/prelaunch/ios-app-store-screenshot-capture-2026-07-10.sh",
+  "bindReadinessHelper": "docs/prelaunch/ios-app-store-bind-readiness-2026-07-10.mjs",
+  "markdownFile": "docs/prelaunch/ios-app-store-review-pack-2026-07-10.md",
+  "jsonReport": "docs/prelaunch/ios-app-store-review-pack-2026-07-10.json",
+  "writeResults": [
+    {
+      "file": "docs/prelaunch/ios-app-store-review-2026-07-10/ios-app-store-submission-readiness.json",
+      "written": false,
+      "preserved": true
+    },
+    {
+      "file": "docs/prelaunch/ios-app-store-screenshot-capture-2026-07-10.sh",
+      "written": true,
+      "preserved": false,
+      "generated": true
+    },
+    {
+      "file": "docs/prelaunch/ios-app-store-bind-readiness-2026-07-10.mjs",
+      "written": true,
+      "preserved": false,
+      "generated": true
+    },
+    {
+      "file": "docs/prelaunch/ios-app-store-review-pack-2026-07-10.md",
+      "written": true,
+      "preserved": false,
+      "generated": true
+    }
+  ],
+  "requiredScreenshots": {
+    "iphone": [
+      "qwish-screenshot-1.png",
+      "qwish-screenshot-2.png",
+      "qwish-screenshot-3.png",
+      "qwish-screenshot-4.png",
+      "qwish-screenshot-5.png"
+    ],
+    "ipad": [
+      "qwish-ipad-screenshot-1.png",
+      "qwish-ipad-screenshot-2.png",
+      "qwish-ipad-screenshot-3.png",
+      "qwish-ipad-screenshot-4.png",
+      "qwish-ipad-screenshot-5.png"
+    ]
+  },
+  "nextCommands": [
+    "bash docs/prelaunch/ios-app-store-screenshot-capture-2026-07-10.sh",
+    "node docs/prelaunch/ios-app-store-bind-readiness-2026-07-10.mjs",
+    "npm run ios:app-store-evidence -- --operator \"NG\" --backend-url \"https://qwish.example.com\" --test-account \"Pending App Store Connect reviewer account\" --iap-notes \"Pending Apple sandbox and TestFlight verification\" --submission-readiness docs/prelaunch/ios-app-store-review-2026-07-10/ios-app-store-submission-readiness.json --screenshot-dir docs/prelaunch/ios-app-store-screenshots-2026-07-10 --operator-checklist docs/prelaunch/ios-app-store-operator-checklist-2026-07-10.md --report docs/prelaunch/ios-app-store-evidence-2026-07-10.json --json"
+  ]
+}

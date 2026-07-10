@@ -1,0 +1,151 @@
+{
+  "ok": false,
+  "status": "blocked-before-storekit-sandbox-review",
+  "createdAt": "2026-07-10T00:49:27.887Z",
+  "reportFile": "docs/prelaunch/ios-storekit-review-pack-2026-07-10.json",
+  "markdownFile": "docs/prelaunch/ios-storekit-review-pack-2026-07-10.md",
+  "operatorChecklist": "docs/prelaunch/ios-storekit-operator-checklist-2026-07-10.md",
+  "operatorChecklistWritten": false,
+  "operatorChecklistPreserved": true,
+  "operatorChecklistOutput": {
+    "file": "docs/prelaunch/ios-storekit-operator-checklist-2026-07-10.md",
+    "written": false,
+    "preserved": true
+  },
+  "captureShell": "docs/prelaunch/ios-storekit-sandbox-capture-2026-07-10.sh",
+  "readinessBindingHelper": "docs/prelaunch/ios-storekit-bind-readiness-2026-07-10.mjs",
+  "sessionManifest": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-run-session.json",
+  "reviewDir": "docs/prelaunch/ios-storekit-review-2026-07-10",
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "requiresSandboxTransactions": true,
+  "requiresBackendVerification": true,
+  "operator": "NG",
+  "device": "Pending Xcode 26 iPhone simulator",
+  "backendUrl": "https://qwish.example.com",
+  "backendUrlOk": false,
+  "dateLabel": "2026-07-10",
+  "productCatalog": "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+  "localStoreKit": "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+  "xcodeStoreKit": "ios-native/StoreKit/QwishLaunch.storekit",
+  "storeKitConfigurationAudit": {
+    "ok": true,
+    "catalogProductIds": [
+      "com.qwish.coin_pack.100",
+      "com.qwish.item.rename_card",
+      "com.qwish.membership.v1",
+      "com.qwish.membership.v2",
+      "com.qwish.membership.v3",
+      "com.qwish.starshop.set.common"
+    ],
+    "localProductIds": [
+      "com.qwish.coin_pack.100",
+      "com.qwish.item.rename_card",
+      "com.qwish.membership.v1",
+      "com.qwish.membership.v2",
+      "com.qwish.membership.v3",
+      "com.qwish.starshop.set.common"
+    ],
+    "xcodeProductIds": [
+      "com.qwish.coin_pack.100",
+      "com.qwish.item.rename_card",
+      "com.qwish.membership.v1",
+      "com.qwish.membership.v2",
+      "com.qwish.membership.v3",
+      "com.qwish.starshop.set.common"
+    ],
+    "missingLocalProductIds": [],
+    "extraLocalProductIds": [],
+    "missingXcodeProductIds": [],
+    "extraXcodeProductIds": [],
+    "mismatchedLocalProducts": [],
+    "mismatchedXcodeProducts": [],
+    "localBundleIdentifier": "com.qwish.petparadise",
+    "backendVerificationEndpoint": "/api/payment/callback/apple-iap",
+    "xcodeIdentifier": "QWISHLAUNCH20260605",
+    "xcodeStoreKitVersion": {
+      "major": 4,
+      "minor": 0
+    },
+    "errors": []
+  },
+  "productIds": [
+    "com.qwish.membership.v1",
+    "com.qwish.membership.v2",
+    "com.qwish.membership.v3",
+    "com.qwish.coin_pack.100",
+    "com.qwish.starshop.set.common",
+    "com.qwish.item.rename_card"
+  ],
+  "missingLocalProductIds": [],
+  "templates": [
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-product-fetch.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-membership-purchase.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-coin-pack-purchase.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-starshop-purchase.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-rename-card-purchase.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-restore-purchase.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-backend-verification.json",
+      "written": true,
+      "preserved": false
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-review-2026-07-10/ios-storekit-launch-readiness.json",
+      "written": false,
+      "preserved": true
+    }
+  ],
+  "outputs": [
+    {
+      "file": "docs/prelaunch/ios-storekit-operator-checklist-2026-07-10.md",
+      "written": false,
+      "preserved": true
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-sandbox-capture-2026-07-10.sh",
+      "written": true,
+      "preserved": false,
+      "generated": true
+    },
+    {
+      "file": "docs/prelaunch/ios-storekit-bind-readiness-2026-07-10.mjs",
+      "written": true,
+      "preserved": false,
+      "generated": true
+    }
+  ],
+  "nextCommands": [
+    "bash docs/prelaunch/ios-storekit-sandbox-capture-2026-07-10.sh",
+    "node docs/prelaunch/ios-storekit-bind-readiness-2026-07-10.mjs",
+    "npm run ios:storekit-evidence -- --operator \"NG\" --device \"Pending Xcode 26 iPhone simulator\" --backend-url https://qwish.example.com --review-dir docs/prelaunch/ios-storekit-review-2026-07-10 --operator-checklist docs/prelaunch/ios-storekit-operator-checklist-2026-07-10.md --report docs/prelaunch/ios-storekit-evidence-2026-07-10.json --json",
+    "npm run ios:gate -- --json"
+  ],
+  "errors": [
+    "backend URL must be a real HTTPS URL and must not be an example placeholder"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "kind": "ios-storekit-rename-card-purchase",
+  "operator": "Codex",
+  "device": "iPhone 15 Pro / TestFlight sandbox",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "createdAt": "2026-06-05T21:07:13.892Z",
+  "sourceOfTruth": "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+  "localStoreKit": "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+  "productIds": [
+    "com.qwish.item.rename_card"
+  ],
+  "requiredFields": [
+    "ok=true",
+    "reviewedAt",
+    "productIds or productId",
+    "transactionId or orderId",
+    "delivered=true",
+    "fulfillment proof fields",
+    "idempotencyReviewed=true"
+  ],
+  "notes": [
+    "Record StoreKit 2 purchase transaction and backend delivery result."
+  ],
+  "productId": "com.qwish.item.rename_card",
+  "transactionId": null,
+  "orderId": null,
+  "fulfillmentContract": {
+    "kind": "renameCard",
+    "itemId": "rename-card",
+    "quantity": 1,
+    "idempotencyRequired": true,
+    "proofFields": [
+      "transactionId",
+      "orderId",
+      "itemId",
+      "itemQuantity"
+    ]
+  },
+  "fulfillment": {
+    "productId": "com.qwish.item.rename_card",
+    "transactionId": null,
+    "orderId": null,
+    "fulfilled": false,
+    "idempotencyReviewed": false,
+    "itemId": "rename-card",
+    "itemQuantity": 1
+  },
+  "delivered": false
+}

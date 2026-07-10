@@ -1,0 +1,1187 @@
+{
+  "ok": false,
+  "status": "no-go",
+  "generatedAt": "2026-06-13T14:52:04.183Z",
+  "summary": {
+    "totalGates": 15,
+    "passed": 11,
+    "blockers": 4,
+    "blockerIds": [
+      "ios-native-ui",
+      "ios-storekit",
+      "ios-native-animation",
+      "ios-app-store-assets"
+    ]
+  },
+  "evidenceFiles": {
+    "nativeUiEvidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-evidence-2026-06-13.json",
+    "storekitEvidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-evidence-2026-06-13.json",
+    "animationEvidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-evidence-2026-06-13.json",
+    "appStoreEvidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-evidence-2026-06-13.json",
+    "swiftpmSmoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-swiftpm-smoke-2026-06-13.json",
+    "xcodeDiagnostics": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-xcode-diagnostics-2026-06-13.json",
+    "storekitDiagnostics": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-diagnostics-2026-06-13.json",
+    "animationDiagnostics": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-diagnostics-2026-06-13.json",
+    "appStoreDiagnostics": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-diagnostics-2026-06-13.json"
+  },
+  "gates": [
+    {
+      "id": "ios-native-policy",
+      "checklist": [
+        1,
+        2,
+        3
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Accepted ADR and iOS checklist reject the WebView wrapper path.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/ADR-IOS-NATIVE-APP-2026-06-04.md",
+      "details": {
+        "checklist": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/IOS_LAUNCH_CHECKLIST.md",
+        "acceptedAdr": true,
+        "noWebViewWrapperPolicy": true
+      }
+    },
+    {
+      "id": "ios-swift-core",
+      "checklist": [
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Swift Package core exists with Bearer auth and Keychain token storage.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Package.swift",
+      "details": {
+        "readme": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/README.md",
+        "packageName": true,
+        "ios16": true,
+        "bearerAuth": true,
+        "keychain": true
+      }
+    },
+    {
+      "id": "ios-no-webview-wrapper-source",
+      "checklist": [
+        7
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "ios-native source and project manifests have no WebView wrapper markers.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native",
+      "details": {
+        "matches": [],
+        "scannedFiles": [
+          "ios-native/Package.swift",
+          "ios-native/README.md",
+          "ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+          "ios-native/Sources/QwishAnimationSmoke/main.swift",
+          "ios-native/Sources/QwishApp/QwishApp.swift",
+          "ios-native/Sources/QwishAppSmoke/main.swift",
+          "ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift",
+          "ios-native/Sources/QwishCore/QwishAPIClient.swift",
+          "ios-native/Sources/QwishCore/QwishAuthService.swift",
+          "ios-native/Sources/QwishCore/QwishDiagnosticsService.swift",
+          "ios-native/Sources/QwishCore/QwishGameService.swift",
+          "ios-native/Sources/QwishCore/QwishKeychainTokenStore.swift",
+          "ios-native/Sources/QwishCore/QwishModels.swift",
+          "ios-native/Sources/QwishCore/QwishStoreKitService.swift",
+          "ios-native/Sources/QwishCoreSmoke/main.swift",
+          "ios-native/Sources/QwishUI/QwishGameDashboardViewModel.swift",
+          "ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+          "ios-native/Sources/QwishUI/QwishSessionViewModel.swift",
+          "ios-native/Sources/QwishUI/QwishStoreKitViewModel.swift",
+          "ios-native/Sources/QwishUISmoke/main.swift",
+          "package.json",
+          "ios-native/QwishNative.xcodeproj/project.pbxproj",
+          "ios-native/QwishNative.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+          "ios-native/Xcode/QwishApp/Info.plist",
+          "ios-native/Xcode/QwishApp/QwishApp.entitlements",
+          "ios-native/Xcode/Config/Debug.xcconfig",
+          "ios-native/Xcode/Config/Release.xcconfig"
+        ],
+        "sourceFiles": [
+          "ios-native/Package.swift",
+          "ios-native/README.md",
+          "ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+          "ios-native/Sources/QwishAnimationSmoke/main.swift",
+          "ios-native/Sources/QwishApp/QwishApp.swift",
+          "ios-native/Sources/QwishAppSmoke/main.swift",
+          "ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift",
+          "ios-native/Sources/QwishCore/QwishAPIClient.swift",
+          "ios-native/Sources/QwishCore/QwishAuthService.swift",
+          "ios-native/Sources/QwishCore/QwishDiagnosticsService.swift",
+          "ios-native/Sources/QwishCore/QwishGameService.swift",
+          "ios-native/Sources/QwishCore/QwishKeychainTokenStore.swift",
+          "ios-native/Sources/QwishCore/QwishModels.swift",
+          "ios-native/Sources/QwishCore/QwishStoreKitService.swift",
+          "ios-native/Sources/QwishCoreSmoke/main.swift",
+          "ios-native/Sources/QwishUI/QwishGameDashboardViewModel.swift",
+          "ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+          "ios-native/Sources/QwishUI/QwishSessionViewModel.swift",
+          "ios-native/Sources/QwishUI/QwishStoreKitViewModel.swift",
+          "ios-native/Sources/QwishUISmoke/main.swift"
+        ],
+        "projectFiles": [
+          "package.json",
+          "ios-native/Package.swift",
+          "ios-native/QwishNative.xcodeproj/project.pbxproj",
+          "ios-native/QwishNative.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+          "ios-native/Xcode/QwishApp/Info.plist",
+          "ios-native/Xcode/QwishApp/QwishApp.entitlements",
+          "ios-native/Xcode/Config/Debug.xcconfig",
+          "ios-native/Xcode/Config/Release.xcconfig"
+        ]
+      }
+    },
+    {
+      "id": "ios-swiftui-source",
+      "checklist": [
+        8,
+        10,
+        11
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "SwiftUI native screen and capture target source exists for the core iOS app shell.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+      "details": {
+        "package": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Package.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+        "missingScreens": [],
+        "missingCaptureTargets": [],
+        "captureTargetCount": 12,
+        "hasRootView": true,
+        "hasTabView": true,
+        "hasNavigationStack": true,
+        "hasCaptureTargetRouting": true
+      }
+    },
+    {
+      "id": "ios-swiftui-app-entry-source",
+      "checklist": [
+        4,
+        8,
+        10,
+        11
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "SwiftUI @main app entry source exists for the native iOS app target.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishApp/QwishApp.swift",
+      "details": {
+        "package": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Package.swift",
+        "support": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAppSmoke/main.swift",
+        "hasMainApp": true,
+        "hasWindowGroup": true,
+        "bundleIdentifier": "com.qwish.petparadise",
+        "configuredBaseURL": true,
+        "captureTargetLaunchSupported": true,
+        "appSmoke": true
+      }
+    },
+    {
+      "id": "ios-xcode-project-source",
+      "checklist": [
+        4,
+        8
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Xcode iOS application project source exists for the native SwiftUI app target.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/QwishNative.xcodeproj/project.pbxproj",
+      "details": {
+        "workspace": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/QwishNative.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+        "infoPlist": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Xcode/QwishApp/Info.plist",
+        "entitlements": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Xcode/QwishApp/QwishApp.entitlements",
+        "debugConfig": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Xcode/Config/Debug.xcconfig",
+        "releaseConfig": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Xcode/Config/Release.xcconfig",
+        "hasApplicationTarget": true,
+        "hasLocalSwiftPackage": true,
+        "hasNativeAppSource": true,
+        "packageProducts": {
+          "appSupport": true,
+          "ui": true
+        },
+        "bundleIdentifier": "com.qwish.petparadise"
+      }
+    },
+    {
+      "id": "ios-native-session-source",
+      "checklist": [
+        9,
+        10,
+        11
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "SwiftUI session source wires login/register/current-user/logout through QwishAuthService.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishSessionViewModel.swift",
+      "details": {
+        "screens": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+        "hasLogin": true,
+        "hasRegister": true,
+        "hasCurrentUser": true,
+        "hasLogout": true
+      }
+    },
+    {
+      "id": "ios-native-game-data-source",
+      "checklist": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "SwiftUI native screens have game API service/view-model data flow source.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishGameService.swift",
+      "details": {
+        "models": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishModels.swift",
+        "viewModel": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishGameDashboardViewModel.swift",
+        "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+        "missingEndpoints": []
+      }
+    },
+    {
+      "id": "ios-storekit-source",
+      "checklist": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "StoreKit 2 product/purchase/restore/backend verification source exists.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishStoreKitService.swift",
+      "details": {
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCoreSmoke/main.swift",
+        "uiSmoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+        "viewModel": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishStoreKitViewModel.swift",
+        "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+        "readme": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/README.md",
+        "hasProductFetch": true,
+        "hasPurchase": true,
+        "hasNativePurchaseFlow": true,
+        "hasAppleIAPOnlyOrderCreation": true,
+        "hasStoreKitViewModel": true,
+        "hasStoreKitShopUi": true,
+        "hasEntitlements": true,
+        "hasTransactionUpdates": true,
+        "hasBackendVerification": true,
+        "missingProducts": []
+      }
+    },
+    {
+      "id": "ios-native-animation-source",
+      "checklist": [
+        17,
+        18,
+        19
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Native SwiftUI Canvas sprite-sheet animation source exists and is smoke-tested.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+      "details": {
+        "package": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Package.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAnimationSmoke/main.swift",
+        "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+        "reviewManifest": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Animation/QwishAnimationReviewManifest.json",
+        "hasManifest": true,
+        "hasCanvas": true,
+        "hasTimeline": true,
+        "hasPadding": true,
+        "hasRenderContract": true,
+        "hasPixelSnapAndNearest": true,
+        "hasReducedMotion": true,
+        "hasReviewManifest": true
+      }
+    },
+    {
+      "id": "ios-account-deletion-source",
+      "checklist": [
+        21,
+        24,
+        25
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "In-app account deletion request/cancel source exists for iOS review.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/server/routes/routes-account.mjs",
+      "details": {
+        "api": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishAPIClient.swift",
+        "auth": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishAuthService.swift",
+        "models": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishModels.swift",
+        "session": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishSessionViewModel.swift",
+        "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCoreSmoke/main.swift",
+        "retentionDays": 30
+      }
+    },
+    {
+      "id": "ios-native-ui",
+      "checklist": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "SwiftUI native screen evidence is incomplete.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-evidence-2026-06-13.json",
+      "details": {
+        "noWebViewWrapper": true,
+        "nativeDeliveryAuditOk": true,
+        "nativeDeliveryAudit": {
+          "ok": true,
+          "checks": {
+            "xcodeNativeApplicationTarget": true,
+            "swiftUiMainEntry": true,
+            "localSwiftPackageLinked": true,
+            "nativeBundleConfiguration": true,
+            "noBundledWebEntry": true,
+            "noWrapperMarkersInNativeSources": true,
+            "noWrapperPackageDependencies": true,
+            "requiredNativeScreensRegistered": true,
+            "requiredNativeCaptureTargetsRegistered": true,
+            "nativeCaptureTargetLaunchSupported": true,
+            "nativeIpadRegularSidebarLayout": true,
+            "workspacePresent": true
+          },
+          "scannedFiles": [
+            "ios-native/Animation/QwishAnimationReviewManifest.json",
+            "ios-native/Package.swift",
+            "ios-native/QwishNative.xcodeproj/project.pbxproj",
+            "ios-native/QwishNative.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+            "ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+            "ios-native/Sources/QwishAnimation/Resources/CreatureSheets/QwishNativeCreatureSheets.json",
+            "ios-native/Sources/QwishAnimationSmoke/main.swift",
+            "ios-native/Sources/QwishApp/QwishApp.swift",
+            "ios-native/Sources/QwishAppSmoke/main.swift",
+            "ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift",
+            "ios-native/Sources/QwishCore/QwishAPIClient.swift",
+            "ios-native/Sources/QwishCore/QwishAuthService.swift",
+            "ios-native/Sources/QwishCore/QwishDiagnosticsService.swift",
+            "ios-native/Sources/QwishCore/QwishGameService.swift",
+            "ios-native/Sources/QwishCore/QwishKeychainTokenStore.swift",
+            "ios-native/Sources/QwishCore/QwishModels.swift",
+            "ios-native/Sources/QwishCore/QwishStoreKitService.swift",
+            "ios-native/Sources/QwishCoreSmoke/main.swift",
+            "ios-native/Sources/QwishUI/QwishGameDashboardViewModel.swift",
+            "ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+            "ios-native/Sources/QwishUI/QwishSessionViewModel.swift",
+            "ios-native/Sources/QwishUI/QwishStoreKitViewModel.swift",
+            "ios-native/Sources/QwishUISmoke/main.swift",
+            "ios-native/StoreKit/QwishLaunch.storekit",
+            "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+            "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+            "ios-native/Xcode/Config/Debug.xcconfig",
+            "ios-native/Xcode/Config/Release.xcconfig",
+            "ios-native/Xcode/QwishApp/Assets.xcassets/AccentColor.colorset/Contents.json",
+            "ios-native/Xcode/QwishApp/Assets.xcassets/AppIcon.appiconset/Contents.json",
+            "ios-native/Xcode/QwishApp/Assets.xcassets/Contents.json",
+            "ios-native/Xcode/QwishApp/Assets.xcassets/LaunchBackground.colorset/Contents.json",
+            "ios-native/Xcode/QwishApp/Info.plist",
+            "ios-native/Xcode/QwishApp/QwishApp.entitlements"
+          ],
+          "scannedDependencyFiles": [
+            "package-lock.json",
+            "package.json"
+          ],
+          "forbiddenWrapperMatches": [],
+          "forbiddenDependencyMatches": [],
+          "evidenceFiles": {
+            "project": "ios-native/QwishNative.xcodeproj/project.pbxproj",
+            "workspace": "ios-native/QwishNative.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+            "infoPlist": "ios-native/Xcode/QwishApp/Info.plist",
+            "entitlements": "ios-native/Xcode/QwishApp/QwishApp.entitlements",
+            "debugConfig": "ios-native/Xcode/Config/Debug.xcconfig",
+            "releaseConfig": "ios-native/Xcode/Config/Release.xcconfig",
+            "packageJson": "package.json",
+            "packageLock": "package-lock.json",
+            "appEntry": "ios-native/Sources/QwishApp/QwishApp.swift",
+            "uiScreens": "ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+            "appSupport": "ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift"
+          },
+          "errors": []
+        },
+        "xcodeProjectOk": false,
+        "xcodeProject": {
+          "ok": false,
+          "skipped": false,
+          "version": null,
+          "developerDir": null,
+          "schemes": [],
+          "targets": [],
+          "configurations": [],
+          "stdoutTail": "",
+          "stderrTail": "xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n",
+          "error": "Command failed: xcodebuild -version\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n"
+        },
+        "swiftPmSmoke": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-swiftpm-smoke-2026-06-13.json",
+          "available": true,
+          "ok": true,
+          "replacesXcodeEvidence": false,
+          "replacesStoreKitEvidence": false,
+          "replacesAnimationEvidence": false,
+          "createdAt": "2026-06-13T14:51:18.615Z",
+          "swiftOk": true,
+          "productsPassed": 4,
+          "productsTotal": 4,
+          "products": [
+            {
+              "product": "QwishCoreSmoke",
+              "ok": true,
+              "command": "swift run QwishCoreSmoke"
+            },
+            {
+              "product": "QwishUISmoke",
+              "ok": true,
+              "command": "swift run QwishUISmoke"
+            },
+            {
+              "product": "QwishAppSmoke",
+              "ok": true,
+              "command": "swift run QwishAppSmoke"
+            },
+            {
+              "product": "QwishAnimationSmoke",
+              "ok": true,
+              "command": "swift run QwishAnimationSmoke"
+            }
+          ],
+          "nativeDeliveryAuditOk": true,
+          "wrapperMatches": 0,
+          "nativeDeliveryChecks": {
+            "xcodeNativeApplicationTarget": true,
+            "swiftUiMainEntry": true,
+            "localSwiftPackageLinked": true,
+            "nativeBundleConfiguration": true,
+            "noBundledWebEntry": true,
+            "noWrapperMarkersInNativeSources": true,
+            "noWrapperPackageDependencies": true,
+            "requiredNativeScreensRegistered": true,
+            "requiredNativeCaptureTargetsRegistered": true,
+            "nativeCaptureTargetLaunchSupported": true,
+            "nativeIpadRegularSidebarLayout": true,
+            "workspacePresent": true
+          },
+          "errors": [],
+          "summary": "SwiftPM native package smoke passed; this still does not replace Xcode screenshots, StoreKit sandbox, or animation visual reviews."
+        },
+        "xcodeDiagnostics": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-xcode-diagnostics-2026-06-13.json",
+          "available": true,
+          "ok": false,
+          "status": "blocked",
+          "checkedAt": "2026-06-13T10:27:39.310Z",
+          "xcode": {
+            "appInstalled": false,
+            "activeFullXcode": false,
+            "developerDir": "/Library/Developer/CommandLineTools",
+            "versionOk": false,
+            "version": null,
+            "versionError": "Command failed: xcodebuild -version\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n"
+          },
+          "project": {
+            "ok": false,
+            "schemes": [],
+            "targets": [],
+            "error": "Command failed: xcodebuild -list -project /Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/QwishNative.xcodeproj -json\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n"
+          },
+          "simulators": {
+            "ok": false,
+            "availableIphones": 0,
+            "error": "Command failed: xcrun simctl list devices available -j\nxcrun: error: unable to find utility \"simctl\", not a developer tool or in PATH\n"
+          },
+          "screenshots": {
+            "valid": 0,
+            "total": 15,
+            "missing": [
+              "ios-native-ui-login.png",
+              "ios-native-ui-home.png",
+              "ios-native-ui-warehouse.png",
+              "ios-native-ui-wild.png",
+              "ios-native-ui-gacha.png",
+              "ios-native-ui-gacha-single.png",
+              "ios-native-ui-gacha-ten.png",
+              "ios-native-ui-shop.png",
+              "ios-native-ui-shop-membership.png",
+              "ios-native-ui-shop-coins.png",
+              "ios-native-ui-shop-starshop.png",
+              "ios-native-ui-profile.png",
+              "ios-native-ui-ipad-home.png",
+              "ios-native-ui-ipad-gacha.png",
+              "ios-native-ui-ipad-shop.png"
+            ],
+            "invalid": []
+          },
+          "recommendationCount": 8,
+          "recommendations": [
+            "Install full Xcode from the Mac App Store or Apple Developer downloads; Command Line Tools alone cannot produce iOS launch evidence.",
+            "Switch Terminal to full Xcode: sudo xcode-select -s /Applications/Xcode.app/Contents/Developer",
+            "Open Xcode once, accept the license, and run xcodebuild -runFirstLaunch if Xcode requests setup.",
+            "Open ios-native/QwishNative.xcodeproj in Xcode and confirm scheme/target Qwish are listed.",
+            "Install at least one iPhone simulator runtime and one iPad simulator runtime in Xcode Settings > Platforms.",
+            "Capture missing native UI screenshots: ios-native-ui-login.png, ios-native-ui-home.png, ios-native-ui-warehouse.png, ios-native-ui-wild.png, ios-native-ui-gacha.png, ios-native-ui-gacha-single.png, ios-native-ui-gacha-ten.png, ios-native-ui-shop.png, ios-native-ui-shop-membership.png, ios-native-ui-shop-coins.png, ios-native-ui-shop-starshop.png, ios-native-ui-profile.png, ios-native-ui-ipad-home.png, ios-native-ui-ipad-gacha.png, ios-native-ui-ipad-shop.png",
+            "Latest native UI evidence errors: xcodebuild project readiness did not pass: Command failed: xcodebuild -version\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n; missing simulator/device screenshots: ios-native-ui-login.png, ios-native-ui-home.png, ios-native-ui-warehouse.png, ios-native-ui-wild.png, ios-native-ui-gacha.png, ios-native-ui-gacha-single.png, ios-native-ui-gacha-ten.png, ios-native-ui-shop.png, ios-native-ui-shop-membership.png, ios-native-ui-shop-coins.png, ios-native-ui-shop-starshop.png, ios-native-ui-profile.png, ios-native-ui-ipad-home.png, ios-native-ui-ipad-gacha.png, ios-native-ui-ipad-shop.png; native UI readiness attestation failed: native UI readiness ok must be true; native UI readiness reviewedAt must be an ISO timestamp; native UI readiness nativeRun metadata invalid: nativeRun.nativeRunSessionId must be a real stable id; nativeRun.appBuild must identify the reviewed native build; nativeRun.appCommit must be a git commit hash; nativeRun.startedAt must be an ISO timestamp; nativeRun.completedAt must be an ISO timestamp; nativeRun.sameNativeRunConfirmed must be true; nativeRun.allScreenshotsFromSameRunConfirmed must be true; native UI readiness checks must be true: nativeSwiftUiConfirmed, noWebViewWrapperConfirmed, safeAreaAndNavigationConfirmed, loginSessionFlowConfirmed, apiBackedDataConfirmed, zodiacWildCaptureRuleVisible, gachaProbabilityDisclosureVisible, shopAppleIapDisclosureVisible, minorPaymentLimitVisible, shopGachaControlsVisible, ipadRegularSidebarConfirmed, screenshotsMatchNativeRun; native UI readiness defects must be false: webViewOrBrowserPreview, croppedOrOverflowingLayout, missingCommerceDisclosure, missingZodiacRule, brokenImages, blurredWarehouseSprite, thirdPartyPaymentEntry, ipadPhoneScaledLayout, deadNavigationOrBackStack; native UI readiness screenReviews invalid: login screenReview.reviewed must be true; login screenshot sha256 is unavailable for screenReview binding; login screenReview.operatorNote must describe the native UI observation; home screenReview.reviewed must be true; home screenshot sha256 is unavailable for screenReview binding; home screenReview.operatorNote must describe the native UI observation; warehouse screenReview.reviewed must be true; warehouse screenshot sha256 is unavailable for screenReview binding; warehouse screenReview.operatorNote must describe the native UI observation; wild screenReview.reviewed must be true; wild screenshot sha256 is unavailable for screenReview binding; wild screenReview.operatorNote must describe the native UI observation; gacha screenReview.reviewed must be true; gacha screenshot sha256 is unavailable for screenReview binding; gacha screenReview.operatorNote must describe the native UI observation; gacha-single screenReview.reviewed must be true; gacha-single screenshot sha256 is unavailable for screenReview binding; gacha-single screenReview.operatorNote must describe the native UI observation; gacha-ten screenReview.reviewed must be true; gacha-ten screenshot sha256 is unavailable for screenReview binding; gacha-ten screenReview.operatorNote must describe the native UI observation; shop screenReview.reviewed must be true; shop screenshot sha256 is unavailable for screenReview binding; shop screenReview.operatorNote must describe the native UI observation; shop-membership screenReview.reviewed must be true; shop-membership screenshot sha256 is unavailable for screenReview binding; shop-membership screenReview.operatorNote must describe the native UI observation; shop-coins screenReview.reviewed must be true; shop-coins screenshot sha256 is unavailable for screenReview binding; shop-coins screenReview.operatorNote must describe the native UI observation; shop-starshop screenReview.reviewed must be true; shop-starshop screenshot sha256 is unavailable for screenReview binding; shop-starshop screenReview.operatorNote must describe the native UI observation; profile screenReview.reviewed must be true; profile screenshot sha256 is unavailable for screenReview binding; profile screenReview.operatorNote must describe the native UI observation; native UI readiness ipadScreenReviews invalid: home ipadScreenReview.reviewed must be true; home iPad screenshot sha256 is unavailable for ipadScreenReview binding; home ipadScreenReview.operatorNote must describe the iPad regular UI observation; gacha ipadScreenReview.reviewed must be true; gacha iPad screenshot sha256 is unavailable for ipadScreenReview binding; gacha ipadScreenReview.operatorNote must describe the iPad regular UI observation; shop ipadScreenReview.reviewed must be true; shop iPad screenshot sha256 is unavailable for ipadScreenReview binding; shop ipadScreenReview.operatorNote must describe the iPad regular UI observation",
+            "After Xcode and screenshots are ready, rerun ios:native-ui-evidence and then ios:gate."
+          ],
+          "summary": "Native UI evidence still needs full Xcode, simulator/device screenshots, or readiness fixes.",
+          "error": null
+        },
+        "missingScreens": [],
+        "nativeUiReadiness": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-13/ios-native-ui-launch-readiness.json",
+          "ok": false,
+          "checks": {
+            "nativeSwiftUiConfirmed": false,
+            "noWebViewWrapperConfirmed": false,
+            "safeAreaAndNavigationConfirmed": false,
+            "loginSessionFlowConfirmed": false,
+            "apiBackedDataConfirmed": false,
+            "zodiacWildCaptureRuleVisible": false,
+            "gachaProbabilityDisclosureVisible": false,
+            "shopAppleIapDisclosureVisible": false,
+            "minorPaymentLimitVisible": false,
+            "shopGachaControlsVisible": false,
+            "ipadRegularSidebarConfirmed": false,
+            "screenshotsMatchNativeRun": false
+          },
+          "defects": {
+            "webViewOrBrowserPreview": null,
+            "croppedOrOverflowingLayout": null,
+            "missingCommerceDisclosure": null,
+            "missingZodiacRule": null,
+            "brokenImages": null,
+            "blurredWarehouseSprite": null,
+            "thirdPartyPaymentEntry": null,
+            "ipadPhoneScaledLayout": null,
+            "deadNavigationOrBackStack": null
+          },
+          "errors": [
+            "native UI readiness ok must be true",
+            "native UI readiness device must match --device iPhone 15 Pro Simulator / iOS 18",
+            "native UI readiness reviewedAt must be an ISO timestamp",
+            "native UI readiness nativeRun metadata invalid: nativeRun.nativeRunSessionId must be a real stable id; nativeRun.device must match --device iPhone 15 Pro Simulator / iOS 18; nativeRun.appBuild must identify the reviewed native build; nativeRun.appCommit must be a git commit hash; nativeRun.startedAt must be an ISO timestamp; nativeRun.completedAt must be an ISO timestamp; nativeRun.sameNativeRunConfirmed must be true; nativeRun.allScreenshotsFromSameRunConfirmed must be true",
+            "native UI readiness checks must be true: nativeSwiftUiConfirmed, noWebViewWrapperConfirmed, safeAreaAndNavigationConfirmed, loginSessionFlowConfirmed, apiBackedDataConfirmed, zodiacWildCaptureRuleVisible, gachaProbabilityDisclosureVisible, shopAppleIapDisclosureVisible, minorPaymentLimitVisible, shopGachaControlsVisible, ipadRegularSidebarConfirmed, screenshotsMatchNativeRun",
+            "native UI readiness defects must be false: webViewOrBrowserPreview, croppedOrOverflowingLayout, missingCommerceDisclosure, missingZodiacRule, brokenImages, blurredWarehouseSprite, thirdPartyPaymentEntry, ipadPhoneScaledLayout, deadNavigationOrBackStack",
+            "native UI readiness screenReviews invalid: login screenReview.reviewed must be true; login screenshot sha256 is unavailable for screenReview binding; login screenReview.operatorNote must describe the native UI observation; home screenReview.reviewed must be true; home screenshot sha256 is unavailable for screenReview binding; home screenReview.operatorNote must describe the native UI observation; warehouse screenReview.reviewed must be true; warehouse screenshot sha256 is unavailable for screenReview binding; warehouse screenReview.operatorNote must describe the native UI observation; wild screenReview.reviewed must be true; wild screenshot sha256 is unavailable for screenReview binding; wild screenReview.operatorNote must describe the native UI observation; gacha screenReview.reviewed must be true; gacha screenshot sha256 is unavailable for screenReview binding; gacha screenReview.operatorNote must describe the native UI observation; gacha-single screenReview.reviewed must be true; gacha-single screenshot sha256 is unavailable for screenReview binding; gacha-single screenReview.operatorNote must describe the native UI observation; gacha-ten screenReview.reviewed must be true; gacha-ten screenshot sha256 is unavailable for screenReview binding; gacha-ten screenReview.operatorNote must describe the native UI observation; shop screenReview.reviewed must be true; shop screenshot sha256 is unavailable for screenReview binding; shop screenReview.operatorNote must describe the native UI observation; shop-membership screenReview.reviewed must be true; shop-membership screenshot sha256 is unavailable for screenReview binding; shop-membership screenReview.operatorNote must describe the native UI observation; shop-coins screenReview.reviewed must be true; shop-coins screenshot sha256 is unavailable for screenReview binding; shop-coins screenReview.operatorNote must describe the native UI observation; shop-starshop screenReview.reviewed must be true; shop-starshop screenshot sha256 is unavailable for screenReview binding; shop-starshop screenReview.operatorNote must describe the native UI observation; profile screenReview.reviewed must be true; profile screenshot sha256 is unavailable for screenReview binding; profile screenReview.operatorNote must describe the native UI observation",
+            "native UI readiness ipadScreenReviews invalid: home ipadScreenReview.reviewed must be true; home iPad screenshot sha256 is unavailable for ipadScreenReview binding; home ipadScreenReview.operatorNote must describe the iPad regular UI observation; gacha ipadScreenReview.reviewed must be true; gacha iPad screenshot sha256 is unavailable for ipadScreenReview binding; gacha ipadScreenReview.operatorNote must describe the iPad regular UI observation; shop ipadScreenReview.reviewed must be true; shop iPad screenshot sha256 is unavailable for ipadScreenReview binding; shop ipadScreenReview.operatorNote must describe the iPad regular UI observation"
+          ]
+        },
+        "errors": [
+          "xcodebuild project readiness did not pass: Command failed: xcodebuild -version\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n",
+          "missing simulator/device screenshots: ios-native-ui-login.png, ios-native-ui-home.png, ios-native-ui-warehouse.png, ios-native-ui-wild.png, ios-native-ui-gacha.png, ios-native-ui-gacha-single.png, ios-native-ui-gacha-ten.png, ios-native-ui-shop.png, ios-native-ui-shop-membership.png, ios-native-ui-shop-coins.png, ios-native-ui-shop-starshop.png, ios-native-ui-profile.png, ios-native-ui-ipad-home.png, ios-native-ui-ipad-gacha.png, ios-native-ui-ipad-shop.png",
+          "native UI readiness attestation failed: native UI readiness ok must be true; native UI readiness device must match --device iPhone 15 Pro Simulator / iOS 18; native UI readiness reviewedAt must be an ISO timestamp; native UI readiness nativeRun metadata invalid: nativeRun.nativeRunSessionId must be a real stable id; nativeRun.device must match --device iPhone 15 Pro Simulator / iOS 18; nativeRun.appBuild must identify the reviewed native build; nativeRun.appCommit must be a git commit hash; nativeRun.startedAt must be an ISO timestamp; nativeRun.completedAt must be an ISO timestamp; nativeRun.sameNativeRunConfirmed must be true; nativeRun.allScreenshotsFromSameRunConfirmed must be true; native UI readiness checks must be true: nativeSwiftUiConfirmed, noWebViewWrapperConfirmed, safeAreaAndNavigationConfirmed, loginSessionFlowConfirmed, apiBackedDataConfirmed, zodiacWildCaptureRuleVisible, gachaProbabilityDisclosureVisible, shopAppleIapDisclosureVisible, minorPaymentLimitVisible, shopGachaControlsVisible, ipadRegularSidebarConfirmed, screenshotsMatchNativeRun; native UI readiness defects must be false: webViewOrBrowserPreview, croppedOrOverflowingLayout, missingCommerceDisclosure, missingZodiacRule, brokenImages, blurredWarehouseSprite, thirdPartyPaymentEntry, ipadPhoneScaledLayout, deadNavigationOrBackStack; native UI readiness screenReviews invalid: login screenReview.reviewed must be true; login screenshot sha256 is unavailable for screenReview binding; login screenReview.operatorNote must describe the native UI observation; home screenReview.reviewed must be true; home screenshot sha256 is unavailable for screenReview binding; home screenReview.operatorNote must describe the native UI observation; warehouse screenReview.reviewed must be true; warehouse screenshot sha256 is unavailable for screenReview binding; warehouse screenReview.operatorNote must describe the native UI observation; wild screenReview.reviewed must be true; wild screenshot sha256 is unavailable for screenReview binding; wild screenReview.operatorNote must describe the native UI observation; gacha screenReview.reviewed must be true; gacha screenshot sha256 is unavailable for screenReview binding; gacha screenReview.operatorNote must describe the native UI observation; gacha-single screenReview.reviewed must be true; gacha-single screenshot sha256 is unavailable for screenReview binding; gacha-single screenReview.operatorNote must describe the native UI observation; gacha-ten screenReview.reviewed must be true; gacha-ten screenshot sha256 is unavailable for screenReview binding; gacha-ten screenReview.operatorNote must describe the native UI observation; shop screenReview.reviewed must be true; shop screenshot sha256 is unavailable for screenReview binding; shop screenReview.operatorNote must describe the native UI observation; shop-membership screenReview.reviewed must be true; shop-membership screenshot sha256 is unavailable for screenReview binding; shop-membership screenReview.operatorNote must describe the native UI observation; shop-coins screenReview.reviewed must be true; shop-coins screenshot sha256 is unavailable for screenReview binding; shop-coins screenReview.operatorNote must describe the native UI observation; shop-starshop screenReview.reviewed must be true; shop-starshop screenshot sha256 is unavailable for screenReview binding; shop-starshop screenReview.operatorNote must describe the native UI observation; profile screenReview.reviewed must be true; profile screenshot sha256 is unavailable for screenReview binding; profile screenReview.operatorNote must describe the native UI observation; native UI readiness ipadScreenReviews invalid: home ipadScreenReview.reviewed must be true; home iPad screenshot sha256 is unavailable for ipadScreenReview binding; home ipadScreenReview.operatorNote must describe the iPad regular UI observation; gacha ipadScreenReview.reviewed must be true; gacha iPad screenshot sha256 is unavailable for ipadScreenReview binding; gacha ipadScreenReview.operatorNote must describe the iPad regular UI observation; shop ipadScreenReview.reviewed must be true; shop iPad screenshot sha256 is unavailable for ipadScreenReview binding; shop ipadScreenReview.operatorNote must describe the iPad regular UI observation"
+        ]
+      }
+    },
+    {
+      "id": "ios-storekit",
+      "checklist": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "StoreKit 2 sandbox purchase evidence is incomplete.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-evidence-2026-06-13.json",
+      "details": {
+        "storeKit2": true,
+        "productCatalogOk": true,
+        "localStoreKitConfigOk": true,
+        "localStoreKitConfig": {
+          "ok": true,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+          "bundleIdentifier": "com.qwish.petparadise",
+          "backendVerificationEndpoint": "/api/payment/callback/apple-iap",
+          "currency": "USD",
+          "productIds": [
+            "com.qwish.membership.v1",
+            "com.qwish.membership.v2",
+            "com.qwish.membership.v3",
+            "com.qwish.coin_pack.100",
+            "com.qwish.starshop.set.common",
+            "com.qwish.item.rename_card"
+          ],
+          "missingProductIds": [],
+          "mismatchedProducts": []
+        },
+        "sandboxPurchase": false,
+        "restorePurchase": false,
+        "backendVerified": false,
+        "storeKitReadiness": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-13/ios-storekit-launch-readiness.json",
+          "ok": false,
+          "checks": {
+            "appleIapOnlyConfirmed": false,
+            "noThirdPartyPaymentEntry": false,
+            "productFetchAllLaunchIdsConfirmed": false,
+            "membershipV1V2V3Purchased": false,
+            "coinPackDelivered": false,
+            "starShopSetDelivered": false,
+            "renameCardDelivered": false,
+            "restorePurchaseConfirmed": false,
+            "backendReceiptVerified": false,
+            "appStorePriceSourceConfirmed": false,
+            "minorPaymentLimitsVisible": false,
+            "fulfillmentIdempotencyReviewed": false
+          },
+          "defects": {
+            "thirdPartyPaymentEntry": null,
+            "walletOrTestPaymentEntry": null,
+            "missingMembershipTierPurchase": null,
+            "missingRestoreEvidence": null,
+            "receiptNotVerified": null,
+            "fulfillmentMismatch": null,
+            "duplicateFulfillment": null,
+            "priceSourceMismatch": null,
+            "missingMinorPaymentDisclosure": null
+          },
+          "errors": [
+            "StoreKit readiness ok must be true",
+            "StoreKit readiness device must match --device iPhone 15 Pro / TestFlight sandbox",
+            "StoreKit readiness reviewedAt must be an ISO timestamp",
+            "StoreKit readiness storekitRun metadata invalid: storekitRun.storekitRunSessionId must be a real stable id with at least 8 characters; storekitRun.device must match --device iPhone 15 Pro / TestFlight sandbox; storekitRun.sandboxAccount must identify the sandbox/TestFlight account used for the run; storekitRun.storekitEnvironment must be one of: local-storekit, sandbox, testflight-sandbox; storekitRun.appBuild must identify the reviewed native build; storekitRun.appCommit must be a real git commit hash for the reviewed native build; storekitRun.backendRunId must identify the backend deployment/run/log set used for verification; storekitRun.startedAt must be an ISO timestamp; storekitRun.completedAt must be an ISO timestamp; storekitRun.sameStoreKitRunConfirmed must be true; storekitRun.allTransactionsFromSameAccount must be true",
+            "StoreKit readiness fileReviews invalid: productFetch fileReview.reviewed must be true; productFetch fileReview.sha256 must match; productFetch fileReview.operatorNote must describe the StoreKit observation; membershipPurchase fileReview.reviewed must be true; membershipPurchase fileReview.sha256 must match; membershipPurchase fileReview.operatorNote must describe the StoreKit observation; coinPackPurchase fileReview.reviewed must be true; coinPackPurchase fileReview.sha256 must match; coinPackPurchase fileReview.operatorNote must describe the StoreKit observation; starShopPurchase fileReview.reviewed must be true; starShopPurchase fileReview.sha256 must match; starShopPurchase fileReview.operatorNote must describe the StoreKit observation; renameCardPurchase fileReview.reviewed must be true; renameCardPurchase fileReview.sha256 must match; renameCardPurchase fileReview.operatorNote must describe the StoreKit observation; restorePurchase fileReview.reviewed must be true; restorePurchase fileReview.sha256 must match; restorePurchase fileReview.operatorNote must describe the StoreKit observation; backendVerification fileReview.reviewed must be true; backendVerification fileReview.sha256 must match; backendVerification fileReview.operatorNote must describe the StoreKit observation",
+            "StoreKit readiness checks must be true: appleIapOnlyConfirmed, noThirdPartyPaymentEntry, productFetchAllLaunchIdsConfirmed, membershipV1V2V3Purchased, coinPackDelivered, starShopSetDelivered, renameCardDelivered, restorePurchaseConfirmed, backendReceiptVerified, appStorePriceSourceConfirmed, minorPaymentLimitsVisible, fulfillmentIdempotencyReviewed",
+            "StoreKit readiness defects must be false: thirdPartyPaymentEntry, walletOrTestPaymentEntry, missingMembershipTierPurchase, missingRestoreEvidence, receiptNotVerified, fulfillmentMismatch, duplicateFulfillment, priceSourceMismatch, missingMinorPaymentDisclosure"
+          ]
+        },
+        "swiftPmSmoke": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-swiftpm-smoke-2026-06-13.json",
+          "available": true,
+          "ok": true,
+          "replacesXcodeEvidence": false,
+          "replacesStoreKitEvidence": false,
+          "replacesAnimationEvidence": false,
+          "createdAt": "2026-06-13T14:51:18.615Z",
+          "swiftOk": true,
+          "productsPassed": 4,
+          "productsTotal": 4,
+          "products": [
+            {
+              "product": "QwishCoreSmoke",
+              "ok": true,
+              "command": "swift run QwishCoreSmoke"
+            },
+            {
+              "product": "QwishUISmoke",
+              "ok": true,
+              "command": "swift run QwishUISmoke"
+            },
+            {
+              "product": "QwishAppSmoke",
+              "ok": true,
+              "command": "swift run QwishAppSmoke"
+            },
+            {
+              "product": "QwishAnimationSmoke",
+              "ok": true,
+              "command": "swift run QwishAnimationSmoke"
+            }
+          ],
+          "nativeDeliveryAuditOk": true,
+          "wrapperMatches": 0,
+          "nativeDeliveryChecks": {
+            "xcodeNativeApplicationTarget": true,
+            "swiftUiMainEntry": true,
+            "localSwiftPackageLinked": true,
+            "nativeBundleConfiguration": true,
+            "noBundledWebEntry": true,
+            "noWrapperMarkersInNativeSources": true,
+            "noWrapperPackageDependencies": true,
+            "requiredNativeScreensRegistered": true,
+            "requiredNativeCaptureTargetsRegistered": true,
+            "nativeCaptureTargetLaunchSupported": true,
+            "nativeIpadRegularSidebarLayout": true,
+            "workspacePresent": true
+          },
+          "errors": [],
+          "summary": "SwiftPM native package smoke passed; this still does not replace Xcode screenshots, StoreKit sandbox, or animation visual reviews."
+        },
+        "storekitDiagnostics": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-diagnostics-2026-06-13.json",
+          "available": true,
+          "ok": false,
+          "status": "blocked",
+          "checkedAt": "2026-06-13T11:15:20.242Z",
+          "catalog": {
+            "comparisonOk": true,
+            "catalogProductIds": [
+              "com.qwish.membership.v1",
+              "com.qwish.membership.v2",
+              "com.qwish.membership.v3",
+              "com.qwish.coin_pack.100",
+              "com.qwish.starshop.set.common",
+              "com.qwish.item.rename_card"
+            ],
+            "localProductIds": [
+              "com.qwish.membership.v1",
+              "com.qwish.membership.v2",
+              "com.qwish.membership.v3",
+              "com.qwish.coin_pack.100",
+              "com.qwish.starshop.set.common",
+              "com.qwish.item.rename_card"
+            ],
+            "missingInLocal": [],
+            "extraInLocal": [],
+            "typeMismatches": []
+          },
+          "source": {
+            "storeKit2": true,
+            "appleIapOrderCreation": true,
+            "backendAppleIap": true,
+            "nativeStoreKitUi": true,
+            "fulfillmentContractOk": true,
+            "missingProductIds": [],
+            "errors": [
+              "QwishCoreSmoke did not pass: QwishCoreSmoke was skipped",
+              "invalid StoreKit review files: ios-storekit-product-fetch: ok must be true; ios-storekit-membership-purchase: ok must be true; membership purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.membership.v1 fulfillment must be fulfilled or delivered; com.qwish.membership.v1 idempotencyReviewed or idempotent must be true; com.qwish.membership.v1 fulfillment proof missing transactionId; com.qwish.membership.v1 fulfillment proof missing originalTransactionId; com.qwish.membership.v1 fulfillment proof missing orderId; com.qwish.membership.v1 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v1 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v2 fulfillment must be fulfilled or delivered; com.qwish.membership.v2 idempotencyReviewed or idempotent must be true; com.qwish.membership.v2 fulfillment proof missing transactionId; com.qwish.membership.v2 fulfillment proof missing originalTransactionId; com.qwish.membership.v2 fulfillment proof missing orderId; com.qwish.membership.v2 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v2 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v3 fulfillment must be fulfilled or delivered; com.qwish.membership.v3 idempotencyReviewed or idempotent must be true; com.qwish.membership.v3 fulfillment proof missing transactionId; com.qwish.membership.v3 fulfillment proof missing originalTransactionId; com.qwish.membership.v3 fulfillment proof missing orderId; com.qwish.membership.v3 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v3 fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-coin-pack-purchase: ok must be true; coin pack purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.coin_pack.100 fulfillment must be fulfilled or delivered; com.qwish.coin_pack.100 idempotencyReviewed or idempotent must be true; com.qwish.coin_pack.100 fulfillment proof missing transactionId; com.qwish.coin_pack.100 fulfillment proof missing originalTransactionId; com.qwish.coin_pack.100 fulfillment proof missing orderId; com.qwish.coin_pack.100 fulfillment proof missing balanceAfter; com.qwish.coin_pack.100 fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-starshop-purchase: ok must be true; star shop purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.starshop.set.common fulfillment must be fulfilled or delivered; com.qwish.starshop.set.common idempotencyReviewed or idempotent must be true; com.qwish.starshop.set.common fulfillment proof missing transactionId; com.qwish.starshop.set.common fulfillment proof missing originalTransactionId; com.qwish.starshop.set.common fulfillment proof missing orderId; com.qwish.starshop.set.common fulfillment proof missing inventoryItemIds; com.qwish.starshop.set.common fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-rename-card-purchase: ok must be true; rename card purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.item.rename_card fulfillment must be fulfilled or delivered; com.qwish.item.rename_card idempotencyReviewed or idempotent must be true; com.qwish.item.rename_card fulfillment proof missing transactionId; com.qwish.item.rename_card fulfillment proof missing originalTransactionId; com.qwish.item.rename_card fulfillment proof missing orderId; com.qwish.item.rename_card fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-restore-purchase: ok must be true; restore purchase JSON must include restoredProductIds or productIds; ios-storekit-backend-verification: ok must be true; backend verification JSON must include a launch productId; backend verification JSON must include transactionId; backend verification JSON must include originalTransactionId; backend verification JSON must include orderId; backend verification JSON must confirm signedTransactionInfo was submitted; backend verification JSON must confirm productIdMatched=true; backend verification JSON must confirm transactionIdMatched=true; backend verification JSON must confirm originalTransactionIdMatched=true; backend verification JSON must include backendVerified=true, verified=true, or receiptVerified=true; backend verification JSON must include fulfilled=true or fulfillment=\"fulfilled\"; backend verification JSON must include idempotencyReviewed=true, idempotent=true, alreadyPaid=true, or duplicate=true",
+              "StoreKit readiness attestation failed: StoreKit readiness ok must be true; StoreKit readiness device must match --device diagnostic sandbox; StoreKit readiness backendUrl must match --backend-url https://qwish.example.com; StoreKit readiness reviewedAt must be an ISO timestamp; StoreKit readiness storekitRun metadata invalid: storekitRun.storekitRunSessionId must be a real stable id with at least 8 characters; storekitRun.device must match --device diagnostic sandbox; storekitRun.backendUrl must match --backend-url https://qwish.example.com; storekitRun.sandboxAccount must identify the sandbox/TestFlight account used for the run; storekitRun.storekitEnvironment must be one of: local-storekit, sandbox, testflight-sandbox; storekitRun.appBuild must identify the reviewed native build; storekitRun.appCommit must be a real git commit hash for the reviewed native build; storekitRun.backendRunId must identify the backend deployment/run/log set used for verification; storekitRun.startedAt must be an ISO timestamp; storekitRun.completedAt must be an ISO timestamp; storekitRun.sameStoreKitRunConfirmed must be true; storekitRun.allTransactionsFromSameAccount must be true; StoreKit readiness fileReviews invalid: productFetch fileReview.reviewed must be true; productFetch fileReview.sha256 must match; productFetch fileReview.operatorNote must describe the StoreKit observation; membershipPurchase fileReview.reviewed must be true; membershipPurchase fileReview.sha256 must match; membershipPurchase fileReview.operatorNote must describe the StoreKit observation; coinPackPurchase fileReview.reviewed must be true; coinPackPurchase fileReview.sha256 must match; coinPackPurchase fileReview.operatorNote must describe the StoreKit observation; starShopPurchase fileReview.reviewed must be true; starShopPurchase fileReview.sha256 must match; starShopPurchase fileReview.operatorNote must describe the StoreKit observation; renameCardPurchase fileReview.reviewed must be true; renameCardPurchase fileReview.sha256 must match; renameCardPurchase fileReview.operatorNote must describe the StoreKit observation; restorePurchase fileReview.reviewed must be true; restorePurchase fileReview.sha256 must match; restorePurchase fileReview.operatorNote must describe the StoreKit observation; backendVerification fileReview.reviewed must be true; backendVerification fileReview.sha256 must match; backendVerification fileReview.operatorNote must describe the StoreKit observation; StoreKit readiness checks must be true: appleIapOnlyConfirmed, noThirdPartyPaymentEntry, productFetchAllLaunchIdsConfirmed, membershipV1V2V3Purchased, coinPackDelivered, starShopSetDelivered, renameCardDelivered, restorePurchaseConfirmed, backendReceiptVerified, appStorePriceSourceConfirmed, minorPaymentLimitsVisible, fulfillmentIdempotencyReviewed; StoreKit readiness defects must be false: thirdPartyPaymentEntry, walletOrTestPaymentEntry, missingMembershipTierPurchase, missingRestoreEvidence, receiptNotVerified, fulfillmentMismatch, duplicateFulfillment, priceSourceMismatch, missingMinorPaymentDisclosure"
+            ]
+          },
+          "reviews": {
+            "directory": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-13",
+            "valid": 0,
+            "total": 7,
+            "missing": [],
+            "invalidReviewFiles": [
+              {
+                "review": "productFetch",
+                "baseName": "ios-storekit-product-fetch",
+                "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-13/ios-storekit-product-fetch.json",
+                "error": "ok must be true"
+              },
+              {
+                "review": "membershipPurchase",
+                "baseName": "ios-storekit-membership-purchase",
+                "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-13/ios-storekit-membership-purchase.json",
+                "error": "ok must be true; membership purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.membership.v1 fulfillment must be fulfilled or delivered; com.qwish.membership.v1 idempotencyReviewed or idempotent must be true; com.qwish.membership.v1 fulfillment proof missing transactionId; com.qwish.membership.v1 fulfillment proof missing originalTransactionId; com.qwish.membership.v1 fulfillment proof missing orderId; com.qwish.membership.v1 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v1 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v2 fulfillment must be fulfilled or delivered; com.qwish.membership.v2 idempotencyReviewed or idempotent must be true; com.qwish.membership.v2 fulfillment proof missing transactionId; com.qwish.membership.v2 fulfillment proof missing originalTransactionId; com.qwish.membership.v2 fulfillment proof missing orderId; com.qwish.membership.v2 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v2 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v3 fulfillment must be fulfilled or delivered; com.qwish.membership.v3 idempotencyReviewed or idempotent must be true; com.qwish.membership.v3 fulfillment proof missing transactionId; com.qwish.membership.v3 fulfillment proof missing originalTransactionId; com.qwish.membership.v3 fulfillment proof missing orderId; com.qwish.membership.v3 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v3 fulfillment proof missing signedTransactionInfoCaptured"
+              },
+              {
+                "review": "coinPackPurchase",
+                "baseName": "ios-storekit-coin-pack-purchase",
+                "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-13/ios-storekit-coin-pack-purchase.json",
+                "error": "ok must be true; coin pack purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.coin_pack.100 fulfillment must be fulfilled or delivered; com.qwish.coin_pack.100 idempotencyReviewed or idempotent must be true; com.qwish.coin_pack.100 fulfillment proof missing transactionId; com.qwish.coin_pack.100 fulfillment proof missing originalTransactionId; com.qwish.coin_pack.100 fulfillment proof missing orderId; com.qwish.coin_pack.100 fulfillment proof missing balanceAfter; com.qwish.coin_pack.100 fulfillment proof missing signedTransactionInfoCaptured"
+              },
+              {
+                "review": "starShopPurchase",
+                "baseName": "ios-storekit-starshop-purchase",
+                "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-13/ios-storekit-starshop-purchase.json",
+                "error": "ok must be true; star shop purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.starshop.set.common fulfillment must be fulfilled or delivered; com.qwish.starshop.set.common idempotencyReviewed or idempotent must be true; com.qwish.starshop.set.common fulfillment proof missing transactionId; com.qwish.starshop.set.common fulfillment proof missing originalTransactionId; com.qwish.starshop.set.common fulfillment proof missing orderId; com.qwish.starshop.set.common fulfillment proof missing inventoryItemIds; com.qwish.starshop.set.common fulfillment proof missing signedTransactionInfoCaptured"
+              },
+              {
+                "review": "renameCardPurchase",
+                "baseName": "ios-storekit-rename-card-purchase",
+                "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-13/ios-storekit-rename-card-purchase.json",
+                "error": "ok must be true; rename card purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.item.rename_card fulfillment must be fulfilled or delivered; com.qwish.item.rename_card idempotencyReviewed or idempotent must be true; com.qwish.item.rename_card fulfillment proof missing transactionId; com.qwish.item.rename_card fulfillment proof missing originalTransactionId; com.qwish.item.rename_card fulfillment proof missing orderId; com.qwish.item.rename_card fulfillment proof missing signedTransactionInfoCaptured"
+              },
+              {
+                "review": "restorePurchase",
+                "baseName": "ios-storekit-restore-purchase",
+                "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-13/ios-storekit-restore-purchase.json",
+                "error": "ok must be true; restore purchase JSON must include restoredProductIds or productIds"
+              },
+              {
+                "review": "backendVerification",
+                "baseName": "ios-storekit-backend-verification",
+                "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-13/ios-storekit-backend-verification.json",
+                "error": "ok must be true; backend verification JSON must include a launch productId; backend verification JSON must include transactionId; backend verification JSON must include originalTransactionId; backend verification JSON must include orderId; backend verification JSON must confirm signedTransactionInfo was submitted; backend verification JSON must confirm productIdMatched=true; backend verification JSON must confirm transactionIdMatched=true; backend verification JSON must confirm originalTransactionIdMatched=true; backend verification JSON must include backendVerified=true, verified=true, or receiptVerified=true; backend verification JSON must include fulfilled=true or fulfillment=\"fulfilled\"; backend verification JSON must include idempotencyReviewed=true, idempotent=true, alreadyPaid=true, or duplicate=true"
+              }
+            ]
+          },
+          "readiness": {
+            "ok": false,
+            "present": true,
+            "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-review-2026-06-13/ios-storekit-launch-readiness.json",
+            "errors": [
+              "StoreKit readiness ok must be true",
+              "StoreKit readiness device must match --device diagnostic sandbox",
+              "StoreKit readiness backendUrl must match --backend-url https://qwish.example.com",
+              "StoreKit readiness reviewedAt must be an ISO timestamp",
+              "StoreKit readiness storekitRun metadata invalid: storekitRun.storekitRunSessionId must be a real stable id with at least 8 characters; storekitRun.device must match --device diagnostic sandbox; storekitRun.backendUrl must match --backend-url https://qwish.example.com; storekitRun.sandboxAccount must identify the sandbox/TestFlight account used for the run; storekitRun.storekitEnvironment must be one of: local-storekit, sandbox, testflight-sandbox; storekitRun.appBuild must identify the reviewed native build; storekitRun.appCommit must be a real git commit hash for the reviewed native build; storekitRun.backendRunId must identify the backend deployment/run/log set used for verification; storekitRun.startedAt must be an ISO timestamp; storekitRun.completedAt must be an ISO timestamp; storekitRun.sameStoreKitRunConfirmed must be true; storekitRun.allTransactionsFromSameAccount must be true",
+              "StoreKit readiness fileReviews invalid: productFetch fileReview.reviewed must be true; productFetch fileReview.sha256 must match; productFetch fileReview.operatorNote must describe the StoreKit observation; membershipPurchase fileReview.reviewed must be true; membershipPurchase fileReview.sha256 must match; membershipPurchase fileReview.operatorNote must describe the StoreKit observation; coinPackPurchase fileReview.reviewed must be true; coinPackPurchase fileReview.sha256 must match; coinPackPurchase fileReview.operatorNote must describe the StoreKit observation; starShopPurchase fileReview.reviewed must be true; starShopPurchase fileReview.sha256 must match; starShopPurchase fileReview.operatorNote must describe the StoreKit observation; renameCardPurchase fileReview.reviewed must be true; renameCardPurchase fileReview.sha256 must match; renameCardPurchase fileReview.operatorNote must describe the StoreKit observation; restorePurchase fileReview.reviewed must be true; restorePurchase fileReview.sha256 must match; restorePurchase fileReview.operatorNote must describe the StoreKit observation; backendVerification fileReview.reviewed must be true; backendVerification fileReview.sha256 must match; backendVerification fileReview.operatorNote must describe the StoreKit observation",
+              "StoreKit readiness checks must be true: appleIapOnlyConfirmed, noThirdPartyPaymentEntry, productFetchAllLaunchIdsConfirmed, membershipV1V2V3Purchased, coinPackDelivered, starShopSetDelivered, renameCardDelivered, restorePurchaseConfirmed, backendReceiptVerified, appStorePriceSourceConfirmed, minorPaymentLimitsVisible, fulfillmentIdempotencyReviewed",
+              "StoreKit readiness defects must be false: thirdPartyPaymentEntry, walletOrTestPaymentEntry, missingMembershipTierPurchase, missingRestoreEvidence, receiptNotVerified, fulfillmentMismatch, duplicateFulfillment, priceSourceMismatch, missingMinorPaymentDisclosure"
+            ]
+          },
+          "recommendationCount": 4,
+          "recommendations": [
+            "Replace invalid StoreKit review files: ios-storekit-product-fetch: ok must be true; ios-storekit-membership-purchase: ok must be true; membership purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.membership.v1 fulfillment must be fulfilled or delivered; com.qwish.membership.v1 idempotencyReviewed or idempotent must be true; com.qwish.membership.v1 fulfillment proof missing transactionId; com.qwish.membership.v1 fulfillment proof missing originalTransactionId; com.qwish.membership.v1 fulfillment proof missing orderId; com.qwish.membership.v1 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v1 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v2 fulfillment must be fulfilled or delivered; com.qwish.membership.v2 idempotencyReviewed or idempotent must be true; com.qwish.membership.v2 fulfillment proof missing transactionId; com.qwish.membership.v2 fulfillment proof missing originalTransactionId; com.qwish.membership.v2 fulfillment proof missing orderId; com.qwish.membership.v2 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v2 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v3 fulfillment must be fulfilled or delivered; com.qwish.membership.v3 idempotencyReviewed or idempotent must be true; com.qwish.membership.v3 fulfillment proof missing transactionId; com.qwish.membership.v3 fulfillment proof missing originalTransactionId; com.qwish.membership.v3 fulfillment proof missing orderId; com.qwish.membership.v3 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v3 fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-coin-pack-purchase: ok must be true; coin pack purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.coin_pack.100 fulfillment must be fulfilled or delivered; com.qwish.coin_pack.100 idempotencyReviewed or idempotent must be true; com.qwish.coin_pack.100 fulfillment proof missing transactionId; com.qwish.coin_pack.100 fulfillment proof missing originalTransactionId; com.qwish.coin_pack.100 fulfillment proof missing orderId; com.qwish.coin_pack.100 fulfillment proof missing balanceAfter; com.qwish.coin_pack.100 fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-starshop-purchase: ok must be true; star shop purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.starshop.set.common fulfillment must be fulfilled or delivered; com.qwish.starshop.set.common idempotencyReviewed or idempotent must be true; com.qwish.starshop.set.common fulfillment proof missing transactionId; com.qwish.starshop.set.common fulfillment proof missing originalTransactionId; com.qwish.starshop.set.common fulfillment proof missing orderId; com.qwish.starshop.set.common fulfillment proof missing inventoryItemIds; com.qwish.starshop.set.common fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-rename-card-purchase: ok must be true; rename card purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.item.rename_card fulfillment must be fulfilled or delivered; com.qwish.item.rename_card idempotencyReviewed or idempotent must be true; com.qwish.item.rename_card fulfillment proof missing transactionId; com.qwish.item.rename_card fulfillment proof missing originalTransactionId; com.qwish.item.rename_card fulfillment proof missing orderId; com.qwish.item.rename_card fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-restore-purchase: ok must be true; restore purchase JSON must include restoredProductIds or productIds; ios-storekit-backend-verification: ok must be true; backend verification JSON must include a launch productId; backend verification JSON must include transactionId; backend verification JSON must include originalTransactionId; backend verification JSON must include orderId; backend verification JSON must confirm signedTransactionInfo was submitted; backend verification JSON must confirm productIdMatched=true; backend verification JSON must confirm transactionIdMatched=true; backend verification JSON must confirm originalTransactionIdMatched=true; backend verification JSON must include backendVerified=true, verified=true, or receiptVerified=true; backend verification JSON must include fulfilled=true or fulfillment=\"fulfilled\"; backend verification JSON must include idempotencyReviewed=true, idempotent=true, alreadyPaid=true, or duplicate=true",
+            "Fix ios-storekit-launch-readiness.json: StoreKit readiness ok must be true; StoreKit readiness device must match --device diagnostic sandbox; StoreKit readiness backendUrl must match --backend-url https://qwish.example.com; StoreKit readiness reviewedAt must be an ISO timestamp; StoreKit readiness storekitRun metadata invalid: storekitRun.storekitRunSessionId must be a real stable id with at least 8 characters; storekitRun.device must match --device diagnostic sandbox; storekitRun.backendUrl must match --backend-url https://qwish.example.com; storekitRun.sandboxAccount must identify the sandbox/TestFlight account used for the run; storekitRun.storekitEnvironment must be one of: local-storekit, sandbox, testflight-sandbox; storekitRun.appBuild must identify the reviewed native build; storekitRun.appCommit must be a real git commit hash for the reviewed native build; storekitRun.backendRunId must identify the backend deployment/run/log set used for verification; storekitRun.startedAt must be an ISO timestamp; storekitRun.completedAt must be an ISO timestamp; storekitRun.sameStoreKitRunConfirmed must be true; storekitRun.allTransactionsFromSameAccount must be true; StoreKit readiness fileReviews invalid: productFetch fileReview.reviewed must be true; productFetch fileReview.sha256 must match; productFetch fileReview.operatorNote must describe the StoreKit observation; membershipPurchase fileReview.reviewed must be true; membershipPurchase fileReview.sha256 must match; membershipPurchase fileReview.operatorNote must describe the StoreKit observation; coinPackPurchase fileReview.reviewed must be true; coinPackPurchase fileReview.sha256 must match; coinPackPurchase fileReview.operatorNote must describe the StoreKit observation; starShopPurchase fileReview.reviewed must be true; starShopPurchase fileReview.sha256 must match; starShopPurchase fileReview.operatorNote must describe the StoreKit observation; renameCardPurchase fileReview.reviewed must be true; renameCardPurchase fileReview.sha256 must match; renameCardPurchase fileReview.operatorNote must describe the StoreKit observation; restorePurchase fileReview.reviewed must be true; restorePurchase fileReview.sha256 must match; restorePurchase fileReview.operatorNote must describe the StoreKit observation; backendVerification fileReview.reviewed must be true; backendVerification fileReview.sha256 must match; backendVerification fileReview.operatorNote must describe the StoreKit observation; StoreKit readiness checks must be true: appleIapOnlyConfirmed, noThirdPartyPaymentEntry, productFetchAllLaunchIdsConfirmed, membershipV1V2V3Purchased, coinPackDelivered, starShopSetDelivered, renameCardDelivered, restorePurchaseConfirmed, backendReceiptVerified, appStorePriceSourceConfirmed, minorPaymentLimitsVisible, fulfillmentIdempotencyReviewed; StoreKit readiness defects must be false: thirdPartyPaymentEntry, walletOrTestPaymentEntry, missingMembershipTierPurchase, missingRestoreEvidence, receiptNotVerified, fulfillmentMismatch, duplicateFulfillment, priceSourceMismatch, missingMinorPaymentDisclosure",
+            "Latest StoreKit evidence errors: invalid StoreKit review files: ios-storekit-product-fetch: ok must be true; ios-storekit-membership-purchase: ok must be true; membership purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.membership.v1 fulfillment must be fulfilled or delivered; com.qwish.membership.v1 idempotencyReviewed or idempotent must be true; com.qwish.membership.v1 fulfillment proof missing transactionId; com.qwish.membership.v1 fulfillment proof missing originalTransactionId; com.qwish.membership.v1 fulfillment proof missing orderId; com.qwish.membership.v1 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v1 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v2 fulfillment must be fulfilled or delivered; com.qwish.membership.v2 idempotencyReviewed or idempotent must be true; com.qwish.membership.v2 fulfillment proof missing transactionId; com.qwish.membership.v2 fulfillment proof missing originalTransactionId; com.qwish.membership.v2 fulfillment proof missing orderId; com.qwish.membership.v2 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v2 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v3 fulfillment must be fulfilled or delivered; com.qwish.membership.v3 idempotencyReviewed or idempotent must be true; com.qwish.membership.v3 fulfillment proof missing transactionId; com.qwish.membership.v3 fulfillment proof missing originalTransactionId; com.qwish.membership.v3 fulfillment proof missing orderId; com.qwish.membership.v3 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v3 fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-coin-pack-purchase: ok must be true; coin pack purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.coin_pack.100 fulfillment must be fulfilled or delivered; com.qwish.coin_pack.100 idempotencyReviewed or idempotent must be true; com.qwish.coin_pack.100 fulfillment proof missing transactionId; com.qwish.coin_pack.100 fulfillment proof missing originalTransactionId; com.qwish.coin_pack.100 fulfillment proof missing orderId; com.qwish.coin_pack.100 fulfillment proof missing balanceAfter; com.qwish.coin_pack.100 fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-starshop-purchase: ok must be true; star shop purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.starshop.set.common fulfillment must be fulfilled or delivered; com.qwish.starshop.set.common idempotencyReviewed or idempotent must be true; com.qwish.starshop.set.common fulfillment proof missing transactionId; com.qwish.starshop.set.common fulfillment proof missing originalTransactionId; com.qwish.starshop.set.common fulfillment proof missing orderId; com.qwish.starshop.set.common fulfillment proof missing inventoryItemIds; com.qwish.starshop.set.common fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-rename-card-purchase: ok must be true; rename card purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.item.rename_card fulfillment must be fulfilled or delivered; com.qwish.item.rename_card idempotencyReviewed or idempotent must be true; com.qwish.item.rename_card fulfillment proof missing transactionId; com.qwish.item.rename_card fulfillment proof missing originalTransactionId; com.qwish.item.rename_card fulfillment proof missing orderId; com.qwish.item.rename_card fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-restore-purchase: ok must be true; restore purchase JSON must include restoredProductIds or productIds; ios-storekit-backend-verification: ok must be true; backend verification JSON must include a launch productId; backend verification JSON must include transactionId; backend verification JSON must include originalTransactionId; backend verification JSON must include orderId; backend verification JSON must confirm signedTransactionInfo was submitted; backend verification JSON must confirm productIdMatched=true; backend verification JSON must confirm transactionIdMatched=true; backend verification JSON must confirm originalTransactionIdMatched=true; backend verification JSON must include backendVerified=true, verified=true, or receiptVerified=true; backend verification JSON must include fulfilled=true or fulfillment=\"fulfilled\"; backend verification JSON must include idempotencyReviewed=true, idempotent=true, alreadyPaid=true, or duplicate=true; StoreKit readiness attestation failed: StoreKit readiness ok must be true; StoreKit readiness reviewedAt must be an ISO timestamp; StoreKit readiness storekitRun metadata invalid: storekitRun.storekitRunSessionId must be a real stable id with at least 8 characters; storekitRun.sandboxAccount must identify the sandbox/TestFlight account used for the run; storekitRun.storekitEnvironment must be one of: local-storekit, sandbox, testflight-sandbox; storekitRun.appBuild must identify the reviewed native build; storekitRun.appCommit must be a real git commit hash for the reviewed native build; storekitRun.backendRunId must identify the backend deployment/run/log set used for verification; storekitRun.startedAt must be an ISO timestamp; storekitRun.completedAt must be an ISO timestamp; storekitRun.sameStoreKitRunConfirmed must be true; storekitRun.allTransactionsFromSameAccount must be true; StoreKit readiness fileReviews invalid: productFetch fileReview.reviewed must be true; productFetch fileReview.sha256 must match; productFetch fileReview.operatorNote must describe the StoreKit observation; membershipPurchase fileReview.reviewed must be true; membershipPurchase fileReview.sha256 must match; membershipPurchase fileReview.operatorNote must describe the StoreKit observation; coinPackPurchase fileReview.reviewed must be true; coinPackPurchase fileReview.sha256 must match; coinPackPurchase fileReview.operatorNote must describe the StoreKit observation; starShopPurchase fileReview.reviewed must be true; starShopPurchase fileReview.sha256 must match; starShopPurchase fileReview.operatorNote must describe the StoreKit observation; renameCardPurchase fileReview.reviewed must be true; renameCardPurchase fileReview.sha256 must match; renameCardPurchase fileReview.operatorNote must describe the StoreKit observation; restorePurchase fileReview.reviewed must be true; restorePurchase fileReview.sha256 must match; restorePurchase fileReview.operatorNote must describe the StoreKit observation; backendVerification fileReview.reviewed must be true; backendVerification fileReview.sha256 must match; backendVerification fileReview.operatorNote must describe the StoreKit observation; StoreKit readiness checks must be true: appleIapOnlyConfirmed, noThirdPartyPaymentEntry, productFetchAllLaunchIdsConfirmed, membershipV1V2V3Purchased, coinPackDelivered, starShopSetDelivered, renameCardDelivered, restorePurchaseConfirmed, backendReceiptVerified, appStorePriceSourceConfirmed, minorPaymentLimitsVisible, fulfillmentIdempotencyReviewed; StoreKit readiness defects must be false: thirdPartyPaymentEntry, walletOrTestPaymentEntry, missingMembershipTierPurchase, missingRestoreEvidence, receiptNotVerified, fulfillmentMismatch, duplicateFulfillment, priceSourceMismatch, missingMinorPaymentDisclosure",
+            "After sandbox/TestFlight materials are saved, rerun ios:storekit-evidence and then ios:gate."
+          ],
+          "summary": "StoreKit evidence still needs sandbox/TestFlight review files, readiness binding, or purchase verification fixes.",
+          "error": null
+        },
+        "missingProducts": [],
+        "errors": [
+          "invalid StoreKit review files: ios-storekit-product-fetch: ok must be true; ios-storekit-membership-purchase: ok must be true; membership purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.membership.v1 fulfillment must be fulfilled or delivered; com.qwish.membership.v1 idempotencyReviewed or idempotent must be true; com.qwish.membership.v1 fulfillment proof missing transactionId; com.qwish.membership.v1 fulfillment proof missing originalTransactionId; com.qwish.membership.v1 fulfillment proof missing orderId; com.qwish.membership.v1 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v1 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v2 fulfillment must be fulfilled or delivered; com.qwish.membership.v2 idempotencyReviewed or idempotent must be true; com.qwish.membership.v2 fulfillment proof missing transactionId; com.qwish.membership.v2 fulfillment proof missing originalTransactionId; com.qwish.membership.v2 fulfillment proof missing orderId; com.qwish.membership.v2 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v2 fulfillment proof missing signedTransactionInfoCaptured; com.qwish.membership.v3 fulfillment must be fulfilled or delivered; com.qwish.membership.v3 idempotencyReviewed or idempotent must be true; com.qwish.membership.v3 fulfillment proof missing transactionId; com.qwish.membership.v3 fulfillment proof missing originalTransactionId; com.qwish.membership.v3 fulfillment proof missing orderId; com.qwish.membership.v3 fulfillment proof missing membershipExpiresAt; com.qwish.membership.v3 fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-coin-pack-purchase: ok must be true; coin pack purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.coin_pack.100 fulfillment must be fulfilled or delivered; com.qwish.coin_pack.100 idempotencyReviewed or idempotent must be true; com.qwish.coin_pack.100 fulfillment proof missing transactionId; com.qwish.coin_pack.100 fulfillment proof missing originalTransactionId; com.qwish.coin_pack.100 fulfillment proof missing orderId; com.qwish.coin_pack.100 fulfillment proof missing balanceAfter; com.qwish.coin_pack.100 fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-starshop-purchase: ok must be true; star shop purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.starshop.set.common fulfillment must be fulfilled or delivered; com.qwish.starshop.set.common idempotencyReviewed or idempotent must be true; com.qwish.starshop.set.common fulfillment proof missing transactionId; com.qwish.starshop.set.common fulfillment proof missing originalTransactionId; com.qwish.starshop.set.common fulfillment proof missing orderId; com.qwish.starshop.set.common fulfillment proof missing inventoryItemIds; com.qwish.starshop.set.common fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-rename-card-purchase: ok must be true; rename card purchase JSON must include transactionId, originalTransactionId, or orderId; com.qwish.item.rename_card fulfillment must be fulfilled or delivered; com.qwish.item.rename_card idempotencyReviewed or idempotent must be true; com.qwish.item.rename_card fulfillment proof missing transactionId; com.qwish.item.rename_card fulfillment proof missing originalTransactionId; com.qwish.item.rename_card fulfillment proof missing orderId; com.qwish.item.rename_card fulfillment proof missing signedTransactionInfoCaptured; ios-storekit-restore-purchase: ok must be true; restore purchase JSON must include restoredProductIds or productIds; ios-storekit-backend-verification: ok must be true; backend verification JSON must include a launch productId; backend verification JSON must include transactionId; backend verification JSON must include originalTransactionId; backend verification JSON must include orderId; backend verification JSON must confirm signedTransactionInfo was submitted; backend verification JSON must confirm productIdMatched=true; backend verification JSON must confirm transactionIdMatched=true; backend verification JSON must confirm originalTransactionIdMatched=true; backend verification JSON must include backendVerified=true, verified=true, or receiptVerified=true; backend verification JSON must include fulfilled=true or fulfillment=\"fulfilled\"; backend verification JSON must include idempotencyReviewed=true, idempotent=true, alreadyPaid=true, or duplicate=true",
+          "StoreKit readiness attestation failed: StoreKit readiness ok must be true; StoreKit readiness device must match --device iPhone 15 Pro / TestFlight sandbox; StoreKit readiness reviewedAt must be an ISO timestamp; StoreKit readiness storekitRun metadata invalid: storekitRun.storekitRunSessionId must be a real stable id with at least 8 characters; storekitRun.device must match --device iPhone 15 Pro / TestFlight sandbox; storekitRun.sandboxAccount must identify the sandbox/TestFlight account used for the run; storekitRun.storekitEnvironment must be one of: local-storekit, sandbox, testflight-sandbox; storekitRun.appBuild must identify the reviewed native build; storekitRun.appCommit must be a real git commit hash for the reviewed native build; storekitRun.backendRunId must identify the backend deployment/run/log set used for verification; storekitRun.startedAt must be an ISO timestamp; storekitRun.completedAt must be an ISO timestamp; storekitRun.sameStoreKitRunConfirmed must be true; storekitRun.allTransactionsFromSameAccount must be true; StoreKit readiness fileReviews invalid: productFetch fileReview.reviewed must be true; productFetch fileReview.sha256 must match; productFetch fileReview.operatorNote must describe the StoreKit observation; membershipPurchase fileReview.reviewed must be true; membershipPurchase fileReview.sha256 must match; membershipPurchase fileReview.operatorNote must describe the StoreKit observation; coinPackPurchase fileReview.reviewed must be true; coinPackPurchase fileReview.sha256 must match; coinPackPurchase fileReview.operatorNote must describe the StoreKit observation; starShopPurchase fileReview.reviewed must be true; starShopPurchase fileReview.sha256 must match; starShopPurchase fileReview.operatorNote must describe the StoreKit observation; renameCardPurchase fileReview.reviewed must be true; renameCardPurchase fileReview.sha256 must match; renameCardPurchase fileReview.operatorNote must describe the StoreKit observation; restorePurchase fileReview.reviewed must be true; restorePurchase fileReview.sha256 must match; restorePurchase fileReview.operatorNote must describe the StoreKit observation; backendVerification fileReview.reviewed must be true; backendVerification fileReview.sha256 must match; backendVerification fileReview.operatorNote must describe the StoreKit observation; StoreKit readiness checks must be true: appleIapOnlyConfirmed, noThirdPartyPaymentEntry, productFetchAllLaunchIdsConfirmed, membershipV1V2V3Purchased, coinPackDelivered, starShopSetDelivered, renameCardDelivered, restorePurchaseConfirmed, backendReceiptVerified, appStorePriceSourceConfirmed, minorPaymentLimitsVisible, fulfillmentIdempotencyReviewed; StoreKit readiness defects must be false: thirdPartyPaymentEntry, walletOrTestPaymentEntry, missingMembershipTierPurchase, missingRestoreEvidence, receiptNotVerified, fulfillmentMismatch, duplicateFulfillment, priceSourceMismatch, missingMinorPaymentDisclosure"
+        ]
+      }
+    },
+    {
+      "id": "ios-native-animation",
+      "checklist": [
+        17,
+        18,
+        19
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "native animation evidence is incomplete.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-evidence-2026-06-13.json",
+      "details": {
+        "renderer": "SwiftUI Canvas",
+        "reviewManifestOk": true,
+        "reviewManifest": {
+          "ok": true,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Animation/QwishAnimationReviewManifest.json",
+          "bundleIdentifier": "com.qwish.petparadise",
+          "renderer": "SwiftUI Canvas",
+          "requiresSpriteSheet": true,
+          "requiresZeroGif": true,
+          "requiredReviewFiles": [
+            "ios-animation-movement",
+            "ios-animation-capture",
+            "ios-animation-battle",
+            "ios-animation-gacha"
+          ],
+          "visualQualityAttestationFile": "ios-animation-visual-quality.json",
+          "requiredQualityChecks": [
+            "nativeRendererConfirmed",
+            "zeroGifRuntimeConfirmed",
+            "spriteSheetTextureAtlasConfirmed",
+            "movementFrameClarityConfirmed",
+            "captureTimingReadable",
+            "battleLayeringReadable",
+            "gachaRevealReadable",
+            "controlsRemainVisible",
+            "reviewFilesMatchNativeRun"
+          ],
+          "requiredDefectFlags": [
+            "blurOrOverscaledSprite",
+            "blackLineArtifacts",
+            "retainedGhosting",
+            "frameJitter",
+            "gifFallback",
+            "webPreviewArtifact"
+          ],
+          "requiredCaptureMetadata": [
+            "nativeRunSessionId",
+            "device",
+            "renderer",
+            "reviewDir",
+            "appBuild",
+            "appCommit",
+            "screenScale",
+            "captureSource",
+            "startedAt",
+            "completedAt",
+            "sameNativeRunConfirmed",
+            "reducedMotionFallbackReviewed"
+          ],
+          "renderQualityContract": {
+            "minFramePaddingPixels": 2,
+            "maxSpritePointSize": 112,
+            "maxSpriteScale": 1.12,
+            "sourceRectPixelSnapping": true,
+            "nearestNeighborInterpolation": true,
+            "canvasClearsEveryFrame": true,
+            "textureBleedGuard": true,
+            "reducedMotionRequired": true
+          },
+          "renderQualityErrors": [],
+          "missingReviews": [],
+          "mismatchedReviews": [],
+          "missingRequiredFiles": [],
+          "missingQualityChecks": [],
+          "missingDefectFlags": [],
+          "missingCaptureMetadata": []
+        },
+        "spriteSheet": true,
+        "noGifInBundle": true,
+        "missingReviews": [
+          "movement",
+          "capture",
+          "battle",
+          "gacha"
+        ],
+        "swiftPmSmoke": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-swiftpm-smoke-2026-06-13.json",
+          "available": true,
+          "ok": true,
+          "replacesXcodeEvidence": false,
+          "replacesStoreKitEvidence": false,
+          "replacesAnimationEvidence": false,
+          "createdAt": "2026-06-13T14:51:18.615Z",
+          "swiftOk": true,
+          "productsPassed": 4,
+          "productsTotal": 4,
+          "products": [
+            {
+              "product": "QwishCoreSmoke",
+              "ok": true,
+              "command": "swift run QwishCoreSmoke"
+            },
+            {
+              "product": "QwishUISmoke",
+              "ok": true,
+              "command": "swift run QwishUISmoke"
+            },
+            {
+              "product": "QwishAppSmoke",
+              "ok": true,
+              "command": "swift run QwishAppSmoke"
+            },
+            {
+              "product": "QwishAnimationSmoke",
+              "ok": true,
+              "command": "swift run QwishAnimationSmoke"
+            }
+          ],
+          "nativeDeliveryAuditOk": true,
+          "wrapperMatches": 0,
+          "nativeDeliveryChecks": {
+            "xcodeNativeApplicationTarget": true,
+            "swiftUiMainEntry": true,
+            "localSwiftPackageLinked": true,
+            "nativeBundleConfiguration": true,
+            "noBundledWebEntry": true,
+            "noWrapperMarkersInNativeSources": true,
+            "noWrapperPackageDependencies": true,
+            "requiredNativeScreensRegistered": true,
+            "requiredNativeCaptureTargetsRegistered": true,
+            "nativeCaptureTargetLaunchSupported": true,
+            "nativeIpadRegularSidebarLayout": true,
+            "workspacePresent": true
+          },
+          "errors": [],
+          "summary": "SwiftPM native package smoke passed; this still does not replace Xcode screenshots, StoreKit sandbox, or animation visual reviews."
+        },
+        "animationDiagnostics": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-diagnostics-2026-06-13.json",
+          "available": true,
+          "ok": false,
+          "status": "blocked",
+          "checkedAt": "2026-06-13T10:47:56.934Z",
+          "reviewManifest": {
+            "ok": true,
+            "renderer": "SwiftUI Canvas",
+            "requiresSpriteSheet": true,
+            "requiresZeroGif": true,
+            "renderQualityErrors": [],
+            "missingReviewKeys": [],
+            "missingFiles": []
+          },
+          "source": {
+            "spriteSheet": true,
+            "noGifInBundle": true,
+            "wiredInUi": true,
+            "nativeAssetQualityOk": true,
+            "gifFiles": [],
+            "errors": [
+              "QwishAnimationSmoke did not pass: QwishAnimationSmoke was skipped",
+              "missing visual review files: movement, capture, battle, gacha",
+              "visual quality attestation failed: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true; visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact"
+            ]
+          },
+          "reviews": {
+            "directory": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-13",
+            "valid": 0,
+            "total": 4,
+            "missing": [
+              "ios-animation-movement",
+              "ios-animation-capture",
+              "ios-animation-battle",
+              "ios-animation-gacha"
+            ],
+            "invalidReviewFiles": []
+          },
+          "readiness": {
+            "ok": false,
+            "present": true,
+            "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-13/ios-animation-visual-quality.json",
+            "errors": [
+              "visual quality attestation ok must be true",
+              "visual quality reviewedAt must be an ISO timestamp",
+              "visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true",
+              "visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation",
+              "visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun",
+              "visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact"
+            ]
+          },
+          "recommendationCount": 4,
+          "recommendations": [
+            "Create missing native animation visual review files in docs/prelaunch/ios-animation-review-2026-06-13: ios-animation-movement, ios-animation-capture, ios-animation-battle, ios-animation-gacha",
+            "Fix ios-animation-visual-quality.json: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true; visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact",
+            "Latest animation evidence errors: missing visual review files: movement, capture, battle, gacha; visual quality attestation failed: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true; visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact",
+            "After native visual review files are saved, rerun ios:animation-evidence and then ios:gate."
+          ],
+          "summary": "Native animation evidence still needs movement/capture/battle/gacha visual files, readiness binding, or visual quality fixes.",
+          "error": null
+        },
+        "errors": [
+          "missing visual review files: movement, capture, battle, gacha",
+          "visual quality attestation failed: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality capture metadata invalid: capture.nativeRunSessionId must be a real stable id with at least 8 characters; capture.appBuild must identify the reviewed native build; capture.appCommit must be the git commit hash of the reviewed native build; capture.screenScale must be a number from 2 to 4; capture.startedAt must be an ISO timestamp; capture.completedAt must be an ISO timestamp; capture.sameNativeRunConfirmed must be true; capture.reducedMotionFallbackReviewed must be true; visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact"
+        ]
+      }
+    },
+    {
+      "id": "ios-app-store-assets",
+      "checklist": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "App Store submission asset evidence is incomplete.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-evidence-2026-06-13.json",
+      "details": {
+        "missingFlags": [
+          "reviewNotes"
+        ],
+        "appStoreDiagnostics": {
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-diagnostics-2026-06-13.json",
+          "available": true,
+          "ok": false,
+          "status": "blocked",
+          "checkedAt": "2026-06-13T14:29:09.227Z",
+          "screenshots": {
+            "directory": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-06-13",
+            "iphone": {
+              "valid": 5,
+              "total": 5,
+              "missing": [],
+              "invalid": []
+            },
+            "ipad": {
+              "valid": 5,
+              "total": 5,
+              "missing": [],
+              "invalid": []
+            },
+            "contentUnique": true,
+            "duplicates": []
+          },
+          "assets": {
+            "icon1024": true,
+            "launchScreen": true,
+            "nativeAssetCatalog": true,
+            "nativeAssetCatalogErrors": []
+          },
+          "compliance": {
+            "privacyLabels": true,
+            "reviewNotes": false,
+            "reviewerBackendOk": false,
+            "reviewerBackendError": "temporary tunnel backends are rehearsal-only",
+            "accountDeletion": true,
+            "minorProtection": true
+          },
+          "readiness": {
+            "ok": false,
+            "present": true,
+            "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-review-2026-06-13/ios-app-store-submission-readiness.json",
+            "errors": [
+              "submission readiness ok must be true",
+              "submission readiness template must be filled by a human",
+              "submission readiness reviewedAt must be an ISO timestamp",
+              "submissionRun.submissionRunSessionId must be a real stable id",
+              "submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS",
+              "submissionRun.appBuild must be the reviewed native build",
+              "submissionRun.appCommit must be a git commit hash",
+              "submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes",
+              "submissionRun.startedAt must be an ISO timestamp",
+              "submissionRun.completedAt must be an ISO timestamp",
+              "submissionRun.appStoreConnectDraftConfirmed must be true",
+              "submissionRun.screenshotsFromSameBuildConfirmed must be true",
+              "submissionRun.reviewNotesMatchBackendConfirmed must be true",
+              "submissionRun.privacyLabelsReviewedForThisSubmission must be true",
+              "screenshotReviews.1.reviewed must be true",
+              "screenshotReviews.1.operatorNote must describe the reviewed screenshot",
+              "screenshotReviews.1.sha256 must match qwish-screenshot-1.png",
+              "screenshotReviews.2.reviewed must be true",
+              "screenshotReviews.2.operatorNote must describe the reviewed screenshot",
+              "screenshotReviews.2.sha256 must match qwish-screenshot-2.png",
+              "screenshotReviews.3.reviewed must be true",
+              "screenshotReviews.3.operatorNote must describe the reviewed screenshot",
+              "screenshotReviews.3.sha256 must match qwish-screenshot-3.png",
+              "screenshotReviews.4.reviewed must be true",
+              "screenshotReviews.4.operatorNote must describe the reviewed screenshot",
+              "screenshotReviews.4.sha256 must match qwish-screenshot-4.png",
+              "screenshotReviews.5.reviewed must be true",
+              "screenshotReviews.5.operatorNote must describe the reviewed screenshot",
+              "screenshotReviews.5.sha256 must match qwish-screenshot-5.png",
+              "ipadScreenshotReviews.1.reviewed must be true",
+              "ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot",
+              "ipadScreenshotReviews.1.sha256 must match qwish-ipad-screenshot-1.png",
+              "ipadScreenshotReviews.2.reviewed must be true",
+              "ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot",
+              "ipadScreenshotReviews.2.sha256 must match qwish-ipad-screenshot-2.png",
+              "ipadScreenshotReviews.3.reviewed must be true",
+              "ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot",
+              "ipadScreenshotReviews.3.sha256 must match qwish-ipad-screenshot-3.png",
+              "ipadScreenshotReviews.4.reviewed must be true",
+              "ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot",
+              "ipadScreenshotReviews.4.sha256 must match qwish-ipad-screenshot-4.png",
+              "ipadScreenshotReviews.5.reviewed must be true",
+              "ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot",
+              "ipadScreenshotReviews.5.sha256 must match qwish-ipad-screenshot-5.png"
+            ]
+          },
+          "recommendationCount": 5,
+          "recommendations": [
+            "Update App Store Review Notes so the final public HTTPS backend, test account, and StoreKit reviewer notes match this submission.",
+            "Fill ios-app-store-submission-readiness.json after human App Store Connect review, including same-run backend, build, commit, timestamps, confirmations, and screenshot sha256 bindings.",
+            "Use a final public HTTPS reviewer backend; localhost, example domains, and temporary tunnels remain rehearsal-only.",
+            "Latest App Store evidence errors: temporary tunnel backends are rehearsal-only; Review Notes evidence is incomplete; App Store submission readiness is incomplete: submission readiness ok must be true; submission readiness template must be filled by a human; submission readiness reviewedAt must be an ISO timestamp; submissionRun.submissionRunSessionId must be a real stable id; submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS; submissionRun.appBuild must be the reviewed native build; submissionRun.appCommit must be a git commit hash; submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes; submissionRun.startedAt must be an ISO timestamp; submissionRun.completedAt must be an ISO timestamp; submissionRun.appStoreConnectDraftConfirmed must be true; submissionRun.screenshotsFromSameBuildConfirmed must be true; submissionRun.reviewNotesMatchBackendConfirmed must be true; submissionRun.privacyLabelsReviewedForThisSubmission must be true; screenshotReviews.1.reviewed must be true; screenshotReviews.1.operatorNote must describe the reviewed screenshot; screenshotReviews.1.sha256 must match qwish-screenshot-1.png; screenshotReviews.2.reviewed must be true; screenshotReviews.2.operatorNote must describe the reviewed screenshot; screenshotReviews.2.sha256 must match qwish-screenshot-2.png; screenshotReviews.3.reviewed must be true; screenshotReviews.3.operatorNote must describe the reviewed screenshot; screenshotReviews.3.sha256 must match qwish-screenshot-3.png; screenshotReviews.4.reviewed must be true; screenshotReviews.4.operatorNote must describe the reviewed screenshot; screenshotReviews.4.sha256 must match qwish-screenshot-4.png; screenshotReviews.5.reviewed must be true; screenshotReviews.5.operatorNote must describe the reviewed screenshot; screenshotReviews.5.sha256 must match qwish-screenshot-5.png; ipadScreenshotReviews.1.reviewed must be true; ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.1.sha256 must match qwish-ipad-screenshot-1.png; ipadScreenshotReviews.2.reviewed must be true; ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.2.sha256 must match qwish-ipad-screenshot-2.png; ipadScreenshotReviews.3.reviewed must be true; ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.3.sha256 must match qwish-ipad-screenshot-3.png; ipadScreenshotReviews.4.reviewed must be true; ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.4.sha256 must match qwish-ipad-screenshot-4.png; ipadScreenshotReviews.5.reviewed must be true; ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.5.sha256 must match qwish-ipad-screenshot-5.png",
+            "After final App Store materials are saved, rerun ios:app-store-evidence and then ios:gate."
+          ],
+          "summary": "App Store evidence still needs final reviewer backend, screenshots, review notes, privacy labels, or same-run submission readiness fixes.",
+          "error": null
+        },
+        "errors": [
+          "temporary tunnel backends are rehearsal-only",
+          "Review Notes evidence is incomplete",
+          "App Store submission readiness is incomplete: submission readiness ok must be true; submission readiness template must be filled by a human; submission readiness reviewedAt must be an ISO timestamp; submissionRun.submissionRunSessionId must be a real stable id; submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS; submissionRun.appBuild must be the reviewed native build; submissionRun.appCommit must be a git commit hash; submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes; submissionRun.startedAt must be an ISO timestamp; submissionRun.completedAt must be an ISO timestamp; submissionRun.appStoreConnectDraftConfirmed must be true; submissionRun.screenshotsFromSameBuildConfirmed must be true; submissionRun.reviewNotesMatchBackendConfirmed must be true; submissionRun.privacyLabelsReviewedForThisSubmission must be true; screenshotReviews.1.reviewed must be true; screenshotReviews.1.operatorNote must describe the reviewed screenshot; screenshotReviews.1.sha256 must match qwish-screenshot-1.png; screenshotReviews.2.reviewed must be true; screenshotReviews.2.operatorNote must describe the reviewed screenshot; screenshotReviews.2.sha256 must match qwish-screenshot-2.png; screenshotReviews.3.reviewed must be true; screenshotReviews.3.operatorNote must describe the reviewed screenshot; screenshotReviews.3.sha256 must match qwish-screenshot-3.png; screenshotReviews.4.reviewed must be true; screenshotReviews.4.operatorNote must describe the reviewed screenshot; screenshotReviews.4.sha256 must match qwish-screenshot-4.png; screenshotReviews.5.reviewed must be true; screenshotReviews.5.operatorNote must describe the reviewed screenshot; screenshotReviews.5.sha256 must match qwish-screenshot-5.png; ipadScreenshotReviews.1.reviewed must be true; ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.1.sha256 must match qwish-ipad-screenshot-1.png; ipadScreenshotReviews.2.reviewed must be true; ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.2.sha256 must match qwish-ipad-screenshot-2.png; ipadScreenshotReviews.3.reviewed must be true; ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.3.sha256 must match qwish-ipad-screenshot-3.png; ipadScreenshotReviews.4.reviewed must be true; ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.4.sha256 must match qwish-ipad-screenshot-4.png; ipadScreenshotReviews.5.reviewed must be true; ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.5.sha256 must match qwish-ipad-screenshot-5.png"
+        ]
+      }
+    }
+  ]
+}

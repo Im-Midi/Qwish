@@ -1,0 +1,96 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesAppStoreEvidence": false,
+  "kind": "ios-app-store-submission-readiness",
+  "operator": "Codex",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "createdAt": "2026-06-13T11:23:15.842Z",
+  "reviewedAt": null,
+  "requiredSubmissionMetadata": [
+    "submissionRunSessionId",
+    "backendUrl",
+    "appBuild",
+    "appCommit",
+    "screenshotSet",
+    "privacyLabelsVersion",
+    "reviewNotesVersion",
+    "startedAt",
+    "completedAt",
+    "appStoreConnectDraftConfirmed",
+    "screenshotsFromSameBuildConfirmed",
+    "reviewNotesMatchBackendConfirmed",
+    "privacyLabelsReviewedForThisSubmission"
+  ],
+  "submissionRun": {
+    "submissionRunSessionId": "<stable id for this App Store submission review run>",
+    "backendUrl": "https://metal-ways-hunt.loca.lt",
+    "appBuild": "<bundle version/build>",
+    "appCommit": "<git commit hash of submitted native build>",
+    "screenshotSet": "docs/prelaunch/ios-app-store-screenshots-2026-06-13",
+    "privacyLabelsVersion": 1,
+    "reviewNotesVersion": "<App Store Connect draft/review notes version>",
+    "startedAt": null,
+    "completedAt": null,
+    "appStoreConnectDraftConfirmed": false,
+    "screenshotsFromSameBuildConfirmed": false,
+    "reviewNotesMatchBackendConfirmed": false,
+    "privacyLabelsReviewedForThisSubmission": false
+  },
+  "screenshotReviews": {
+    "1": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-screenshot-1.png>",
+      "operatorNote": ""
+    },
+    "2": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-screenshot-2.png>",
+      "operatorNote": ""
+    },
+    "3": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-screenshot-3.png>",
+      "operatorNote": ""
+    },
+    "4": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-screenshot-4.png>",
+      "operatorNote": ""
+    },
+    "5": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-screenshot-5.png>",
+      "operatorNote": ""
+    }
+  },
+  "ipadScreenshotReviews": {
+    "1": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-ipad-screenshot-1.png>",
+      "operatorNote": ""
+    },
+    "2": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-ipad-screenshot-2.png>",
+      "operatorNote": ""
+    },
+    "3": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-ipad-screenshot-3.png>",
+      "operatorNote": ""
+    },
+    "4": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-ipad-screenshot-4.png>",
+      "operatorNote": ""
+    },
+    "5": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-ipad-screenshot-5.png>",
+      "operatorNote": ""
+    }
+  },
+  "instructions": "Set ok=true and template=false only after App Store Connect draft, final HTTPS reviewer backend, screenshots, privacy labels, Review Notes, native build, git commit, timestamps, and per-screenshot SHA256 bindings are human-reviewed for the same submission run."
+}

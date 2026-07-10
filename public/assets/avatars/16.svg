@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- 16: 教育局女 深蓝制服、徽章、短发 -->
+  <rect width="64" height="64" fill="#f5fff8"/>
+  <!-- 短发 干练 -->
+  <rect x="18" y="12" width="28" height="4" fill="#2a1a10"/>
+  <rect x="16" y="16" width="32" height="8" fill="#2a1a10"/>
+  <rect x="14" y="20" width="6" height="6" fill="#2a1a10"/>
+  <rect x="44" y="20" width="6" height="6" fill="#2a1a10"/>
+  <!-- 制服帽顶 -->
+  <rect x="14" y="10" width="36" height="4" fill="#1a3060"/>
+  <rect x="14" y="14" width="36" height="2" fill="#0a2050"/>
+  <!-- 徽章 -->
+  <rect x="30" y="11" width="4" height="2" fill="#f0d050"/>
+  <!-- 刘海 -->
+  <rect x="20" y="22" width="10" height="4" fill="#2a1a10"/>
+  <!-- 脸 -->
+  <rect x="20" y="22" width="24" height="18" fill="#f5d6b0"/>
+  <rect x="30" y="22" width="14" height="4" fill="#f5d6b0"/>
+  <!-- 眼 -->
+  <rect x="24" y="28" width="4" height="3" fill="#222"/>
+  <rect x="36" y="28" width="4" height="3" fill="#222"/>
+  <!-- 嘴 -->
+  <rect x="28" y="36" width="8" height="2" fill="#a04040"/>
+  <!-- 脖子 -->
+  <rect x="28" y="40" width="8" height="4" fill="#f5d6b0"/>
+  <!-- 深蓝制服 -->
+  <rect x="14" y="44" width="36" height="20" fill="#1a3060"/>
+  <rect x="10" y="44" width="4" height="10" fill="#1a3060"/>
+  <rect x="50" y="44" width="4" height="10" fill="#1a3060"/>
+  <rect x="26" y="44" width="12" height="3" fill="#0a2050"/>
+  <!-- 肩章 -->
+  <rect x="14" y="44" width="6" height="3" fill="#f0d050"/>
+  <rect x="44" y="44" width="6" height="3" fill="#f0d050"/>
+  <!-- 胸前徽章 -->
+  <rect x="20" y="50" width="4" height="5" fill="#f0d050"/>
+  <rect x="21" y="51" width="2" height="3" fill="#c8a020"/>
+  <!-- 扣子 -->
+  <rect x="31" y="50" width="2" height="2" fill="#f0d050"/>
+  <rect x="31" y="56" width="2" height="2" fill="#f0d050"/>
+</svg>

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "planFile": "docs/E2E_TEST_PLAN.md",
+  "artifactDirPattern": "docs/prelaunch/manual-e2e-artifacts-YYYY-MM-DD",
+  "requiredExtensions": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".mp4",
+    ".mov"
+  ],
+  "cases": [
+    {
+      "id": "E2E-PP-HP-01",
+      "title": "新用户注册直接进首页（不绑定）",
+      "artifactBasename": "E2E-PP-HP-01"
+    },
+    {
+      "id": "E2E-PP-HP-02",
+      "title": "onboardingPrimary 开新手球",
+      "artifactBasename": "E2E-PP-HP-02"
+    },
+    {
+      "id": "E2E-PP-HP-03",
+      "title": "学习训练 10 题 → 升级",
+      "artifactBasename": "E2E-PP-HP-03"
+    },
+    {
+      "id": "E2E-PP-HP-04",
+      "title": "答错题 → 错题本复习",
+      "artifactBasename": "E2E-PP-HP-04"
+    },
+    {
+      "id": "E2E-PP-HP-05",
+      "title": "学习副本\"语文书院\"自动滚动 + 通关",
+      "artifactBasename": "E2E-PP-HP-05"
+    },
+    {
+      "id": "E2E-PP-HP-06",
+      "title": "野外初心草地 → PK 赢 → 捕捉",
+      "artifactBasename": "E2E-PP-HP-06"
+    },
+    {
+      "id": "E2E-PP-HP-07",
+      "title": "古代遗迹 → 寻找已进化 → 失败 → 剩余次数",
+      "artifactBasename": "E2E-PP-HP-07"
+    },
+    {
+      "id": "E2E-PP-HP-08",
+      "title": "失败 3 次 → 三按钮全锁",
+      "artifactBasename": "E2E-PP-HP-08"
+    },
+    {
+      "id": "E2E-PP-HP-09",
+      "title": "仓库切换 active → 学习用新 active",
+      "artifactBasename": "E2E-PP-HP-09"
+    },
+    {
+      "id": "E2E-PP-HP-10",
+      "title": "sidebar 改用户名 + 重名 409",
+      "artifactBasename": "E2E-PP-HP-10"
+    },
+    {
+      "id": "E2E-PP-HP-11",
+      "title": "图鉴 438 原创精灵 + 18 type 分组",
+      "artifactBasename": "E2E-PP-HP-11"
+    },
+    {
+      "id": "E2E-PP-HP-12",
+      "title": "每日签到 + 连胜阶梯",
+      "artifactBasename": "E2E-PP-HP-12"
+    },
+    {
+      "id": "E2E-PP-HP-13",
+      "title": "周末双倍 banner",
+      "artifactBasename": "E2E-PP-HP-13"
+    },
+    {
+      "id": "E2E-PP-HP-14",
+      "title": "view 切换保持 PC 布局",
+      "artifactBasename": "E2E-PP-HP-14"
+    },
+    {
+      "id": "E2E-PP-HP-15",
+      "title": "注销 → 重登 → state 恢复",
+      "artifactBasename": "E2E-PP-HP-15"
+    }
+  ]
+}

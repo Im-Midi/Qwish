@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#7c3aed" />
+  <title>用户协议 · 校园宠物-Qwish</title>
+  <!--
+    v1.4.26 许斌（iOS 合规 P0）：
+    App Store 审核硬性要求每个 app 必须提供可外链访问的"用户协议 / EULA"页面，
+    通常会与 Apple 标准 EULA 并列展示。本文件覆盖：注册同意、虚拟商品、平台退款、
+    AI 出题免责、退款与争议解决。与 privacy.html 共享视觉骨架，便于审核 reviewer 快速理解。
+    生效日期 2026-05-26 · 版本 v1.1
+  -->
+  <style>
+    :root {
+      --pp-brand-1: #7c3aed;
+      --pp-brand-2: #ec4899;
+      --pp-ink: #1f2937;
+      --pp-ink-soft: #4b5563;
+      --pp-muted: #6b7280;
+      --pp-bg: #faf5ff;
+      --pp-card: #ffffff;
+      --pp-border: #ede9fe;
+      --pp-accent-soft: #fdf2f8;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--pp-bg); color: var(--pp-ink); }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+                   "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC",
+                   "WenQuanYi Micro Hei", Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background: linear-gradient(135deg, var(--pp-brand-1), var(--pp-brand-2));
+      color: #fff;
+      padding: 12px 16px;
+      display: flex; align-items: center; justify-content: space-between;
+      box-shadow: 0 2px 12px rgba(124, 58, 237, .25);
+    }
+    .topbar h1 { margin: 0; font-size: 17px; font-weight: 700; letter-spacing: .5px; }
+    .topbar .back {
+      background: rgba(255,255,255,.18);
+      border: 1px solid rgba(255,255,255,.35);
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 18px 80px; }
+    .meta-card {
+      background: var(--pp-card);
+      border: 1px solid var(--pp-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+      box-shadow: 0 1px 3px rgba(124,58,237,.06);
+    }
+    .meta-card .badge {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--pp-brand-1), var(--pp-brand-2));
+      color: #fff;
+      font-size: 11px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: .5px;
+      margin-right: 6px;
+    }
+    .meta-card .meta-line { color: var(--pp-muted); font-size: 13px; margin: 4px 0 0; }
+    h2 {
+      font-size: 17px;
+      color: var(--pp-brand-1);
+      margin: 28px 0 10px;
+      padding-left: 10px;
+      border-left: 4px solid var(--pp-brand-2);
+      line-height: 1.4;
+    }
+    h3 { font-size: 15px; color: var(--pp-ink); margin: 16px 0 6px; }
+    p, li { color: var(--pp-ink-soft); }
+    p { margin: 8px 0; }
+    ul { padding-left: 22px; margin: 8px 0; }
+    li { margin: 4px 0; }
+    strong { color: var(--pp-ink); }
+    .callout {
+      background: var(--pp-accent-soft);
+      border-left: 3px solid var(--pp-brand-2);
+      padding: 10px 14px;
+      border-radius: 0 10px 10px 0;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+    .warn {
+      background: #fef3c7;
+      border-left: 3px solid #f59e0b;
+      padding: 10px 14px;
+      border-radius: 0 10px 10px 0;
+      margin: 12px 0;
+      font-size: 14px;
+      color: #92400e;
+    }
+    .contact {
+      background: var(--pp-card);
+      border: 1px dashed var(--pp-brand-2);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 18px;
+      font-size: 14px;
+    }
+    .contact code { background: #fce7f3; padding: 1px 6px; border-radius: 4px; color: var(--pp-brand-1); }
+    footer { text-align: center; color: var(--pp-muted); font-size: 12px; margin-top: 40px; }
+    @media (max-width: 480px) { main { padding: 16px 14px 60px; } h2 { font-size: 16px; } body { font-size: 14px; } }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --pp-ink: #e5e7eb; --pp-ink-soft: #cbd5e1; --pp-muted: #94a3b8;
+        --pp-bg: #1a1430; --pp-card: #251a40; --pp-border: #3b2a5e;
+        --pp-accent-soft: #2a1d4a;
+      }
+      .warn { background: #4a3000; color: #fcd34d; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <h1>用户协议</h1>
+    <a class="back" href="/" aria-label="返回 app">← 返回 app</a>
+  </header>
+
+  <main>
+    <div class="meta-card">
+      <span class="badge">校园宠物-Qwish</span>
+      <span class="badge" style="background:#10b981">版本 v1.1</span>
+      <div class="meta-line">生效日期：2026 年 5 月 26 日</div>
+      <div class="meta-line">最后更新：2026 年 7 月 10 日</div>
+      <div class="meta-line">本协议是您与本服务运营方之间具有法律约束力的电子合同</div>
+    </div>
+
+    <div class="warn">
+      <strong>请您审慎阅读、充分理解本协议各条款</strong>，特别是免除或者限制责任条款、争议解决条款。如您不同意本协议任一条款，请<strong>不要注册或使用</strong>本服务。
+    </div>
+
+    <h2>1. 接受条款</h2>
+    <p>1.1 您在本服务注册账号或继续以任何方式使用本服务，即视为您已完整阅读、理解并同意接受本协议全部条款，以及《隐私政策》《社区行为公约》等附属规则。</p>
+    <p>1.2 若您是未满 18 周岁的未成年人，应在法定监护人陪同下阅读，并由监护人代为做出是否同意的决定。监护人未同意的，请立即停止使用。</p>
+    <p>1.3 我们有权根据国家法律法规变化与运营需要调整本协议。修改后将在 /terms 页面公示，重大变更会通过 app 内 banner 与邮件通知您；公示 7 日后继续使用即视为接受。</p>
+
+    <h2>2. 服务描述</h2>
+    <p>2.1 校园宠物-Qwish 是一款<strong>教育游戏化产品</strong>，主要功能包括：</p>
+    <ul>
+      <li>AI 智能出题与答题闯关（语文 / 数学 / 英语 / 科学 / 历史 / 地理等学科）；</li>
+      <li>精灵收集、培育、进化、对战；</li>
+      <li>装备掉落与角色养成；</li>
+      <li>知识天梯排位与世界排行榜；</li>
+      <li>会员服务与虚拟商品购买；</li>
+      <li>校园版扩展：班级、教师批改、教育局监管视图。</li>
+    </ul>
+    <p>2.2 本服务定位为<strong>学习辅助工具</strong>，不替代正规学校教育。题目质量受 AI 模型局限性影响，请以教材与教师讲解为准。</p>
+
+    <h2>3. 用户行为规范</h2>
+    <p>3.1 您承诺<strong>不</strong>从事下列行为：</p>
+    <ul>
+      <li>使用脚本、外挂、模拟器、抓包改包、第三方助手等技术手段刷题、刷星辉、刷排行榜；</li>
+      <li>注册低俗、政治敏感、侮辱性、广告导流性质的用户名 / 昵称；</li>
+      <li>盗用他人手机号注册或冒充他人身份；</li>
+      <li>买卖、出租、转借、共享账号；</li>
+      <li>对服务器发起 DDoS / SQL 注入 / XSS 等恶意攻击；</li>
+      <li>反编译、逆向工程、抓取我们的题库 / 精灵数据用于商业用途；</li>
+      <li>利用本服务从事任何违反中华人民共和国法律法规的活动。</li>
+    </ul>
+    <p>3.2 违反上述规范的，我们有权在法律允许范围内<strong>冻结账号、停止服务并回收通过违规行为取得的虚拟资产</strong>，并保留追究法律责任的权利。账号处置不影响用户依据适用法律或实际购买平台规则享有的退款、申诉等权利。</p>
+
+    <h2>4. 账号安全</h2>
+    <ul>
+      <li>账号与密码由您自行设置与保管，因您自身原因（密码泄露、转告他人）造成的损失由您本人承担。</li>
+      <li>同一账号最多允许 3 台设备并发登录；超出时最早登录的设备将被强制下线。</li>
+      <li>发现账号异常请立即通过客服邮箱申诉，我们将协助冻结与找回。</li>
+      <li>账号长期休眠（连续 24 个月未登录）的，我们有权回收账号；回收前会通过预留手机号通知。</li>
+    </ul>
+
+    <h2>5. 虚拟商品与会员服务</h2>
+    <p>5.1 本服务提供以下付费内容（统称"虚拟商品"）：</p>
+    <ul>
+      <li>V1 / V2 / V3 三档限时会员，具体价格与服务期以购买页面和 App Store 支付确认页为准；</li>
+      <li>金币包、改名卡、星辉商城套装等一次性虚拟道具。</li>
+    </ul>
+    <p>5.2 虚拟商品开通或发放后<strong>不可转让、不可提现</strong>。退款申请由实际购买平台依其规则和适用法律处理；通过 Apple In-App Purchase 完成的订单，应通过 Apple 提供的退款渠道提交申请。我们会依据平台退款、撤销或退款撤回通知同步订单与对应权益。</p>
+    <ul>
+      <li>疑似未成年人未经监护人同意的消费，监护人可联系支持团队核对账号与订单，并按实际购买平台流程申请退款；</li>
+      <li>因系统故障导致重复扣款、未发货或服务异常的，用户可联系支持团队处理；平台订单的最终退款结果以购买平台决定为准。</li>
+    </ul>
+    <p>5.3 当前 V1 / V2 / V3 会员均按非续期商品提供，到期不会自动续费。若未来提供自动续期订阅，将在购买前明确展示周期和价格，并由用户在对应购买平台的订阅管理中管理或取消。</p>
+    <p>5.4 我们保留调整虚拟商品价格、配置、玩法的权利，但已购买的当期权益不受影响。</p>
+
+    <h2>6. 知识产权</h2>
+    <p>6.1 本服务中所有内容（精灵形象、UI 设计、题库题目、装备图标、品牌名称"校园宠物-Qwish"、Logo、文案、声音、动画等）的著作权、商标权、专利权及其他知识产权，均归本服务运营方或合法授权方所有。</p>
+    <p>6.2 您因使用本服务而创作的内容（昵称、好友消息、错题笔记等），其著作权归您所有；但您授予我方一项<strong>免费、非独家、可转授权的全球许可</strong>，用于在本服务范围内展示、缓存、传输该内容。</p>
+    <p>6.3 未经书面授权，您不得复制、传播、销售、商业化使用我方的任何内容。</p>
+
+    <h2>7. 服务变更与终止</h2>
+    <ul>
+      <li>我们保留随时升级、调整、暂停或终止部分 / 全部服务的权利，重大调整提前 7 日通过 app 内公告告知。</li>
+      <li>如您违反本协议第 3 节，我们有权立即终止对您的服务，无需事先通知。</li>
+      <li>您也可以随时通过"删除账号"功能终止服务（详见《隐私政策》第 7 节）。</li>
+      <li>服务终止后，您账号下的虚拟资产将被清除，<strong>不予折现或赔偿</strong>。</li>
+    </ul>
+
+    <h2>8. 免责声明</h2>
+    <p>在法律允许的最大范围内，我们对以下情形<strong>不承担</strong>责任：</p>
+    <ul>
+      <li><strong>AI 出题准确性</strong>：题目由 AI 模型生成，虽经多重校验仍可能存在表述瑕疵或答案争议。题目仅供学习参考，重要考试请以教材 / 教师讲解为准；您可在"错题反馈"提交质疑，我们会人工复核。</li>
+      <li><strong>第三方服务故障</strong>：Apple IAP、AI 模型服务、CDN 等第三方服务的可用性不在我方控制范围。</li>
+      <li><strong>网络与设备问题</strong>：因您本地网络、设备性能、操作系统兼容性导致的体验问题。</li>
+      <li><strong>不可抗力</strong>：自然灾害、战争、政府行为、停电、网络故障、黑客攻击等。</li>
+      <li><strong>用户自身行为</strong>：因您违反协议或不当使用本服务造成的损失。</li>
+    </ul>
+    <div class="callout">
+      <strong>本服务以"现状"提供</strong>，我们不作明示或暗示的任何担保，包括但不限于适销性、特定用途适用性、不侵权等担保。
+    </div>
+
+    <h2>9. 争议解决</h2>
+    <ul>
+      <li>本协议的订立、效力、解释、履行均适用<strong>中华人民共和国法律</strong>（不含港澳台地区法律）。</li>
+      <li>因本协议或本服务引起的或与之相关的任何争议，双方应首先友好协商解决；协商不成的，任何一方均可提交至<strong>北京仲裁委员会</strong>，按照其届时有效的仲裁规则进行仲裁，仲裁裁决为终局裁决，对双方均有约束力。</li>
+      <li>未成年用户与其监护人对本协议有异议的，可向当地未成年人保护机构或法院寻求救济。</li>
+    </ul>
+
+    <h2>10. 联系方式</h2>
+    <div class="contact">
+      <p style="margin-top:0"><strong>运营主体</strong>：Qwish App Store Connect 中展示的销售方 / 提供方。</p>
+      <p><strong>客服入口</strong>：App 内「用户反馈」页面，或 App Store 产品页展示的 Support URL。</p>
+      <p><strong>ICP备案状态</strong>：当前预发布演练不面向中国大陆公网经营性访问；正式启用中国大陆网站域名前，将依法完成备案并在本页更新备案号。</p>
+      <p><strong>办公地址</strong>：以上架时 App Store Connect 法律主体资料为准。</p>
+      <p style="margin-bottom:0; color: var(--pp-muted); font-size: 13px;">客服工作时间：工作日 9:00-18:00（法定节假日除外）</p>
+    </div>
+
+    <footer>
+      © 2026 校园宠物-Qwish · 本协议受中华人民共和国法律管辖
+    </footer>
+  </main>
+</body>
+</html>

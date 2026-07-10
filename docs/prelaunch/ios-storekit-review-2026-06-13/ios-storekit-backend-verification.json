@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "kind": "ios-storekit-backend-verification",
+  "operator": "Codex",
+  "device": "iPhone simulator/device/TestFlight sandbox",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "createdAt": "2026-06-13T11:10:58.328Z",
+  "sourceOfTruth": "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+  "localStoreKit": "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+  "productIds": [],
+  "requiredFields": [
+    "ok=true",
+    "reviewedAt",
+    "productId",
+    "transactionId",
+    "originalTransactionId",
+    "orderId",
+    "signedTransactionInfoSubmitted=true",
+    "productIdMatched=true",
+    "transactionIdMatched=true",
+    "originalTransactionIdMatched=true",
+    "backendVerified=true",
+    "fulfilled=true",
+    "idempotencyReviewed=true or alreadyPaid/duplicate replay proof"
+  ],
+  "notes": [
+    "Record backend Apple IAP receipt verification, StoreKit 2 transaction metadata cross-check, and fulfillment proof."
+  ],
+  "productId": null,
+  "transactionId": null,
+  "originalTransactionId": null,
+  "orderId": null,
+  "signedTransactionInfoSubmitted": false,
+  "productIdMatched": false,
+  "transactionIdMatched": false,
+  "originalTransactionIdMatched": false,
+  "backendVerified": false,
+  "fulfilled": false,
+  "idempotencyReviewed": false
+}

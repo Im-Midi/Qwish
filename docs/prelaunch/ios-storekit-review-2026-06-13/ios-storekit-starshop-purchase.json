@@ -1,0 +1,58 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "kind": "ios-storekit-starshop-purchase",
+  "operator": "Codex",
+  "device": "iPhone simulator/device/TestFlight sandbox",
+  "backendUrl": "https://metal-ways-hunt.loca.lt",
+  "createdAt": "2026-06-13T11:10:58.325Z",
+  "sourceOfTruth": "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+  "localStoreKit": "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+  "productIds": [
+    "com.qwish.starshop.set.common"
+  ],
+  "requiredFields": [
+    "ok=true",
+    "reviewedAt",
+    "productIds or productId",
+    "transactionId + originalTransactionId + orderId",
+    "signedTransactionInfoCaptured=true",
+    "delivered=true",
+    "fulfillment proof fields",
+    "idempotencyReviewed=true"
+  ],
+  "notes": [
+    "Record StoreKit 2 purchase transaction metadata and backend delivery result."
+  ],
+  "productId": "com.qwish.starshop.set.common",
+  "transactionId": null,
+  "originalTransactionId": null,
+  "orderId": null,
+  "signedTransactionInfoCaptured": false,
+  "fulfillmentContract": {
+    "kind": "starShopSet",
+    "setId": "star-shop-common",
+    "idempotencyRequired": true,
+    "proofFields": [
+      "transactionId",
+      "originalTransactionId",
+      "orderId",
+      "setId",
+      "inventoryItemIds"
+    ]
+  },
+  "fulfillment": {
+    "productId": "com.qwish.starshop.set.common",
+    "transactionId": null,
+    "originalTransactionId": null,
+    "orderId": null,
+    "signedTransactionInfoCaptured": false,
+    "fulfilled": false,
+    "idempotencyReviewed": false,
+    "setId": "star-shop-common",
+    "inventoryItemIds": []
+  },
+  "delivered": false
+}

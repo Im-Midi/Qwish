@@ -1,0 +1,301 @@
+{
+  "ok": true,
+  "status": "review-board-ready",
+  "createdAt": "2026-06-05T17:06:07.686Z",
+  "notLaunchEvidence": true,
+  "replacesManualEvidence": false,
+  "replacesManualSignoff": false,
+  "requiresHumanRun": true,
+  "requiresLaunchReadiness": true,
+  "readinessReviewMatrix": [
+    {
+      "key": "zodiacWildCaptureBlocked",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-07"
+      ],
+      "evidence": "Wild encounter/catch review confirms the 12 zodiac pets never appear as catchable wild targets."
+    },
+    {
+      "key": "wildCaptureUsesUnifiedRules",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-08"
+      ],
+      "evidence": "Wild catch and quota behavior use the unified post-v1 rules with no legacy v1 branch."
+    },
+    {
+      "key": "zeroGifRuntimeConfirmed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-11"
+      ],
+      "evidence": "Onboarding, battle/catch, and pokedex animation review show WebP sheet/CSS step runtime with no GIF dependency."
+    },
+    {
+      "key": "webpSheetCssStepsConfirmed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-11"
+      ],
+      "evidence": "Motion uses snapped WebP sheet frames instead of fake rotating-layer WebP or GIF playback."
+    },
+    {
+      "key": "shopGachaMacBookAirFitConfirmed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "MacBook Air 1440x800 run confirms shop and gacha primary controls, images, and disclosures remain visible."
+    },
+    {
+      "key": "gachaUiQualityReviewed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Gacha screen visual hierarchy, draw controls, result reveal, and probability copy are readable and not confusing."
+    },
+    {
+      "key": "assetLinksRendered",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-09",
+        "E2E-PP-HP-11",
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Starter, warehouse, pokedex, shop, and gacha assets render from valid local links without broken images."
+    },
+    {
+      "key": "animationVisualQualityReviewed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-11",
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Movement, capture, battle, pokedex, and gacha animation quality has no ghosting, black-line artifact, blur, or jitter."
+    },
+    {
+      "key": "rewardQuotaMathReviewed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-03",
+        "E2E-PP-HP-05",
+        "E2E-PP-HP-07",
+        "E2E-PP-HP-08",
+        "E2E-PP-HP-12",
+        "E2E-PP-HP-13"
+      ],
+      "evidence": "Exp, coins, item rewards, daily quota, streak, and weekend multiplier numbers match the expected product rules."
+    },
+    {
+      "key": "brokenImages",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-09",
+        "E2E-PP-HP-11",
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Must remain false after checking starter, warehouse, pokedex, shop, and gacha images."
+    },
+    {
+      "key": "oversizedShopOrGachaLayout",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Must remain false after MacBook Air 1440x800 shop/gacha review."
+    },
+    {
+      "key": "gachaUiConfusing",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Must remain false after checking draw entry, probability text, result state, and post-draw recovery."
+    },
+    {
+      "key": "gifRuntimeDependency",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-11"
+      ],
+      "evidence": "Must remain false after confirming no runtime GIF use in visible pet animation paths."
+    },
+    {
+      "key": "zodiacWildCaptureAllowed",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-07"
+      ],
+      "evidence": "Must remain false after wild encounter/catch review."
+    },
+    {
+      "key": "animationGhostingOrBlackLine",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-09",
+        "E2E-PP-HP-11",
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Must remain false after checking sprite eyes/edges, catch effects, battle effects, and gacha reveal frames."
+    },
+    {
+      "key": "rewardOrQuotaMismatch",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-03",
+        "E2E-PP-HP-05",
+        "E2E-PP-HP-07",
+        "E2E-PP-HP-08",
+        "E2E-PP-HP-12",
+        "E2E-PP-HP-13"
+      ],
+      "evidence": "Must remain false after reward and quota math review."
+    }
+  ],
+  "operator": "Codex",
+  "url": "https://metal-ways-hunt.loca.lt",
+  "browser": "Chrome headless / MacBook Air candidate",
+  "dateLabel": "2026-06-05",
+  "boardFile": "docs/prelaunch/manual-e2e-review-board-2026-06-05.html",
+  "reportFile": "docs/prelaunch/manual-e2e-review-board-2026-06-05.json",
+  "artifactDir": "docs/prelaunch/manual-e2e-artifacts-2026-06-05",
+  "candidateDir": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local",
+  "readinessFile": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/manual-e2e-launch-readiness.json",
+  "readinessDraftWritten": true,
+  "readinessDraftPreserved": false,
+  "formalArtifactsPresent": 0,
+  "candidateArtifactsPresent": 15,
+  "requiredCases": 15,
+  "artifactManifest": {
+    "ok": true,
+    "file": "docs/E2E_ARTIFACT_MANIFEST.json",
+    "errors": []
+  },
+  "cases": [
+    {
+      "id": "E2E-PP-HP-01",
+      "title": "新用户注册直接进首页（不绑定）",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-01.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-01.png"
+    },
+    {
+      "id": "E2E-PP-HP-02",
+      "title": "onboardingPrimary 开新手球",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-02.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-02.png"
+    },
+    {
+      "id": "E2E-PP-HP-03",
+      "title": "学习训练 10 题 → 升级",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-03.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-03.png"
+    },
+    {
+      "id": "E2E-PP-HP-04",
+      "title": "答错题 → 错题本复习",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-04.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-04.png"
+    },
+    {
+      "id": "E2E-PP-HP-05",
+      "title": "学习副本\"语文书院\"自动滚动 + 通关",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-05.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-05.png"
+    },
+    {
+      "id": "E2E-PP-HP-06",
+      "title": "野外初心草地 → PK 赢 → 捕捉",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-06.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-06.png"
+    },
+    {
+      "id": "E2E-PP-HP-07",
+      "title": "古代遗迹 → 寻找已进化 → 失败 → 剩余次数",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-07.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-07.png"
+    },
+    {
+      "id": "E2E-PP-HP-08",
+      "title": "失败 3 次 → 三按钮全锁",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-08.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-08.png"
+    },
+    {
+      "id": "E2E-PP-HP-09",
+      "title": "仓库切换 active → 学习用新 active",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-09.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-09.png"
+    },
+    {
+      "id": "E2E-PP-HP-10",
+      "title": "sidebar 改用户名 + 重名 409",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-10.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-10.png"
+    },
+    {
+      "id": "E2E-PP-HP-11",
+      "title": "图鉴 438 原创精灵 + 18 type 分组",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-11.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-11.png"
+    },
+    {
+      "id": "E2E-PP-HP-12",
+      "title": "每日签到 + 连胜阶梯",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-12.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-12.png"
+    },
+    {
+      "id": "E2E-PP-HP-13",
+      "title": "周末双倍 banner",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-13.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-13.png"
+    },
+    {
+      "id": "E2E-PP-HP-14",
+      "title": "view 切换保持 PC 布局",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-14.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-14.png"
+    },
+    {
+      "id": "E2E-PP-HP-15",
+      "title": "注销 → 重登 → state 恢复",
+      "expectedFormal": "docs/prelaunch/manual-e2e-artifacts-2026-06-05/E2E-PP-HP-15.png",
+      "formalArtifact": null,
+      "candidateArtifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-15.png"
+    }
+  ],
+  "finalCommand": "npm run prelaunch:manual-e2e-evidence -- --operator \"Codex\" --url https://metal-ways-hunt.loca.lt --browser \"Chrome headless / MacBook Air candidate\" --operator-checklist docs/prelaunch/manual-e2e-operator-checklist-2026-06-05.md --all-pass --animation-reviewed --rewards-reviewed --feel-reviewed --artifact-dir docs/prelaunch/manual-e2e-artifacts-2026-06-05 --require-artifacts --notes \"artifacts: docs/prelaunch/manual-e2e-artifacts-2026-06-05/; launch readiness: manual-e2e-launch-readiness.json\" --report docs/prelaunch/manual-e2e-evidence-2026-06-05.json --json",
+  "shaBindingCommand": "for f in \\\n  E2E-PP-HP-01.png \\\n  E2E-PP-HP-02.png \\\n  E2E-PP-HP-03.png \\\n  E2E-PP-HP-04.png \\\n  E2E-PP-HP-05.png \\\n  E2E-PP-HP-06.png \\\n  E2E-PP-HP-07.png \\\n  E2E-PP-HP-08.png \\\n  E2E-PP-HP-09.png \\\n  E2E-PP-HP-10.png \\\n  E2E-PP-HP-11.png \\\n  E2E-PP-HP-12.png \\\n  E2E-PP-HP-13.png \\\n  E2E-PP-HP-14.png \\\n  E2E-PP-HP-15.png\ndo\n  shasum -a 256 \"docs/prelaunch/manual-e2e-artifacts-2026-06-05/$f\"\ndone",
+  "errors": []
+}

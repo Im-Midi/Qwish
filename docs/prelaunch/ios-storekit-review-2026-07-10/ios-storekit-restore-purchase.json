@@ -1,0 +1,23 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "kind": "ios-storekit-restore-purchase",
+  "operator": "NG",
+  "device": "Pending Xcode 26 iPhone simulator",
+  "backendUrl": "https://qwish.example.com",
+  "createdAt": "2026-07-10T00:49:27.885Z",
+  "sourceOfTruth": "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+  "localStoreKit": "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+  "productIds": [],
+  "requiredFields": [
+    "ok=true",
+    "reviewedAt",
+    "restoredProductIds or productIds"
+  ],
+  "notes": [
+    "Record StoreKit current entitlements or restore purchases result."
+  ],
+  "restoredProductIds": []
+}

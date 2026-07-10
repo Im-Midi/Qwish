@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- 5: 高中男生 校服、眼镜、认真 -->
+  <rect width="64" height="64" fill="#f5fff8"/>
+  <!-- 头发 -->
+  <rect x="18" y="10" width="28" height="4" fill="#1a1a1a"/>
+  <rect x="16" y="14" width="32" height="8" fill="#1a1a1a"/>
+  <rect x="16" y="22" width="4" height="4" fill="#1a1a1a"/>
+  <rect x="44" y="22" width="4" height="4" fill="#1a1a1a"/>
+  <!-- 脸 -->
+  <rect x="20" y="22" width="24" height="18" fill="#fde7c8"/>
+  <!-- 眼镜框 -->
+  <rect x="22" y="27" width="8" height="6" fill="none" stroke="#222" stroke-width="1"/>
+  <rect x="22" y="27" width="8" height="1" fill="#222"/>
+  <rect x="22" y="32" width="8" height="1" fill="#222"/>
+  <rect x="22" y="28" width="1" height="4" fill="#222"/>
+  <rect x="29" y="28" width="1" height="4" fill="#222"/>
+  <rect x="34" y="27" width="8" height="1" fill="#222"/>
+  <rect x="34" y="32" width="8" height="1" fill="#222"/>
+  <rect x="34" y="28" width="1" height="4" fill="#222"/>
+  <rect x="41" y="28" width="1" height="4" fill="#222"/>
+  <rect x="30" y="29" width="4" height="1" fill="#222"/>
+  <!-- 眼 -->
+  <rect x="24" y="29" width="3" height="3" fill="#222"/>
+  <rect x="36" y="29" width="3" height="3" fill="#222"/>
+  <!-- 嘴 认真 -->
+  <rect x="28" y="36" width="8" height="2" fill="#a04040"/>
+  <!-- 脖子 -->
+  <rect x="28" y="40" width="8" height="4" fill="#fde7c8"/>
+  <!-- 深蓝校服 -->
+  <rect x="16" y="44" width="32" height="20" fill="#2a4068"/>
+  <rect x="12" y="44" width="4" height="10" fill="#2a4068"/>
+  <rect x="48" y="44" width="4" height="10" fill="#2a4068"/>
+  <!-- 领带 -->
+  <rect x="30" y="44" width="4" height="14" fill="#c83838"/>
+  <rect x="29" y="44" width="6" height="2" fill="#c83838"/>
+</svg>

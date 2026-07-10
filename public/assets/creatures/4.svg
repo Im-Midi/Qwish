@@ -1,0 +1,87 @@
+<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <!-- 电光鼠·电 重制版 闪电小老鼠 chibi 32x32 栅格 每块 3x3 -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" dur="1.8s" repeatCount="indefinite"/>
+    <!-- 左闪电耳朵 之字形 -->
+    <rect x="21" y="9" width="3" height="6" fill="#806020"/>
+    <rect x="24" y="6" width="3" height="9" fill="#806020"/>
+    <rect x="27" y="12" width="3" height="6" fill="#806020"/>
+    <rect x="24" y="9" width="3" height="6" fill="#c09040"/>
+    <rect x="27" y="15" width="3" height="3" fill="#c09040"/>
+    <rect x="24" y="12" width="3" height="3" fill="#ffd820"/>
+    <!-- 右闪电耳朵 -->
+    <rect x="69" y="12" width="3" height="6" fill="#806020"/>
+    <rect x="72" y="6" width="3" height="9" fill="#806020"/>
+    <rect x="75" y="9" width="3" height="6" fill="#806020"/>
+    <rect x="72" y="9" width="3" height="6" fill="#c09040"/>
+    <rect x="69" y="15" width="3" height="3" fill="#c09040"/>
+    <rect x="72" y="12" width="3" height="3" fill="#ffd820"/>
+    <!-- 头深棕轮廓 -->
+    <rect x="21" y="21" width="3" height="24" fill="#806020"/>
+    <rect x="72" y="21" width="3" height="24" fill="#806020"/>
+    <rect x="24" y="18" width="48" height="3" fill="#806020"/>
+    <rect x="24" y="45" width="48" height="3" fill="#806020"/>
+    <!-- 头主体黄 -->
+    <rect x="24" y="21" width="48" height="24" fill="#ffd820"/>
+    <!-- 头顶亮黄高光 -->
+    <rect x="27" y="21" width="42" height="3" fill="#ffe860"/>
+    <rect x="30" y="24" width="9" height="3" fill="#ffe860"/>
+    <!-- 棕色之字闪电纹身体侧 -->
+    <rect x="24" y="42" width="3" height="3" fill="#c09040"/>
+    <rect x="69" y="42" width="3" height="3" fill="#c09040"/>
+    <!-- 左眼眶 -->
+    <rect x="30" y="27" width="9" height="9" fill="#1a0808"/>
+    <rect x="33" y="30" width="6" height="6" fill="#ffffff"/>
+    <rect x="33" y="30" width="6" height="6" fill="#6030c0"/>
+    <rect x="33" y="30" width="3" height="3" fill="#ffffff"/>
+    <rect x="36" y="33" width="3" height="3" fill="#1a0840"/>
+    <!-- 右眼眶 -->
+    <rect x="57" y="27" width="9" height="9" fill="#1a0808"/>
+    <rect x="57" y="30" width="6" height="6" fill="#6030c0"/>
+    <rect x="57" y="30" width="3" height="3" fill="#ffffff"/>
+    <rect x="60" y="33" width="3" height="3" fill="#1a0840"/>
+    <!-- 红腮 带电感 -->
+    <rect x="24" y="36" width="6" height="6" fill="#e02020"/>
+    <rect x="27" y="36" width="3" height="3" fill="#ff5050"/>
+    <rect x="66" y="36" width="6" height="6" fill="#e02020"/>
+    <rect x="66" y="36" width="3" height="3" fill="#ff5050"/>
+    <!-- 嘴 小 w -->
+    <rect x="42" y="39" width="3" height="3" fill="#1a0808"/>
+    <rect x="45" y="42" width="6" height="3" fill="#1a0808"/>
+    <rect x="51" y="39" width="3" height="3" fill="#1a0808"/>
+    <!-- 身体小 chibi -->
+    <rect x="30" y="48" width="3" height="18" fill="#806020"/>
+    <rect x="63" y="48" width="3" height="18" fill="#806020"/>
+    <rect x="33" y="66" width="30" height="3" fill="#806020"/>
+    <rect x="33" y="48" width="30" height="18" fill="#ffd820"/>
+    <rect x="36" y="51" width="24" height="3" fill="#ffe860"/>
+    <!-- 身体之字闪电纹 棕 -->
+    <rect x="36" y="54" width="3" height="3" fill="#806020"/>
+    <rect x="39" y="57" width="3" height="3" fill="#806020"/>
+    <rect x="42" y="60" width="3" height="3" fill="#806020"/>
+    <rect x="54" y="54" width="3" height="3" fill="#806020"/>
+    <rect x="57" y="57" width="3" height="3" fill="#806020"/>
+    <rect x="51" y="60" width="3" height="3" fill="#806020"/>
+    <!-- 脚 -->
+    <rect x="33" y="69" width="6" height="3" fill="#806020"/>
+    <rect x="57" y="69" width="6" height="3" fill="#806020"/>
+    <!-- 闪电尾 之字形 -->
+    <rect x="78" y="48" width="3" height="6" fill="#806020"/>
+    <rect x="81" y="51" width="3" height="6" fill="#806020"/>
+    <rect x="84" y="54" width="3" height="6" fill="#806020"/>
+    <rect x="78" y="48" width="3" height="3" fill="#ffd820"/>
+    <rect x="81" y="51" width="3" height="3" fill="#ffe860"/>
+    <rect x="84" y="54" width="3" height="3" fill="#ffffff"/>
+    <rect x="87" y="57" width="3" height="6" fill="#ffd820"/>
+    <!-- 电火花 1 -->
+    <rect x="6" y="30" width="3" height="3" fill="#ffe860"/>
+    <rect x="9" y="33" width="3" height="3" fill="#ffd820"/>
+    <rect x="6" y="36" width="3" height="3" fill="#ffffff"/>
+    <!-- 电火花 2 -->
+    <rect x="84" y="24" width="3" height="3" fill="#ffe860"/>
+    <rect x="87" y="27" width="3" height="3" fill="#ffd820"/>
+    <!-- 电火花 3 -->
+    <rect x="9" y="72" width="3" height="3" fill="#ffe860"/>
+    <rect x="12" y="75" width="3" height="3" fill="#ffd820"/>
+  </g>
+</svg>

@@ -1,0 +1,215 @@
+{
+  "ok": false,
+  "status": "blocked",
+  "checkedAt": "2026-07-10T01:43:47.313Z",
+  "screenshotDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10",
+  "screenshots": {
+    "iphone": {
+      "ok": false,
+      "valid": 0,
+      "total": 5,
+      "invalid": [
+        {
+          "index": 1,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10/qwish-screenshot-1.png",
+          "error": null,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10/qwish-screenshot-2.png",
+          "error": null,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10/qwish-screenshot-3.png",
+          "error": null,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10/qwish-screenshot-4.png",
+          "error": null,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10/qwish-screenshot-5.png",
+          "error": null,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "missing": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "ipad": {
+      "ok": false,
+      "valid": 0,
+      "total": 5,
+      "invalid": [
+        {
+          "index": 1,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10/qwish-ipad-screenshot-1.png",
+          "error": null,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10/qwish-ipad-screenshot-2.png",
+          "error": null,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10/qwish-ipad-screenshot-3.png",
+          "error": null,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10/qwish-ipad-screenshot-4.png",
+          "error": null,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-screenshots-2026-07-10/qwish-ipad-screenshot-5.png",
+          "error": null,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "missing": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "contentUnique": true,
+    "duplicates": []
+  },
+  "assets": {
+    "icon1024": true,
+    "launchScreen": true,
+    "nativeAssetCatalog": true,
+    "nativeAssetCatalogErrors": []
+  },
+  "compliance": {
+    "privacyLabels": true,
+    "reviewNotes": false,
+    "reviewerBackend": {
+      "ok": false,
+      "url": "https://qwish.example.com",
+      "hostname": "qwish.example.com",
+      "https": true,
+      "temporaryTunnel": false,
+      "privateOrReserved": true,
+      "error": "private/local/reserved reviewer backend hosts are not App Store review evidence"
+    },
+    "accountDeletion": true,
+    "minorProtection": true
+  },
+  "readiness": {
+    "ok": false,
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-review-2026-07-10/ios-app-store-submission-readiness.json",
+    "present": true,
+    "errors": [
+      "submission readiness ok must be true",
+      "submission readiness template must be filled by a human",
+      "submission readiness reviewedAt must be an ISO timestamp",
+      "submissionRun.submissionRunSessionId must be a real stable id",
+      "submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS",
+      "submissionRun.appBuild must be the reviewed native build",
+      "submissionRun.appCommit must be a git commit hash",
+      "submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes",
+      "submissionRun.startedAt must be an ISO timestamp",
+      "submissionRun.completedAt must be an ISO timestamp",
+      "submissionRun.appStoreConnectDraftConfirmed must be true",
+      "submissionRun.screenshotsFromSameBuildConfirmed must be true",
+      "submissionRun.reviewNotesMatchBackendConfirmed must be true",
+      "submissionRun.privacyLabelsReviewedForThisSubmission must be true",
+      "screenshotReviews.1.reviewed must be true",
+      "screenshotReviews.1.operatorNote must describe the reviewed screenshot",
+      "screenshotReviews.1 cannot pass because the screenshot file is invalid",
+      "screenshotReviews.2.reviewed must be true",
+      "screenshotReviews.2.operatorNote must describe the reviewed screenshot",
+      "screenshotReviews.2 cannot pass because the screenshot file is invalid",
+      "screenshotReviews.3.reviewed must be true",
+      "screenshotReviews.3.operatorNote must describe the reviewed screenshot",
+      "screenshotReviews.3 cannot pass because the screenshot file is invalid",
+      "screenshotReviews.4.reviewed must be true",
+      "screenshotReviews.4.operatorNote must describe the reviewed screenshot",
+      "screenshotReviews.4 cannot pass because the screenshot file is invalid",
+      "screenshotReviews.5.reviewed must be true",
+      "screenshotReviews.5.operatorNote must describe the reviewed screenshot",
+      "screenshotReviews.5 cannot pass because the screenshot file is invalid",
+      "ipadScreenshotReviews.1.reviewed must be true",
+      "ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot",
+      "ipadScreenshotReviews.1 cannot pass because the iPad screenshot file is invalid",
+      "ipadScreenshotReviews.2.reviewed must be true",
+      "ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot",
+      "ipadScreenshotReviews.2 cannot pass because the iPad screenshot file is invalid",
+      "ipadScreenshotReviews.3.reviewed must be true",
+      "ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot",
+      "ipadScreenshotReviews.3 cannot pass because the iPad screenshot file is invalid",
+      "ipadScreenshotReviews.4.reviewed must be true",
+      "ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot",
+      "ipadScreenshotReviews.4 cannot pass because the iPad screenshot file is invalid",
+      "ipadScreenshotReviews.5.reviewed must be true",
+      "ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot",
+      "ipadScreenshotReviews.5 cannot pass because the iPad screenshot file is invalid"
+    ]
+  },
+  "appStoreEvidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-evidence-2026-07-10.json",
+  "appStoreEvidenceErrors": [
+    "5 generated 1290x2796 screenshot PNGs are missing",
+    "5 generated 2064x2752 iPad screenshot PNGs are missing",
+    "private/local/reserved reviewer backend hosts are not App Store review evidence",
+    "Review Notes evidence is incomplete",
+    "App Store submission readiness is incomplete: submission readiness ok must be true; submission readiness template must be filled by a human; submission readiness reviewedAt must be an ISO timestamp; submissionRun.submissionRunSessionId must be a real stable id; submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS; submissionRun.appBuild must be the reviewed native build; submissionRun.appCommit must be a git commit hash; submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes; submissionRun.startedAt must be an ISO timestamp; submissionRun.completedAt must be an ISO timestamp; submissionRun.appStoreConnectDraftConfirmed must be true; submissionRun.screenshotsFromSameBuildConfirmed must be true; submissionRun.reviewNotesMatchBackendConfirmed must be true; submissionRun.privacyLabelsReviewedForThisSubmission must be true; screenshotReviews.1.reviewed must be true; screenshotReviews.1.operatorNote must describe the reviewed screenshot; screenshotReviews.1 cannot pass because the screenshot file is invalid; screenshotReviews.2.reviewed must be true; screenshotReviews.2.operatorNote must describe the reviewed screenshot; screenshotReviews.2 cannot pass because the screenshot file is invalid; screenshotReviews.3.reviewed must be true; screenshotReviews.3.operatorNote must describe the reviewed screenshot; screenshotReviews.3 cannot pass because the screenshot file is invalid; screenshotReviews.4.reviewed must be true; screenshotReviews.4.operatorNote must describe the reviewed screenshot; screenshotReviews.4 cannot pass because the screenshot file is invalid; screenshotReviews.5.reviewed must be true; screenshotReviews.5.operatorNote must describe the reviewed screenshot; screenshotReviews.5 cannot pass because the screenshot file is invalid; ipadScreenshotReviews.1.reviewed must be true; ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.1 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.2.reviewed must be true; ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.2 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.3.reviewed must be true; ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.3 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.4.reviewed must be true; ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.4 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.5.reviewed must be true; ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.5 cannot pass because the iPad screenshot file is invalid"
+  ],
+  "sourceErrors": [
+    "5 generated 1290x2796 screenshot PNGs are missing",
+    "5 generated 2064x2752 iPad screenshot PNGs are missing",
+    "private/local/reserved reviewer backend hosts are not App Store review evidence",
+    "Review Notes evidence is incomplete",
+    "App Store submission readiness is incomplete: submission readiness ok must be true; submission readiness template must be filled by a human; submission readiness reviewedAt must be an ISO timestamp; submissionRun.submissionRunSessionId must be a real stable id; submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS; submissionRun.appBuild must be the reviewed native build; submissionRun.appCommit must be a git commit hash; submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes; submissionRun.startedAt must be an ISO timestamp; submissionRun.completedAt must be an ISO timestamp; submissionRun.appStoreConnectDraftConfirmed must be true; submissionRun.screenshotsFromSameBuildConfirmed must be true; submissionRun.reviewNotesMatchBackendConfirmed must be true; submissionRun.privacyLabelsReviewedForThisSubmission must be true; screenshotReviews.1.reviewed must be true; screenshotReviews.1.operatorNote must describe the reviewed screenshot; screenshotReviews.1 cannot pass because the screenshot file is invalid; screenshotReviews.2.reviewed must be true; screenshotReviews.2.operatorNote must describe the reviewed screenshot; screenshotReviews.2 cannot pass because the screenshot file is invalid; screenshotReviews.3.reviewed must be true; screenshotReviews.3.operatorNote must describe the reviewed screenshot; screenshotReviews.3 cannot pass because the screenshot file is invalid; screenshotReviews.4.reviewed must be true; screenshotReviews.4.operatorNote must describe the reviewed screenshot; screenshotReviews.4 cannot pass because the screenshot file is invalid; screenshotReviews.5.reviewed must be true; screenshotReviews.5.operatorNote must describe the reviewed screenshot; screenshotReviews.5 cannot pass because the screenshot file is invalid; ipadScreenshotReviews.1.reviewed must be true; ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.1 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.2.reviewed must be true; ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.2 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.3.reviewed must be true; ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.3 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.4.reviewed must be true; ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.4 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.5.reviewed must be true; ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.5 cannot pass because the iPad screenshot file is invalid"
+  ],
+  "recommendations": [
+    "Replace App Store screenshots with five valid 1290x2796 iPhone PNGs and five valid 2064x2752 iPad PNGs from the reviewed native build, with unique content per slot.",
+    "Update App Store Review Notes so the final public HTTPS backend, test account, and StoreKit reviewer notes match this submission.",
+    "Fill ios-app-store-submission-readiness.json after human App Store Connect review, including same-run backend, build, commit, timestamps, confirmations, and screenshot sha256 bindings.",
+    "Use a final public HTTPS reviewer backend; localhost, example domains, and temporary tunnels remain rehearsal-only.",
+    "Latest App Store evidence errors: 5 generated 1290x2796 screenshot PNGs are missing; 5 generated 2064x2752 iPad screenshot PNGs are missing; private/local/reserved reviewer backend hosts are not App Store review evidence; Review Notes evidence is incomplete; App Store submission readiness is incomplete: submission readiness ok must be true; submission readiness template must be filled by a human; submission readiness reviewedAt must be an ISO timestamp; submissionRun.submissionRunSessionId must be a real stable id; submissionRun.backendUrl must match the reviewer backend URL and be final public HTTPS; submissionRun.appBuild must be the reviewed native build; submissionRun.appCommit must be a git commit hash; submissionRun.reviewNotesVersion must identify the reviewed App Store submission notes; submissionRun.startedAt must be an ISO timestamp; submissionRun.completedAt must be an ISO timestamp; submissionRun.appStoreConnectDraftConfirmed must be true; submissionRun.screenshotsFromSameBuildConfirmed must be true; submissionRun.reviewNotesMatchBackendConfirmed must be true; submissionRun.privacyLabelsReviewedForThisSubmission must be true; screenshotReviews.1.reviewed must be true; screenshotReviews.1.operatorNote must describe the reviewed screenshot; screenshotReviews.1 cannot pass because the screenshot file is invalid; screenshotReviews.2.reviewed must be true; screenshotReviews.2.operatorNote must describe the reviewed screenshot; screenshotReviews.2 cannot pass because the screenshot file is invalid; screenshotReviews.3.reviewed must be true; screenshotReviews.3.operatorNote must describe the reviewed screenshot; screenshotReviews.3 cannot pass because the screenshot file is invalid; screenshotReviews.4.reviewed must be true; screenshotReviews.4.operatorNote must describe the reviewed screenshot; screenshotReviews.4 cannot pass because the screenshot file is invalid; screenshotReviews.5.reviewed must be true; screenshotReviews.5.operatorNote must describe the reviewed screenshot; screenshotReviews.5 cannot pass because the screenshot file is invalid; ipadScreenshotReviews.1.reviewed must be true; ipadScreenshotReviews.1.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.1 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.2.reviewed must be true; ipadScreenshotReviews.2.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.2 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.3.reviewed must be true; ipadScreenshotReviews.3.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.3 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.4.reviewed must be true; ipadScreenshotReviews.4.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.4 cannot pass because the iPad screenshot file is invalid; ipadScreenshotReviews.5.reviewed must be true; ipadScreenshotReviews.5.operatorNote must describe the reviewed iPad screenshot; ipadScreenshotReviews.5 cannot pass because the iPad screenshot file is invalid",
+    "After final App Store materials are saved, rerun ios:app-store-evidence and then ios:gate."
+  ],
+  "nextCommand": [
+    "npm run ios:app-store-evidence -- \\",
+    "  --operator \"NG\" \\",
+    "  --backend-url https://qwish.example.com \\",
+    "  --test-account \"<review test account>\" \\",
+    "  --iap-notes \"<StoreKit sandbox notes>\" \\",
+    "  --submission-readiness docs/prelaunch/ios-app-store-review-2026-07-10/ios-app-store-submission-readiness.json \\",
+    "  --screenshot-dir docs/prelaunch/ios-app-store-screenshots-2026-07-10 \\",
+    "  --operator-checklist docs/prelaunch/ios-app-store-operator-checklist-YYYY-MM-DD.md \\",
+    "  --report docs/prelaunch/ios-app-store-evidence-YYYY-MM-DD.json \\",
+    "  --json"
+  ]
+}

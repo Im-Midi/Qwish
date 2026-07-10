@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- 3: 中学男生 白衬衫、黑短发、自信 -->
+  <rect width="64" height="64" fill="#f5fff8"/>
+  <!-- 黑短发 -->
+  <rect x="18" y="10" width="28" height="4" fill="#222"/>
+  <rect x="16" y="14" width="32" height="8" fill="#222"/>
+  <rect x="16" y="22" width="6" height="4" fill="#222"/>
+  <rect x="42" y="22" width="6" height="4" fill="#222"/>
+  <!-- 脸 -->
+  <rect x="20" y="22" width="24" height="18" fill="#fde7c8"/>
+  <rect x="22" y="22" width="20" height="2" fill="#fde7c8"/>
+  <!-- 眼睛 自信 -->
+  <rect x="24" y="28" width="4" height="3" fill="#222"/>
+  <rect x="36" y="28" width="4" height="3" fill="#222"/>
+  <!-- 眉 -->
+  <rect x="24" y="26" width="4" height="1" fill="#222"/>
+  <rect x="36" y="26" width="4" height="1" fill="#222"/>
+  <!-- 嘴 平 -->
+  <rect x="28" y="36" width="8" height="2" fill="#a04040"/>
+  <!-- 脖子 -->
+  <rect x="28" y="40" width="8" height="4" fill="#fde7c8"/>
+  <!-- 白衬衫 -->
+  <rect x="16" y="44" width="32" height="20" fill="#ffffff"/>
+  <rect x="12" y="44" width="4" height="10" fill="#ffffff"/>
+  <rect x="48" y="44" width="4" height="10" fill="#ffffff"/>
+  <!-- 衬衫扣 -->
+  <rect x="31" y="48" width="2" height="2" fill="#999"/>
+  <rect x="31" y="54" width="2" height="2" fill="#999"/>
+  <rect x="31" y="60" width="2" height="2" fill="#999"/>
+  <!-- 领口 V -->
+  <rect x="28" y="44" width="2" height="4" fill="#e0e0e0"/>
+  <rect x="34" y="44" width="2" height="4" fill="#e0e0e0"/>
+</svg>

@@ -1,0 +1,123 @@
+{
+  "ok": true,
+  "status": "pass",
+  "checkedAt": "2026-06-05T00:34:30.199Z",
+  "app": {
+    "path": "/Applications/Microsoft Edge.app",
+    "installed": true,
+    "executable": "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+    "executableExists": true,
+    "version": "149.0.4022.52"
+  },
+  "screenshot": {
+    "directory": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05",
+    "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+    "exists": true
+  },
+  "browserMatrixEvidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-evidence-2026-06-05.json",
+  "browserMatrixEdge": {
+    "key": "edge",
+    "label": "Edge",
+    "ok": true,
+    "status": "pass",
+    "evidence": "Edge 149.0.4022.52 / MacBook Air / pass: headless Edge screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+    "installed": true,
+    "version": "149.0.4022.52",
+    "path": "/Applications/Microsoft Edge.app",
+    "screenshot": {
+      "key": "edge",
+      "expectedFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+      "exists": true,
+      "bytes": 226872,
+      "validSignature": true,
+      "width": 1440,
+      "height": 1000,
+      "dimensionsOk": true,
+      "ok": true,
+      "error": null
+    },
+    "error": null
+  },
+  "targetUrl": {
+    "ok": true,
+    "url": "http://127.0.0.1:5304/",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "text/html; charset=UTF-8",
+    "durationMs": 218,
+    "error": null
+  },
+  "xattr": {
+    "skipped": false,
+    "ok": true,
+    "hasQuarantine": true,
+    "stdoutTail": "com.apple.FinderInfo: \ncom.apple.macl: \ncom.apple.provenance: \u0001\u0002\ncom.apple.quarantine: 0381;6a22179a;;8D9533C1-220C-48F4-948B-BBECDED80270\n",
+    "stderrTail": "",
+    "error": null
+  },
+  "codesign": {
+    "skipped": false,
+    "ok": false,
+    "stdoutTail": "file with invalid attached data: Disallowed xattr com.apple.FinderInfo found on /Applications/Microsoft Edge.app/Contents/Frameworks/Microsoft Edge Framework.framework/Versions/Current/mac_addons.so\n",
+    "stderrTail": "--prepared:/Applications/Microsoft Edge.app/Contents/PlugIns/MicrosoftEdgeWidgets.appex\n--prepared:/Applications/Microsoft Edge.app/Contents/Frameworks/Microsoft Edge Framework.framework/Versions/Current/.\n--prepared:/Applications/Microsoft Edge.app/Contents/Frameworks/Microsoft Edge Framework.framework/Versions/Current/mac_addons.so\n/Applications/Microsoft Edge.app: resource fork, Finder information, or similar detritus not allowed\nIn subcomponent: /Applications/Microsoft Edge.app/Contents/Frameworks/Microsoft Edge Framework.framework/Versions/Current/mac_addons.so\n",
+    "error": "Command failed: codesign --verify --deep --strict --verbose=2 /Applications/Microsoft Edge.app\n--prepared:/Applications/Microsoft Edge.app/Contents/PlugIns/MicrosoftEdgeWidgets.appex\n--prepared:/Applications/Microsoft Edge.app/Contents/Frameworks/Microsoft Edge Framework.framework/Versions/Current/.\n--prepared:/Applications/Microsoft Edge.app/Contents/Frameworks/Microsoft Edge Framework.framework/Versions/Current/mac_addons.so\n/Applications/Microsoft Edge.app: resource fork, Finder information, or similar detritus not allowed\nIn subcomponent: /Applications/Microsoft Edge.app/Contents/Frameworks/Microsoft Edge Framework.framework/Versions/Current/mac_addons.so\n"
+  },
+  "launchProbes": {
+    "enabled": true,
+    "url": "http://127.0.0.1:5304/",
+    "timeoutMs": 30000,
+    "headlessScreenshot": {
+      "ok": true,
+      "wroteScreenshot": true,
+      "screenshotFile": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png",
+      "bytes": 226872,
+      "exitCode": 0,
+      "error": null,
+      "stdoutTail": "",
+      "stderrTail": ":0605/083414.991104:VERBOSE1:mojo/public/cpp/platform/named_platform_channel_mac.cc:69] bootstrap_look_up com.microsoft.EdgeUpdater.update: Unknown service name (1102)\n[6282:25682338:0605/083414.991497:VERBOSE1:components/named_mojo_ipc_server/named_mojo_ipc_server_client_util.cc:47] mach_msg_send: (ipc/send) invalid destination port (0x10000003)\n[6282:25682338:0605/083415.007551:VERBOSE1:mojo/public/cpp/platform/named_platform_channel_mac.cc:69] bootstrap_look_up com.microsoft.EdgeUpdater.update: Unknown service name (1102)\n[6282:25682338:0605/083415.017573:VERBOSE1:components/named_mojo_ipc_server/named_mojo_ipc_server_client_util.cc:47] mach_msg_send: (ipc/send) invalid destination port (0x10000003)\n[6282:25682338:0605/083415.051356:VERBOSE1:mojo/public/cpp/platform/named_platform_channel_mac.cc:69] bootstrap_look_up com.microsoft.EdgeUpdater.update: Unknown service name (1102)\n[6282:25682338:0605/083415.051431:VERBOSE1:components/named_mojo_ipc_server/named_mojo_ipc_server_client_util.cc:47] mach_msg_send: (ipc/send) invalid destination port (0x10000003)\n[6282:25682338:0605/083415.114712:VERBOSE1:mojo/public/cpp/platform/named_platform_channel_mac.cc:69] bootstrap_look_up com.microsoft.EdgeUpdater.update: Unknown service name (1102)\n[6282:25682338:0605/083415.114819:VERBOSE1:components/named_mojo_ipc_server/named_mojo_ipc_server_client_util.cc:47] mach_msg_send: (ipc/send) invalid destination port (0x10000003)\n[6282:25682326:0605/083415.207949:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:438] OnConnected\n[6282:25682326:0605/083418.662427:VERBOSE1:chrome/updater/app/app.cc:76] Shutdown: 0\n[6282:25682326:0605/083418.663210:VERBOSE1:chrome/updater/ipc/update_service_proxy_mojo.cc:496] ~UpdateServiceProxyMojoImpl\n[6282:25682326:0605/083418.664171:VERBOSE2:chrome/updater/event_history.cc:231] Emitted a UPDATER_PROCESS END event to the history log\n[6282:25682326:0605/083418.664205:VERBOSE1:chrome/updater/updater.cc:510] UpdaterMain (--install) returned 0.\n"
+    },
+    "cdp": {
+      "ok": true,
+      "port": 63200,
+      "exposed": true,
+      "timedOut": false,
+      "exitCode": 0,
+      "signalCode": null,
+      "version": {
+        "Browser": "Edg/149.0.4022.52",
+        "Protocol-Version": "1.3",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0",
+        "V8-Version": "14.9.20.6",
+        "WebKit-Version": "537.36 (@ebf9b65f6b0d1b9609ca9b578ef4a30e51e17fe8)",
+        "webSocketDebuggerUrl": "ws://127.0.0.1:63200/devtools/browser/ca79ce2b-b9b3-455e-91ab-c304c1b22381"
+      },
+      "stdoutTail": "",
+      "stderrTail": "\nDevTools listening on ws://127.0.0.1:63200/devtools/browser/ca79ce2b-b9b3-455e-91ab-c304c1b22381\n"
+    }
+  },
+  "screencapture": {
+    "enabled": false,
+    "skipped": true,
+    "reason": "not requested"
+  },
+  "recommendations": [
+    "If the operator approves, clear quarantine on Microsoft Edge: xattr -dr com.apple.quarantine \"/Applications/Microsoft Edge.app\"",
+    "Reinstall Microsoft Edge or repair the application signature; codesign verification failed.",
+    "After fixing Edge and saving edge-home.png, rerun prelaunch:browser-matrix-evidence with --require-screenshots."
+  ],
+  "nextCommand": [
+    "npm run prelaunch:browser-matrix-evidence -- \\",
+    "  --operator \"NG\" \\",
+    "  --url \"http://127.0.0.1:5304/\" \\",
+    "  --chrome \"Chrome VERSION / pass: screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/chrome-home.png\" \\",
+    "  --firefox \"Firefox VERSION / pass: screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/firefox-home.png\" \\",
+    "  --edge \"Edge 149.0.4022.52 / pass: screenshot docs/prelaunch/browser-matrix-screenshots-2026-06-05/edge-home.png\" \\",
+    "  --screenshot-dir \"docs/prelaunch/browser-matrix-screenshots-2026-06-05\" \\",
+    "  --require-screenshots \\",
+    "  --probe-installed \\",
+    "  --require-installed \\",
+    "  --operator-checklist \"docs/prelaunch/browser-matrix-operator-checklist-2026-06-05.md\" \\",
+    "  --report \"docs/prelaunch/browser-matrix-evidence-2026-06-05.json\" \\",
+    "  --json"
+  ]
+}

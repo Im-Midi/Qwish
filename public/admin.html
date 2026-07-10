@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <!-- v1.4.8 许斌（PC+mobile 适配）：补 maximum-scale 防 iOS 双击放大 + viewport-fit cover 配合 env(safe-area-inset-*) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <title>校园宠物-Qwish · 管理后台</title>
+  <link rel="stylesheet" href="/admin.css">
+  <!-- v1.9 Codex：admin-entry 负责本地 Chart.js 加载和后台启动，避免 Vite classic script build warning。 -->
+</head>
+<body>
+  <a class="skip-link" href="#mainView">跳到主内容</a>
+
+  <div class="admin-layout">
+    <!-- ============ Sidebar ============ -->
+    <aside class="admin-sidebar" aria-label="主导航">
+      <div class="sidebar-logo">
+        <span class="logo-mark">PP</span>
+        <div>
+          <div class="logo-title">校园宠物-Qwish</div>
+          <div class="logo-sub">Admin Console v1.6.0</div>
+        </div>
+      </div>
+      <nav class="sidebar-nav" id="sidebarNav" aria-label="模块导航">
+        <a class="nav-item" data-route="dashboard" href="#dashboard">
+          <span class="nav-icon" aria-hidden="true">📊</span><span>仪表盘</span>
+        </a>
+        <a class="nav-item" data-route="creatures" href="#creatures">
+          <span class="nav-icon" aria-hidden="true">🐾</span><span>精灵管理</span>
+        </a>
+        <!-- v1.3.48 韩明：注册审核（红点提示有 pending） -->
+        <a class="nav-item" data-route="verify" href="#verify">
+          <span class="nav-icon" aria-hidden="true">📝</span><span>注册审核</span>
+          <span class="nav-badge" id="verifyBadge" hidden>0</span>
+        </a>
+        <a class="nav-item" data-route="users" href="#users">
+          <span class="nav-icon" aria-hidden="true">👥</span><span>用户总览</span>
+        </a>
+        <!-- v1.7.2 许斌（NG：7 角色入口合并成 1 个「分角色管理」，进去用角色选择器切换） -->
+        <!-- 旧 7 个 role-* route 保留在 admin.js ROUTES（兼容直接 hash 访问），仅 nav 收成 1 入口 -->
+        <a class="nav-item" data-route="roles" href="#roles">
+          <span class="nav-icon" aria-hidden="true">👥</span><span>分角色管理</span>
+        </a>
+        <!-- v1.7.2 许斌（NG：左侧栏加创建学校 UI） -->
+        <a class="nav-item" data-route="schools" href="#schools">
+          <span class="nav-icon" aria-hidden="true">🏫</span><span>学校管理</span>
+        </a>
+        <!-- v1.8 许斌（NG：玩家端内嵌后台删除后，教育局管理迁回真 /admin） -->
+        <a class="nav-item" data-route="bureaus" href="#bureaus">
+          <span class="nav-icon" aria-hidden="true">🏛️</span><span>教育局管理</span>
+        </a>
+        <!-- v1.3.49 韩明：admin 操作日志（NG："admin tab 加'操作日志'查看"） -->
+        <a class="nav-item" data-route="audit" href="#audit">
+          <span class="nav-icon" aria-hidden="true">📜</span><span>操作日志</span>
+        </a>
+        <a class="nav-item" data-route="classes" href="#classes">
+          <span class="nav-icon" aria-hidden="true">🏫</span><span>班级管理</span>
+        </a>
+        <a class="nav-item" data-route="equipment" href="#equipment">
+          <span class="nav-icon" aria-hidden="true">⚔️</span><span>装备管理</span>
+        </a>
+        <a class="nav-item" data-route="equipments" href="#equipments">
+          <span class="nav-icon" aria-hidden="true">🗡️</span><span>装备管理后台</span>
+        </a>
+        <a class="nav-item" data-route="sets" href="#sets">
+          <span class="nav-icon" aria-hidden="true">🛡️</span><span>装备套装</span>
+        </a>
+        <a class="nav-item" data-route="questions" href="#questions">
+          <span class="nav-icon" aria-hidden="true">📚</span><span>题库管理</span>
+        </a>
+        <a class="nav-item" data-route="learning-paths" href="#learning-paths">
+          <span class="nav-icon" aria-hidden="true">🛤️</span><span>学习路径</span>
+        </a>
+        <a class="nav-item" data-route="aireview" href="#aireview">
+          <span class="nav-icon" aria-hidden="true">🤖</span><span>AI 题审核</span>
+        </a>
+        <a class="nav-item" data-route="deepseek" href="#deepseek">
+          <span class="nav-icon" aria-hidden="true">📈</span><span>AI 统计</span>
+        </a>
+        <a class="nav-item" data-route="payments" href="#payments">
+          <span class="nav-icon" aria-hidden="true">💳</span><span>支付配置</span>
+        </a>
+        <a class="nav-item" data-route="orders" href="#orders">
+          <span class="nav-icon" aria-hidden="true">🧾</span><span>订单流水</span>
+          <!-- v1.4.1 韩明：pending 订单红点（仿 verifyBadge 模式）-->
+          <span class="nav-badge" id="ordersPendingBadge" hidden>0</span>
+        </a>
+        <!-- v1.4.27 韩明（NG P0 Bug 反馈模块）：admin 邮件式 -->
+        <a class="nav-item" data-route="user-feedbacks" href="#user-feedbacks">
+          <span class="nav-icon" aria-hidden="true">📨</span><span>用户反馈</span>
+          <span class="nav-badge" id="userFeedbackBadge" hidden>0</span>
+        </a>
+        <!-- v1.5.0 韩明+沈喆（代理系统 admin tab）：3 nav 入口 -->
+        <a class="nav-item" data-route="agents" href="#agents">
+          <span class="nav-icon" aria-hidden="true">🏪</span><span>代理管理</span>
+        </a>
+        <a class="nav-item" data-route="regions" href="#regions">
+          <span class="nav-icon" aria-hidden="true">🗺️</span><span>行政区划</span>
+        </a>
+        <a class="nav-item" data-route="withdraw" href="#withdraw">
+          <span class="nav-icon" aria-hidden="true">💵</span><span>提现审核</span>
+          <span class="nav-badge" id="withdrawPendingBadge" hidden>0</span>
+        </a>
+        <!-- v1.4.0 韩明：VIP 到期监控 -->
+        <a class="nav-item" data-route="vip-monitor" href="#vip-monitor">
+          <span class="nav-icon" aria-hidden="true">⏰</span><span>VIP 到期监控</span>
+        </a>
+        <!-- v1.8 许斌（玩家端内嵌后台删除后，以下 3 个监控/审核 tab 迁回真 /admin） -->
+        <a class="nav-item" data-route="chat" href="#chat">
+          <span class="nav-icon" aria-hidden="true">💬</span><span>聊天审核</span>
+        </a>
+        <a class="nav-item" data-route="coin-tx" href="#coin-tx">
+          <span class="nav-icon" aria-hidden="true">🪙</span><span>金币流水</span>
+        </a>
+        <a class="nav-item" data-route="client-errors" href="#client-errors">
+          <span class="nav-icon" aria-hidden="true">🐞</span><span>客户端错误</span>
+        </a>
+        <a class="nav-item" data-route="system" href="#system">
+          <span class="nav-icon" aria-hidden="true">⚙️</span><span>系统设置</span>
+        </a>
+      </nav>
+      <div class="sidebar-foot">
+        <a href="/" class="sidebar-back">← 返回前台</a>
+      </div>
+    </aside>
+
+    <!-- v1.4.8 许斌（PC+mobile 适配）：mobile sidebar 蒙层（CSS 控制显示） -->
+    <div id="adminSidebarMask" class="admin-sidebar-mask" aria-hidden="true"></div>
+
+    <!-- ============ Main column ============ -->
+    <div class="admin-main">
+      <!-- ============ Header ============ -->
+      <header class="admin-header">
+        <div class="header-left">
+          <!-- v1.4.8 许斌（PC+mobile 适配）：mobile hamburger toggle -->
+          <button id="adminMobileToggle" class="admin-mobile-toggle" type="button" aria-label="打开侧栏">☰</button>
+          <h1 id="pageTitle">仪表盘</h1>
+          <span class="header-eyebrow" id="pageEyebrow">Overview</span>
+        </div>
+        <div class="header-center">
+          <input id="globalSearch" type="search" class="header-search" placeholder="搜索用户 / 精灵 / 装备…" aria-label="全局搜索">
+        </div>
+        <div class="header-right">
+          <button id="darkModeToggle" class="btn btn-ghost" type="button" title="切换主题" aria-label="切换主题">🌙</button>
+          <button id="manualRefresh" class="btn btn-ghost" type="button" title="立即刷新当前页">↻ 刷新</button>
+          <div class="header-user" id="headerUserMenu">
+            <button class="user-trigger" type="button" aria-haspopup="menu" aria-expanded="false">
+              <span class="user-avatar">A</span>
+              <span class="user-name">Admin</span>
+              <span class="user-caret">▾</span>
+            </button>
+            <div class="user-menu" role="menu" hidden>
+              <a href="/" role="menuitem">回前台</a>
+              <a href="#system" role="menuitem">系统设置</a>
+              <button type="button" role="menuitem" id="userLogout">退出登录</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- ============ Status bar ============ -->
+      <div id="statusBar" class="status-bar" aria-live="polite" hidden></div>
+
+      <!-- ============ Main view (SPA) ============ -->
+      <main id="mainView" class="admin-view" tabindex="-1">
+        <div class="view-loading">正在加载…</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ============ Modal mount ============ -->
+  <div id="modalRoot" class="modal-root" hidden aria-hidden="true"></div>
+
+  <script type="module" src="/admin-entry.js"></script>
+</body>
+</html>

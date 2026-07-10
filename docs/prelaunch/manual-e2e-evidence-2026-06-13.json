@@ -1,0 +1,971 @@
+{
+  "ok": false,
+  "createdAt": "2026-06-13T09:08:31.382Z",
+  "checklist": {
+    "items": [
+      12
+    ],
+    "satisfiedByThisEvidence": false
+  },
+  "plan": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/E2E_TEST_PLAN.md",
+  "artifactManifest": {
+    "ok": true,
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/E2E_ARTIFACT_MANIFEST.json",
+    "version": 1,
+    "planFile": "docs/E2E_TEST_PLAN.md",
+    "artifactDirPattern": "docs/prelaunch/manual-e2e-artifacts-YYYY-MM-DD",
+    "requiredExtensions": [
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".mp4",
+      ".mov"
+    ],
+    "requiredCases": 15,
+    "errors": [],
+    "cases": [
+      {
+        "id": "E2E-PP-HP-01",
+        "title": "新用户注册直接进首页（不绑定）",
+        "artifactBasename": "E2E-PP-HP-01"
+      },
+      {
+        "id": "E2E-PP-HP-02",
+        "title": "onboardingPrimary 开新手球",
+        "artifactBasename": "E2E-PP-HP-02"
+      },
+      {
+        "id": "E2E-PP-HP-03",
+        "title": "学习训练 10 题 → 升级",
+        "artifactBasename": "E2E-PP-HP-03"
+      },
+      {
+        "id": "E2E-PP-HP-04",
+        "title": "答错题 → 错题本复习",
+        "artifactBasename": "E2E-PP-HP-04"
+      },
+      {
+        "id": "E2E-PP-HP-05",
+        "title": "学习副本\"语文书院\"自动滚动 + 通关",
+        "artifactBasename": "E2E-PP-HP-05"
+      },
+      {
+        "id": "E2E-PP-HP-06",
+        "title": "野外初心草地 → PK 赢 → 捕捉",
+        "artifactBasename": "E2E-PP-HP-06"
+      },
+      {
+        "id": "E2E-PP-HP-07",
+        "title": "古代遗迹 → 寻找已进化 → 失败 → 剩余次数",
+        "artifactBasename": "E2E-PP-HP-07"
+      },
+      {
+        "id": "E2E-PP-HP-08",
+        "title": "失败 3 次 → 三按钮全锁",
+        "artifactBasename": "E2E-PP-HP-08"
+      },
+      {
+        "id": "E2E-PP-HP-09",
+        "title": "仓库切换 active → 学习用新 active",
+        "artifactBasename": "E2E-PP-HP-09"
+      },
+      {
+        "id": "E2E-PP-HP-10",
+        "title": "sidebar 改用户名 + 重名 409",
+        "artifactBasename": "E2E-PP-HP-10"
+      },
+      {
+        "id": "E2E-PP-HP-11",
+        "title": "图鉴 438 原创精灵 + 18 type 分组",
+        "artifactBasename": "E2E-PP-HP-11"
+      },
+      {
+        "id": "E2E-PP-HP-12",
+        "title": "每日签到 + 连胜阶梯",
+        "artifactBasename": "E2E-PP-HP-12"
+      },
+      {
+        "id": "E2E-PP-HP-13",
+        "title": "周末双倍 banner",
+        "artifactBasename": "E2E-PP-HP-13"
+      },
+      {
+        "id": "E2E-PP-HP-14",
+        "title": "view 切换保持 PC 布局",
+        "artifactBasename": "E2E-PP-HP-14"
+      },
+      {
+        "id": "E2E-PP-HP-15",
+        "title": "注销 → 重登 → state 恢复",
+        "artifactBasename": "E2E-PP-HP-15"
+      }
+    ]
+  },
+  "operator": "Codex",
+  "url": "https://metal-ways-hunt.loca.lt",
+  "publicUrl": {
+    "hostname": "metal-ways-hunt.loca.lt",
+    "temporaryTunnel": true,
+    "privateOrLocal": false,
+    "classification": "temporary-tunnel",
+    "productionReady": false,
+    "error": "temporary tunnel URLs are rehearsal-only; rerun manual Happy Path on the final public production domain before launch"
+  },
+  "browser": "Chrome / MacBook Air",
+  "notes": "Fail-closed placeholder evidence; no formal artifacts or human readiness supplied.",
+  "requiredHappyPaths": 15,
+  "happyPathPassed": 15,
+  "happyPathFailed": 0,
+  "happyPathMissing": 0,
+  "manualReview": {
+    "animationReviewed": true,
+    "rewardsReviewed": true,
+    "feelReviewed": true
+  },
+  "artifactDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13",
+  "requireArtifacts": true,
+  "artifactsSatisfied": false,
+  "launchReadiness": {
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/manual-e2e-launch-readiness.json",
+    "present": true,
+    "ok": false,
+    "reviewer": "Codex",
+    "url": "https://metal-ways-hunt.loca.lt",
+    "browser": "Chrome / MacBook Air",
+    "reviewedAt": null,
+    "manualRun": {
+      "manualRunSessionId": "<stable id for this manual Happy Path run>",
+      "testedUrl": "https://metal-ways-hunt.loca.lt",
+      "browser": "Chrome / MacBook Air",
+      "deviceProfile": "<MacBook Air 1440x800 or reviewed device>",
+      "appCommit": "<git commit hash of reviewed build>",
+      "accountPool": [
+        "<QA account labels used in this run>"
+      ],
+      "startedAt": null,
+      "completedAt": null,
+      "allCasesFromSameRunConfirmed": false,
+      "allArtifactsFromSameRunConfirmed": false
+    },
+    "checks": {
+      "zodiacWildCaptureBlocked": false,
+      "wildCaptureUsesUnifiedRules": false,
+      "zeroGifRuntimeConfirmed": false,
+      "webpSheetCssStepsConfirmed": false,
+      "shopGachaMacBookAirFitConfirmed": false,
+      "gachaUiQualityReviewed": false,
+      "assetLinksRendered": false,
+      "animationVisualQualityReviewed": false,
+      "rewardQuotaMathReviewed": false
+    },
+    "defects": {
+      "brokenImages": null,
+      "oversizedShopOrGachaLayout": null,
+      "gachaUiConfusing": null,
+      "gifRuntimeDependency": null,
+      "zodiacWildCaptureAllowed": null,
+      "animationGhostingOrBlackLine": null,
+      "rewardOrQuotaMismatch": null
+    },
+    "caseReviews": {
+      "E2E-PP-HP-01": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-02": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-03": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-04": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-05": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-06": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-07": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-08": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-09": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-10": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-11": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-12": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-13": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-14": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      },
+      "E2E-PP-HP-15": {
+        "passed": false,
+        "artifactReviewed": false,
+        "artifactSha256": "<sha256 of the reviewed artifact>",
+        "operatorNote": ""
+      }
+    },
+    "errors": [
+      "launch readiness ok must be true",
+      "launch readiness reviewedAt must be an ISO timestamp",
+      "launch readiness manualRun metadata invalid: manualRun.manualRunSessionId must be a real stable id with at least 8 characters; manualRun.deviceProfile must identify the reviewed device or viewport; manualRun.appCommit must be a real git commit hash for the reviewed build; manualRun.accountPool must list the real QA accounts used in the run; manualRun.startedAt must be an ISO timestamp; manualRun.completedAt must be an ISO timestamp; manualRun.allCasesFromSameRunConfirmed must be true; manualRun.allArtifactsFromSameRunConfirmed must be true",
+      "launch readiness checks must be true: zodiacWildCaptureBlocked, wildCaptureUsesUnifiedRules, zeroGifRuntimeConfirmed, webpSheetCssStepsConfirmed, shopGachaMacBookAirFitConfirmed, gachaUiQualityReviewed, assetLinksRendered, animationVisualQualityReviewed, rewardQuotaMathReviewed",
+      "launch readiness defects must be false: brokenImages, oversizedShopOrGachaLayout, gachaUiConfusing, gifRuntimeDependency, zodiacWildCaptureAllowed, animationGhostingOrBlackLine, rewardOrQuotaMismatch",
+      "launch readiness caseReviews invalid: E2E-PP-HP-01 caseReview.passed must be true; E2E-PP-HP-01 caseReview.artifactReviewed must be true; E2E-PP-HP-01 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-01 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-02 caseReview.passed must be true; E2E-PP-HP-02 caseReview.artifactReviewed must be true; E2E-PP-HP-02 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-02 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-03 caseReview.passed must be true; E2E-PP-HP-03 caseReview.artifactReviewed must be true; E2E-PP-HP-03 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-03 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-04 caseReview.passed must be true; E2E-PP-HP-04 caseReview.artifactReviewed must be true; E2E-PP-HP-04 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-04 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-05 caseReview.passed must be true; E2E-PP-HP-05 caseReview.artifactReviewed must be true; E2E-PP-HP-05 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-05 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-06 caseReview.passed must be true; E2E-PP-HP-06 caseReview.artifactReviewed must be true; E2E-PP-HP-06 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-06 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-07 caseReview.passed must be true; E2E-PP-HP-07 caseReview.artifactReviewed must be true; E2E-PP-HP-07 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-07 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-08 caseReview.passed must be true; E2E-PP-HP-08 caseReview.artifactReviewed must be true; E2E-PP-HP-08 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-08 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-09 caseReview.passed must be true; E2E-PP-HP-09 caseReview.artifactReviewed must be true; E2E-PP-HP-09 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-09 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-10 caseReview.passed must be true; E2E-PP-HP-10 caseReview.artifactReviewed must be true; E2E-PP-HP-10 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-10 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-11 caseReview.passed must be true; E2E-PP-HP-11 caseReview.artifactReviewed must be true; E2E-PP-HP-11 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-11 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-12 caseReview.passed must be true; E2E-PP-HP-12 caseReview.artifactReviewed must be true; E2E-PP-HP-12 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-12 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-13 caseReview.passed must be true; E2E-PP-HP-13 caseReview.artifactReviewed must be true; E2E-PP-HP-13 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-13 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-14 caseReview.passed must be true; E2E-PP-HP-14 caseReview.artifactReviewed must be true; E2E-PP-HP-14 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-14 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-15 caseReview.passed must be true; E2E-PP-HP-15 caseReview.artifactReviewed must be true; E2E-PP-HP-15 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-15 artifact sha256 is unavailable for caseReview binding"
+    ]
+  },
+  "readinessReviewMatrix": [
+    {
+      "key": "zodiacWildCaptureBlocked",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-07"
+      ],
+      "evidence": "Wild encounter/catch review confirms the 12 zodiac pets never appear as catchable wild targets."
+    },
+    {
+      "key": "wildCaptureUsesUnifiedRules",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-08"
+      ],
+      "evidence": "Wild catch and quota behavior use the unified post-v1 rules with no legacy v1 branch."
+    },
+    {
+      "key": "zeroGifRuntimeConfirmed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-11"
+      ],
+      "evidence": "Onboarding, battle/catch, and pokedex animation review show WebP sheet/CSS step runtime with no GIF dependency."
+    },
+    {
+      "key": "webpSheetCssStepsConfirmed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-11"
+      ],
+      "evidence": "Motion uses snapped WebP sheet frames instead of fake rotating-layer WebP or GIF playback."
+    },
+    {
+      "key": "shopGachaMacBookAirFitConfirmed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "MacBook Air 1440x800 run confirms shop and gacha primary controls, images, and disclosures remain visible."
+    },
+    {
+      "key": "gachaUiQualityReviewed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Gacha screen visual hierarchy, draw controls, result reveal, and probability copy are readable and not confusing."
+    },
+    {
+      "key": "assetLinksRendered",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-09",
+        "E2E-PP-HP-11",
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Starter, warehouse, pokedex, shop, and gacha assets render from valid local links without broken images."
+    },
+    {
+      "key": "animationVisualQualityReviewed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-11",
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Movement, capture, battle, pokedex, and gacha animation quality has no ghosting, black-line artifact, blur, or jitter."
+    },
+    {
+      "key": "rewardQuotaMathReviewed",
+      "type": "check",
+      "cases": [
+        "E2E-PP-HP-03",
+        "E2E-PP-HP-05",
+        "E2E-PP-HP-07",
+        "E2E-PP-HP-08",
+        "E2E-PP-HP-12",
+        "E2E-PP-HP-13"
+      ],
+      "evidence": "Exp, coins, item rewards, daily quota, streak, and weekend multiplier numbers match the expected product rules."
+    },
+    {
+      "key": "brokenImages",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-09",
+        "E2E-PP-HP-11",
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Must remain false after checking starter, warehouse, pokedex, shop, and gacha images."
+    },
+    {
+      "key": "oversizedShopOrGachaLayout",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Must remain false after MacBook Air 1440x800 shop/gacha review."
+    },
+    {
+      "key": "gachaUiConfusing",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Must remain false after checking draw entry, probability text, result state, and post-draw recovery."
+    },
+    {
+      "key": "gifRuntimeDependency",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-11"
+      ],
+      "evidence": "Must remain false after confirming no runtime GIF use in visible pet animation paths."
+    },
+    {
+      "key": "zodiacWildCaptureAllowed",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-07"
+      ],
+      "evidence": "Must remain false after wild encounter/catch review."
+    },
+    {
+      "key": "animationGhostingOrBlackLine",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-02",
+        "E2E-PP-HP-06",
+        "E2E-PP-HP-09",
+        "E2E-PP-HP-11",
+        "E2E-PP-HP-14"
+      ],
+      "evidence": "Must remain false after checking sprite eyes/edges, catch effects, battle effects, and gacha reveal frames."
+    },
+    {
+      "key": "rewardOrQuotaMismatch",
+      "type": "defect",
+      "cases": [
+        "E2E-PP-HP-03",
+        "E2E-PP-HP-05",
+        "E2E-PP-HP-07",
+        "E2E-PP-HP-08",
+        "E2E-PP-HP-12",
+        "E2E-PP-HP-13"
+      ],
+      "evidence": "Must remain false after reward and quota math review."
+    }
+  ],
+  "artifacts": {
+    "E2E-PP-HP-01": {
+      "id": "E2E-PP-HP-01",
+      "expectedBasename": "E2E-PP-HP-01",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-01.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-01.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-01.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-01.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-01.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-02": {
+      "id": "E2E-PP-HP-02",
+      "expectedBasename": "E2E-PP-HP-02",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-02.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-02.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-02.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-02.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-02.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-03": {
+      "id": "E2E-PP-HP-03",
+      "expectedBasename": "E2E-PP-HP-03",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-03.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-03.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-03.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-03.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-03.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-04": {
+      "id": "E2E-PP-HP-04",
+      "expectedBasename": "E2E-PP-HP-04",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-04.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-04.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-04.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-04.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-04.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-05": {
+      "id": "E2E-PP-HP-05",
+      "expectedBasename": "E2E-PP-HP-05",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-05.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-05.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-05.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-05.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-05.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-06": {
+      "id": "E2E-PP-HP-06",
+      "expectedBasename": "E2E-PP-HP-06",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-06.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-06.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-06.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-06.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-06.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-07": {
+      "id": "E2E-PP-HP-07",
+      "expectedBasename": "E2E-PP-HP-07",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-07.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-07.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-07.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-07.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-07.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-08": {
+      "id": "E2E-PP-HP-08",
+      "expectedBasename": "E2E-PP-HP-08",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-08.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-08.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-08.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-08.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-08.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-09": {
+      "id": "E2E-PP-HP-09",
+      "expectedBasename": "E2E-PP-HP-09",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-09.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-09.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-09.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-09.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-09.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-10": {
+      "id": "E2E-PP-HP-10",
+      "expectedBasename": "E2E-PP-HP-10",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-10.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-10.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-10.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-10.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-10.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-11": {
+      "id": "E2E-PP-HP-11",
+      "expectedBasename": "E2E-PP-HP-11",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-11.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-11.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-11.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-11.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-11.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-12": {
+      "id": "E2E-PP-HP-12",
+      "expectedBasename": "E2E-PP-HP-12",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-12.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-12.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-12.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-12.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-12.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-13": {
+      "id": "E2E-PP-HP-13",
+      "expectedBasename": "E2E-PP-HP-13",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-13.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-13.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-13.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-13.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-13.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-14": {
+      "id": "E2E-PP-HP-14",
+      "expectedBasename": "E2E-PP-HP-14",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-14.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-14.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-14.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-14.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-14.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "E2E-PP-HP-15": {
+      "id": "E2E-PP-HP-15",
+      "expectedBasename": "E2E-PP-HP-15",
+      "expectedExtensions": [
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".mp4",
+        ".mov"
+      ],
+      "candidates": [
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-15.png",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-15.jpg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-15.jpeg",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-15.mp4",
+        "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/manual-e2e-artifacts-2026-06-13/E2E-PP-HP-15.mov"
+      ],
+      "checkedCandidates": [],
+      "file": null,
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "mediaType": "image",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    }
+  },
+  "missingArtifacts": [
+    "E2E-PP-HP-01",
+    "E2E-PP-HP-02",
+    "E2E-PP-HP-03",
+    "E2E-PP-HP-04",
+    "E2E-PP-HP-05",
+    "E2E-PP-HP-06",
+    "E2E-PP-HP-07",
+    "E2E-PP-HP-08",
+    "E2E-PP-HP-09",
+    "E2E-PP-HP-10",
+    "E2E-PP-HP-11",
+    "E2E-PP-HP-12",
+    "E2E-PP-HP-13",
+    "E2E-PP-HP-14",
+    "E2E-PP-HP-15"
+  ],
+  "invalidArtifacts": [],
+  "duplicateArtifacts": [],
+  "cases": [
+    {
+      "id": "E2E-PP-HP-01",
+      "title": "新用户注册直接进首页（不绑定）",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-02",
+      "title": "onboardingPrimary 开新手球",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-03",
+      "title": "学习训练 10 题 → 升级",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-04",
+      "title": "答错题 → 错题本复习",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-05",
+      "title": "学习副本\"语文书院\"自动滚动 + 通关",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-06",
+      "title": "野外初心草地 → PK 赢 → 捕捉",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-07",
+      "title": "古代遗迹 → 寻找已进化 → 失败 → 剩余次数",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-08",
+      "title": "失败 3 次 → 三按钮全锁",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-09",
+      "title": "仓库切换 active → 学习用新 active",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-10",
+      "title": "sidebar 改用户名 + 重名 409",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-11",
+      "title": "图鉴 438 原创精灵 + 18 type 分组",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-12",
+      "title": "每日签到 + 连胜阶梯",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-13",
+      "title": "周末双倍 banner",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-14",
+      "title": "view 切换保持 PC 布局",
+      "status": "pass"
+    },
+    {
+      "id": "E2E-PP-HP-15",
+      "title": "注销 → 重登 → state 恢复",
+      "status": "pass"
+    }
+  ],
+  "errors": [
+    "temporary tunnel URLs are rehearsal-only; rerun manual Happy Path on the final public production domain before launch",
+    "missing Happy Path artifacts: E2E-PP-HP-01, E2E-PP-HP-02, E2E-PP-HP-03, E2E-PP-HP-04, E2E-PP-HP-05, E2E-PP-HP-06, E2E-PP-HP-07, E2E-PP-HP-08, E2E-PP-HP-09, E2E-PP-HP-10, E2E-PP-HP-11, E2E-PP-HP-12, E2E-PP-HP-13, E2E-PP-HP-14, E2E-PP-HP-15",
+    "launch readiness attestation failed: launch readiness ok must be true; launch readiness reviewedAt must be an ISO timestamp; launch readiness manualRun metadata invalid: manualRun.manualRunSessionId must be a real stable id with at least 8 characters; manualRun.deviceProfile must identify the reviewed device or viewport; manualRun.appCommit must be a real git commit hash for the reviewed build; manualRun.accountPool must list the real QA accounts used in the run; manualRun.startedAt must be an ISO timestamp; manualRun.completedAt must be an ISO timestamp; manualRun.allCasesFromSameRunConfirmed must be true; manualRun.allArtifactsFromSameRunConfirmed must be true; launch readiness checks must be true: zodiacWildCaptureBlocked, wildCaptureUsesUnifiedRules, zeroGifRuntimeConfirmed, webpSheetCssStepsConfirmed, shopGachaMacBookAirFitConfirmed, gachaUiQualityReviewed, assetLinksRendered, animationVisualQualityReviewed, rewardQuotaMathReviewed; launch readiness defects must be false: brokenImages, oversizedShopOrGachaLayout, gachaUiConfusing, gifRuntimeDependency, zodiacWildCaptureAllowed, animationGhostingOrBlackLine, rewardOrQuotaMismatch; launch readiness caseReviews invalid: E2E-PP-HP-01 caseReview.passed must be true; E2E-PP-HP-01 caseReview.artifactReviewed must be true; E2E-PP-HP-01 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-01 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-02 caseReview.passed must be true; E2E-PP-HP-02 caseReview.artifactReviewed must be true; E2E-PP-HP-02 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-02 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-03 caseReview.passed must be true; E2E-PP-HP-03 caseReview.artifactReviewed must be true; E2E-PP-HP-03 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-03 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-04 caseReview.passed must be true; E2E-PP-HP-04 caseReview.artifactReviewed must be true; E2E-PP-HP-04 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-04 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-05 caseReview.passed must be true; E2E-PP-HP-05 caseReview.artifactReviewed must be true; E2E-PP-HP-05 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-05 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-06 caseReview.passed must be true; E2E-PP-HP-06 caseReview.artifactReviewed must be true; E2E-PP-HP-06 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-06 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-07 caseReview.passed must be true; E2E-PP-HP-07 caseReview.artifactReviewed must be true; E2E-PP-HP-07 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-07 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-08 caseReview.passed must be true; E2E-PP-HP-08 caseReview.artifactReviewed must be true; E2E-PP-HP-08 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-08 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-09 caseReview.passed must be true; E2E-PP-HP-09 caseReview.artifactReviewed must be true; E2E-PP-HP-09 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-09 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-10 caseReview.passed must be true; E2E-PP-HP-10 caseReview.artifactReviewed must be true; E2E-PP-HP-10 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-10 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-11 caseReview.passed must be true; E2E-PP-HP-11 caseReview.artifactReviewed must be true; E2E-PP-HP-11 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-11 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-12 caseReview.passed must be true; E2E-PP-HP-12 caseReview.artifactReviewed must be true; E2E-PP-HP-12 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-12 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-13 caseReview.passed must be true; E2E-PP-HP-13 caseReview.artifactReviewed must be true; E2E-PP-HP-13 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-13 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-14 caseReview.passed must be true; E2E-PP-HP-14 caseReview.artifactReviewed must be true; E2E-PP-HP-14 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-14 artifact sha256 is unavailable for caseReview binding; E2E-PP-HP-15 caseReview.passed must be true; E2E-PP-HP-15 caseReview.artifactReviewed must be true; E2E-PP-HP-15 caseReview.operatorNote must describe the observed pass; E2E-PP-HP-15 artifact sha256 is unavailable for caseReview binding"
+  ]
+}

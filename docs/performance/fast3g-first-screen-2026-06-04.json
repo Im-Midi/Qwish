@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "thresholdMs": 2000,
+  "url": "http://127.0.0.1:54839/",
+  "browserPath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "network": {
+    "label": "Fast 3G",
+    "latencyMs": 150,
+    "downloadThroughputBytes": 200000,
+    "uploadThroughputBytes": 93750
+  },
+  "metrics": {
+    "firstContentfulPaintMs": 1568,
+    "firstScreenReadyMs": 1892,
+    "domContentLoadedMs": 1874,
+    "loadEventEndMs": 2059,
+    "transferBytes": 304713,
+    "requestCount": 10,
+    "failedRequestCount": 0
+  },
+  "firstScreen": {
+    "visibleView": "auth",
+    "title": "校园宠物-Qwish",
+    "text": "跳到主内容\n乐园首页\n精灵仓库\n背包\n野外捕捉\n图鉴\n学习训练\n错题本\n每日任务\n学习副本\n聊天\n好友\n🏆 知识天梯\n✦ 星辉商城 ✦\n LOCAL-FIRST · 16-BIT COMPANION\n欢迎回到校园宠物-Qwish\n\n干净、"
+  },
+  "largestRequests": [
+    {
+      "url": "/app.js?v=1.13-unified-equipment-assets",
+      "type": "Script",
+      "status": 200,
+      "encodedDataLength": 175948,
+      "failed": false
+    },
+    {
+      "url": "/styles.css?v=1.13-unified-equipment-assets",
+      "type": "Stylesheet",
+      "status": 200,
+      "encodedDataLength": 99062,
+      "failed": false
+    },
+    {
+      "url": "/assets/ui/qiwsh-icon-96.png",
+      "type": "Image",
+      "status": 200,
+      "encodedDataLength": 18540,
+      "failed": false
+    },
+    {
+      "url": "/",
+      "type": "Document",
+      "status": 200,
+      "encodedDataLength": 2997,
+      "failed": false
+    },
+    {
+      "url": "/animal-theme.css",
+      "type": "Stylesheet",
+      "status": 200,
+      "encodedDataLength": 1964,
+      "failed": false
+    },
+    {
+      "url": "/manifest.json",
+      "type": "Manifest",
+      "status": 200,
+      "encodedDataLength": 1523,
+      "failed": false
+    },
+    {
+      "url": "/assets/ui/spirit-logo.svg",
+      "type": "Image",
+      "status": 200,
+      "encodedDataLength": 1486,
+      "failed": false
+    },
+    {
+      "url": "/assets/ui/spirit-logo.svg",
+      "type": "Other",
+      "status": 200,
+      "encodedDataLength": 1486,
+      "failed": false
+    }
+  ]
+}

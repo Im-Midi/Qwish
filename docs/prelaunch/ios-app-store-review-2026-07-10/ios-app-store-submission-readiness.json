@@ -1,0 +1,98 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "kind": "ios-app-store-submission-readiness",
+  "reviewer": "NG",
+  "reviewedAt": null,
+  "instructions": [
+    "Fill this file only after a real native iOS run.",
+    "Set ok=true only after every check is true, every defect is false, and required screenshots/review files exist.",
+    "This template is intentionally fail-closed and does not satisfy ios:gate."
+  ],
+  "backendUrl": "https://qwish.example.com",
+  "requiredSubmissionMetadata": [
+    "submissionRunSessionId",
+    "backendUrl",
+    "appBuild",
+    "appCommit",
+    "screenshotSet",
+    "privacyLabelsVersion",
+    "reviewNotesVersion",
+    "startedAt",
+    "completedAt",
+    "appStoreConnectDraftConfirmed",
+    "screenshotsFromSameBuildConfirmed",
+    "reviewNotesMatchBackendConfirmed",
+    "privacyLabelsReviewedForThisSubmission"
+  ],
+  "submissionRun": {
+    "submissionRunSessionId": "<stable id for this App Store submission review run>",
+    "backendUrl": "https://qwish.example.com",
+    "appBuild": "<bundle version/build>",
+    "appCommit": "<git commit hash of submitted native build>",
+    "screenshotSet": "docs/prelaunch/ios-app-store-screenshots-2026-07-10",
+    "privacyLabelsVersion": 2,
+    "reviewNotesVersion": "<App Store Connect draft/review notes version>",
+    "startedAt": null,
+    "completedAt": null,
+    "appStoreConnectDraftConfirmed": false,
+    "screenshotsFromSameBuildConfirmed": false,
+    "reviewNotesMatchBackendConfirmed": false,
+    "privacyLabelsReviewedForThisSubmission": false
+  },
+  "screenshotReviews": {
+    "1": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-screenshot-1.png>",
+      "operatorNote": ""
+    },
+    "2": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-screenshot-2.png>",
+      "operatorNote": ""
+    },
+    "3": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-screenshot-3.png>",
+      "operatorNote": ""
+    },
+    "4": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-screenshot-4.png>",
+      "operatorNote": ""
+    },
+    "5": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-screenshot-5.png>",
+      "operatorNote": ""
+    }
+  },
+  "ipadScreenshotReviews": {
+    "1": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-ipad-screenshot-1.png>",
+      "operatorNote": ""
+    },
+    "2": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-ipad-screenshot-2.png>",
+      "operatorNote": ""
+    },
+    "3": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-ipad-screenshot-3.png>",
+      "operatorNote": ""
+    },
+    "4": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-ipad-screenshot-4.png>",
+      "operatorNote": ""
+    },
+    "5": {
+      "reviewed": false,
+      "sha256": "<sha256 of qwish-ipad-screenshot-5.png>",
+      "operatorNote": ""
+    }
+  }
+}

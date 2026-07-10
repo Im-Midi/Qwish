@@ -1,0 +1,362 @@
+{
+  "ok": false,
+  "status": "no-go",
+  "generatedAt": "2026-06-04T16:10:49.405Z",
+  "summary": {
+    "totalGates": 15,
+    "passed": 11,
+    "blockers": 4,
+    "blockerIds": [
+      "ios-native-ui",
+      "ios-storekit",
+      "ios-native-animation",
+      "ios-app-store-assets"
+    ]
+  },
+  "gates": [
+    {
+      "id": "ios-native-policy",
+      "checklist": [
+        1,
+        2,
+        3
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Accepted ADR and iOS checklist reject the WebView wrapper path.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/ADR-IOS-NATIVE-APP-2026-06-04.md",
+      "details": {
+        "checklist": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/IOS_LAUNCH_CHECKLIST.md",
+        "acceptedAdr": true,
+        "noWebViewWrapperPolicy": true
+      }
+    },
+    {
+      "id": "ios-swift-core",
+      "checklist": [
+        4,
+        5,
+        6
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Swift Package core exists with Bearer auth and Keychain token storage.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Package.swift",
+      "details": {
+        "readme": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/README.md",
+        "packageName": true,
+        "ios16": true,
+        "bearerAuth": true,
+        "keychain": true
+      }
+    },
+    {
+      "id": "ios-no-webview-wrapper-source",
+      "checklist": [
+        7
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "ios-native source has no WebView wrapper markers.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native",
+      "details": {
+        "matches": []
+      }
+    },
+    {
+      "id": "ios-swiftui-source",
+      "checklist": [
+        8,
+        10,
+        11
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "SwiftUI native screen source exists for the core iOS app shell.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+      "details": {
+        "package": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Package.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+        "missingScreens": [],
+        "hasRootView": true,
+        "hasTabView": true,
+        "hasNavigationStack": true
+      }
+    },
+    {
+      "id": "ios-swiftui-app-entry-source",
+      "checklist": [
+        4,
+        8,
+        10,
+        11
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "SwiftUI @main app entry source exists for the native iOS app target.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishApp/QwishApp.swift",
+      "details": {
+        "package": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Package.swift",
+        "support": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAppSmoke/main.swift",
+        "hasMainApp": true,
+        "hasWindowGroup": true,
+        "bundleIdentifier": "com.qwish.petparadise",
+        "appSmoke": true
+      }
+    },
+    {
+      "id": "ios-xcode-project-source",
+      "checklist": [
+        4,
+        8
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Xcode iOS application project source exists for the native SwiftUI app target.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/QwishNative.xcodeproj/project.pbxproj",
+      "details": {
+        "workspace": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/QwishNative.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+        "infoPlist": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Xcode/QwishApp/Info.plist",
+        "entitlements": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Xcode/QwishApp/QwishApp.entitlements",
+        "debugConfig": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Xcode/Config/Debug.xcconfig",
+        "releaseConfig": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Xcode/Config/Release.xcconfig",
+        "hasApplicationTarget": true,
+        "hasLocalSwiftPackage": true,
+        "hasNativeAppSource": true,
+        "packageProducts": {
+          "appSupport": true,
+          "ui": true
+        },
+        "bundleIdentifier": "com.qwish.petparadise"
+      }
+    },
+    {
+      "id": "ios-native-session-source",
+      "checklist": [
+        9,
+        10,
+        11
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "SwiftUI session source wires login/register/current-user/logout through QwishAuthService.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishSessionViewModel.swift",
+      "details": {
+        "screens": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+        "hasLogin": true,
+        "hasRegister": true,
+        "hasCurrentUser": true,
+        "hasLogout": true
+      }
+    },
+    {
+      "id": "ios-native-game-data-source",
+      "checklist": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "SwiftUI native screens have game API service/view-model data flow source.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishGameService.swift",
+      "details": {
+        "models": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishModels.swift",
+        "viewModel": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishGameDashboardViewModel.swift",
+        "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+        "missingEndpoints": []
+      }
+    },
+    {
+      "id": "ios-storekit-source",
+      "checklist": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "StoreKit 2 product/purchase/restore/backend verification source exists.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishStoreKitService.swift",
+      "details": {
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCoreSmoke/main.swift",
+        "uiSmoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+        "viewModel": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishStoreKitViewModel.swift",
+        "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+        "readme": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/README.md",
+        "hasProductFetch": true,
+        "hasPurchase": true,
+        "hasNativePurchaseFlow": true,
+        "hasAppleIAPOnlyOrderCreation": true,
+        "hasStoreKitViewModel": true,
+        "hasStoreKitShopUi": true,
+        "hasEntitlements": true,
+        "hasTransactionUpdates": true,
+        "hasBackendVerification": true,
+        "missingProducts": []
+      }
+    },
+    {
+      "id": "ios-native-animation-source",
+      "checklist": [
+        17,
+        18,
+        19
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "Native SwiftUI Canvas sprite-sheet animation source exists and is smoke-tested.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+      "details": {
+        "package": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Package.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAnimationSmoke/main.swift",
+        "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+        "hasManifest": true,
+        "hasCanvas": true,
+        "hasTimeline": true,
+        "hasPadding": true,
+        "hasReducedMotion": true
+      }
+    },
+    {
+      "id": "ios-account-deletion-source",
+      "checklist": [
+        21,
+        24,
+        25
+      ],
+      "ok": true,
+      "status": "pass",
+      "blocker": false,
+      "summary": "In-app account deletion request/cancel source exists for iOS review.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/server/routes/routes-account.mjs",
+      "details": {
+        "api": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishAPIClient.swift",
+        "auth": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishAuthService.swift",
+        "models": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCore/QwishModels.swift",
+        "session": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishSessionViewModel.swift",
+        "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+        "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishCoreSmoke/main.swift",
+        "retentionDays": 30
+      }
+    },
+    {
+      "id": "ios-native-ui",
+      "checklist": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "SwiftUI native screen evidence is incomplete.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-evidence-2026-06-04.json",
+      "details": {
+        "noWebViewWrapper": true,
+        "missingScreens": [],
+        "errors": [
+          "missing simulator/device screenshots: login, home, warehouse, wild, gacha, shop, profile"
+        ]
+      }
+    },
+    {
+      "id": "ios-storekit",
+      "checklist": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "StoreKit 2 sandbox purchase evidence is incomplete.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-storekit-evidence-2026-06-04.json",
+      "details": {
+        "storeKit2": true,
+        "sandboxPurchase": false,
+        "restorePurchase": false,
+        "backendVerified": false,
+        "missingProducts": [],
+        "errors": [
+          "missing StoreKit product fetch sandbox review file",
+          "missing sandbox purchase review files: membership, coin pack, star shop, rename card",
+          "missing restore purchase sandbox review file",
+          "missing backend Apple IAP verification review file"
+        ]
+      }
+    },
+    {
+      "id": "ios-native-animation",
+      "checklist": [
+        17,
+        18,
+        19
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "native animation evidence is incomplete.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-evidence-2026-06-04.json",
+      "details": {
+        "renderer": "SwiftUI Canvas",
+        "spriteSheet": true,
+        "noGifInBundle": true,
+        "missingReviews": [
+          "movement",
+          "capture",
+          "battle",
+          "gacha"
+        ],
+        "errors": [
+          "missing visual review files: movement, capture, battle, gacha"
+        ]
+      }
+    },
+    {
+      "id": "ios-app-store-assets",
+      "checklist": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "ok": false,
+      "status": "fail",
+      "blocker": true,
+      "summary": "App Store submission asset evidence is incomplete.",
+      "evidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-app-store-evidence-2026-06-04.json",
+      "details": {
+        "missingFlags": [
+          "reviewNotes"
+        ],
+        "errors": [
+          "missing --test-account review note",
+          "missing --iap-notes review note",
+          "Review Notes evidence is incomplete"
+        ]
+      }
+    }
+  ]
+}

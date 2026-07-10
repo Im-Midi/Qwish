@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "bundleIdentifier": "com.qwish.petparadise",
+  "purpose": "Local StoreKit setup manifest for Xcode StoreKit configuration and App Store Connect product creation.",
+  "backendVerificationEndpoint": "/api/payment/callback/apple-iap",
+  "currency": "USD",
+  "localizations": [
+    {
+      "locale": "en_US",
+      "displayNamePrefix": "Qwish"
+    },
+    {
+      "locale": "zh_Hans",
+      "displayNamePrefix": "Qwish"
+    }
+  ],
+  "products": [
+    {
+      "productId": "com.qwish.membership.v1",
+      "referenceName": "Qwish V1 Membership",
+      "appleProductType": "Non-Renewing Subscription",
+      "displayPrice": "4.99",
+      "subscriptionPeriod": "P1M",
+      "backendEndpoint": "/api/membership/purchase",
+      "nativeOrderKind": "membership(tier: v1, months: 1)",
+      "reviewFile": "ios-storekit-membership-purchase",
+      "fulfillment": {
+        "kind": "membership",
+        "tier": "v1",
+        "months": 1,
+        "idempotencyRequired": true,
+        "proofFields": [
+          "transactionId",
+          "originalTransactionId",
+          "orderId",
+          "membershipTier",
+          "membershipExpiresAt"
+        ]
+      },
+      "requiredForLaunch": true
+    },
+    {
+      "productId": "com.qwish.membership.v2",
+      "referenceName": "Qwish V2 Membership",
+      "appleProductType": "Non-Renewing Subscription",
+      "displayPrice": "9.99",
+      "subscriptionPeriod": "P1M",
+      "backendEndpoint": "/api/membership/purchase",
+      "nativeOrderKind": "membership(tier: v2, months: 1)",
+      "reviewFile": "ios-storekit-membership-purchase",
+      "fulfillment": {
+        "kind": "membership",
+        "tier": "v2",
+        "months": 1,
+        "idempotencyRequired": true,
+        "proofFields": [
+          "transactionId",
+          "originalTransactionId",
+          "orderId",
+          "membershipTier",
+          "membershipExpiresAt"
+        ]
+      },
+      "requiredForLaunch": true
+    },
+    {
+      "productId": "com.qwish.membership.v3",
+      "referenceName": "Qwish V3 Membership",
+      "appleProductType": "Non-Renewing Subscription",
+      "displayPrice": "19.99",
+      "subscriptionPeriod": "P1M",
+      "backendEndpoint": "/api/membership/purchase",
+      "nativeOrderKind": "membership(tier: v3, months: 1)",
+      "reviewFile": "ios-storekit-membership-purchase",
+      "fulfillment": {
+        "kind": "membership",
+        "tier": "v3",
+        "months": 1,
+        "idempotencyRequired": true,
+        "proofFields": [
+          "transactionId",
+          "originalTransactionId",
+          "orderId",
+          "membershipTier",
+          "membershipExpiresAt"
+        ]
+      },
+      "requiredForLaunch": true
+    },
+    {
+      "productId": "com.qwish.coin_pack.100",
+      "referenceName": "Qwish 100 Coin Pack",
+      "appleProductType": "Consumable",
+      "displayPrice": "0.99",
+      "backendEndpoint": "/api/star-shop/buy-coins",
+      "nativeOrderKind": "coinPack(quantity: 100)",
+      "reviewFile": "ios-storekit-coin-pack-purchase",
+      "fulfillment": {
+        "kind": "coinPack",
+        "quantity": 100,
+        "idempotencyRequired": true,
+        "proofFields": [
+          "transactionId",
+          "originalTransactionId",
+          "orderId",
+          "coinDelta",
+          "balanceAfter"
+        ]
+      },
+      "requiredForLaunch": true
+    },
+    {
+      "productId": "com.qwish.starshop.set.common",
+      "referenceName": "Qwish Star Shop Common Set",
+      "appleProductType": "Non-Consumable",
+      "displayPrice": "2.99",
+      "backendEndpoint": "/api/star-shop/purchase",
+      "nativeOrderKind": "starShopSet(setId: star-shop-common)",
+      "reviewFile": "ios-storekit-starshop-purchase",
+      "fulfillment": {
+        "kind": "starShopSet",
+        "setId": "star-shop-common",
+        "idempotencyRequired": true,
+        "proofFields": [
+          "transactionId",
+          "originalTransactionId",
+          "orderId",
+          "setId",
+          "inventoryItemIds"
+        ]
+      },
+      "requiredForLaunch": true
+    },
+    {
+      "productId": "com.qwish.item.rename_card",
+      "referenceName": "Qwish Rename Card",
+      "appleProductType": "Consumable",
+      "displayPrice": "0.99",
+      "backendEndpoint": "/api/star-shop/buy-rename-card",
+      "nativeOrderKind": "renameCard",
+      "reviewFile": "ios-storekit-rename-card-purchase",
+      "fulfillment": {
+        "kind": "renameCard",
+        "itemId": "rename-card",
+        "quantity": 1,
+        "idempotencyRequired": true,
+        "proofFields": [
+          "transactionId",
+          "originalTransactionId",
+          "orderId",
+          "itemId",
+          "itemQuantity"
+        ]
+      },
+      "requiredForLaunch": true
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "ok": true,
+  "createdAt": "2026-06-05T19:48:24.623Z",
+  "baseUrl": "http://127.0.0.1:54714",
+  "browserPath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "account": {
+    "ok": true,
+    "phone": "13988879341",
+    "username": "layout_88879341",
+    "userId": 1,
+    "petCount": 1
+  },
+  "screenshotDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/shop-gacha-layout-screenshots-2026-06-06",
+  "runs": [
+    {
+      "ok": true,
+      "scenario": "gacha",
+      "viewport": "macbook-air",
+      "screenshot": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/shop-gacha-layout-screenshots-2026-06-06/gacha-macbook-air.png",
+      "measurement": {
+        "viewport": {
+          "id": "macbook-air",
+          "label": "MacBook Air 1440x800",
+          "width": 1440,
+          "height": 800,
+          "devicePixelRatio": 1
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "scrollHeight": 800
+        },
+        "roots": [
+          {
+            "selector": "#shopView",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 1128,
+            "height": 666.8,
+            "top": 66.6,
+            "right": 1416,
+            "bottom": 733.4,
+            "left": 288,
+            "visible": true,
+            "inViewport": true
+          },
+          {
+            "selector": ".gacha-shell-xinghai",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 1128,
+            "height": 499.7,
+            "top": 233.7,
+            "right": 1416,
+            "bottom": 733.4,
+            "left": 288,
+            "visible": true,
+            "inViewport": true
+          },
+          {
+            "selector": ".gacha-terminal-panel",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 603.7,
+            "height": 499.7,
+            "top": 233.7,
+            "right": 891.7,
+            "bottom": 733.4,
+            "left": 288,
+            "visible": true,
+            "inViewport": true
+          },
+          {
+            "selector": ".gacha-pool-poster",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 514.3,
+            "height": 499.7,
+            "top": 233.7,
+            "right": 1416,
+            "bottom": 733.4,
+            "left": 901.7,
+            "visible": true,
+            "inViewport": true
+          }
+        ],
+        "critical": [
+          {
+            "selector": "#gachaSingleBtn",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 286.9,
+            "height": 62,
+            "top": 597,
+            "right": 585.9,
+            "bottom": 659,
+            "left": 299,
+            "visible": true,
+            "inViewport": true
+          },
+          {
+            "selector": "#gachaTenBtn",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 286.9,
+            "height": 62,
+            "top": 597,
+            "right": 880.7,
+            "bottom": 659,
+            "left": 593.9,
+            "visible": true,
+            "inViewport": true
+          },
+          {
+            "selector": ".gacha-terminal-panel .gacha-stage",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 581.7,
+            "height": 248,
+            "top": 341,
+            "right": 880.7,
+            "bottom": 589,
+            "left": 299,
+            "visible": true,
+            "inViewport": true
+          }
+        ],
+        "criticalInViewport": true,
+        "horizontalOverflowPx": 0,
+        "hasHorizontalOverflow": false,
+        "overflowingElements": [],
+        "imageCount": 31,
+        "brokenImages": [],
+        "renderFailed": false,
+        "textSample": "← 返回商城 STARLIGHT WISH 星辉召唤台 用金币召唤基础形态伙伴。生肖灵兽不会进入野外捕捉池，只能通过合成或星辉召唤获得。 STAR POOL 候选池 稀有度越高概率越低；抽到的伙伴会直接进入精灵仓库。 234 基础形态池 5 稀有度 10 连续翻牌 SUMMON TERMINAL 召唤台 金币 0 召唤一次 1 · 十连 9 READY 选择召唤次数 翻牌会按稀有度播放不同光效和音效。 召唤一次 1 金币 · 单次翻牌 "
+      }
+    },
+    {
+      "ok": true,
+      "scenario": "equipment",
+      "viewport": "macbook-air",
+      "screenshot": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/shop-gacha-layout-screenshots-2026-06-06/equipment-macbook-air.png",
+      "measurement": {
+        "viewport": {
+          "id": "macbook-air",
+          "label": "MacBook Air 1440x800",
+          "width": 1440,
+          "height": 800,
+          "devicePixelRatio": 1
+        },
+        "document": {
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "scrollHeight": 1254
+        },
+        "roots": [
+          {
+            "selector": "#shopView",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 1160,
+            "height": 1222.3,
+            "top": 16,
+            "right": 1432,
+            "bottom": 1238.3,
+            "left": 272,
+            "visible": true,
+            "inViewport": false
+          },
+          {
+            "selector": ".equipment-shop-page",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 1160,
+            "height": 1222.3,
+            "top": 16,
+            "right": 1432,
+            "bottom": 1238.3,
+            "left": 272,
+            "visible": true,
+            "inViewport": false
+          },
+          {
+            "selector": ".equipment-rpg-screen",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 1160,
+            "height": 1107.3,
+            "top": 121,
+            "right": 1432,
+            "bottom": 1228.3,
+            "left": 272,
+            "visible": true,
+            "inViewport": false
+          },
+          {
+            "selector": ".equipment-market-panel",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 678.4,
+            "height": 682.9,
+            "top": 129,
+            "right": 1424,
+            "bottom": 811.9,
+            "left": 745.6,
+            "visible": true,
+            "inViewport": false
+          },
+          {
+            "selector": ".equipment-tool-panel",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 1144,
+            "height": 400.4,
+            "top": 819.9,
+            "right": 1424,
+            "bottom": 1220.3,
+            "left": 280,
+            "visible": true,
+            "inViewport": false
+          }
+        ],
+        "critical": [
+          {
+            "selector": ".equipment-game-hud",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 1160,
+            "height": 89,
+            "top": 16,
+            "right": 1432,
+            "bottom": 105,
+            "left": 272,
+            "visible": true,
+            "inViewport": true
+          },
+          {
+            "selector": ".star-shop-buy-btn",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 70,
+            "height": 42.8,
+            "top": 670,
+            "right": 833.6,
+            "bottom": 712.8,
+            "left": 763.6,
+            "visible": true,
+            "inViewport": true
+          }
+        ],
+        "criticalInViewport": true,
+        "horizontalOverflowPx": 0,
+        "hasHorizontalOverflow": false,
+        "overflowingElements": [],
+        "imageCount": 113,
+        "brokenImages": [],
+        "renderFailed": false,
+        "textSample": "返回 星辉装备库 装备商城 🪙 0 等级 1 6% LOADOUT 装备部位 9部件 1 头盔 2 铠甲 3 护胫 4 靴子 5 武器 6 护肩 7 吊坠 8 戒指 9 面具 装备总加成 详情 ⚔ 攻击 +1,256 🛡 防御 +982 ❤ 生命 +4,350 ✦ 暴击 +12.5% 🍃 闪避 +8.7% ➤ 速度 +15 SET MARKET 套装 购买后发放完整 9 件核心套装。 全部 稀有度⌄ 职业⌄ 仅显示未拥有 传说 神"
+      }
+    },
+    {
+      "ok": true,
+      "scenario": "gacha",
+      "viewport": "mobile-ios",
+      "screenshot": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/shop-gacha-layout-screenshots-2026-06-06/gacha-mobile-ios.png",
+      "measurement": {
+        "viewport": {
+          "id": "mobile-ios",
+          "label": "iPhone logical 390x844",
+          "width": 390,
+          "height": 844,
+          "devicePixelRatio": 3
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "bodyScrollWidth": 390,
+          "scrollHeight": 1269
+        },
+        "roots": [
+          {
+            "selector": "#shopView",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 358,
+            "height": 1072.5,
+            "top": 16,
+            "right": 374,
+            "bottom": 1088.5,
+            "left": 16,
+            "visible": true,
+            "inViewport": false
+          },
+          {
+            "selector": ".gacha-shell-xinghai",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 358,
+            "height": 875.2,
+            "top": 213.3,
+            "right": 374,
+            "bottom": 1088.5,
+            "left": 16,
+            "visible": true,
+            "inViewport": false
+          },
+          {
+            "selector": ".gacha-terminal-panel",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 358,
+            "height": 582.6,
+            "top": 213.3,
+            "right": 374,
+            "bottom": 795.9,
+            "left": 16,
+            "visible": true,
+            "inViewport": true
+          },
+          {
+            "selector": ".gacha-pool-poster",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 358,
+            "height": 282.6,
+            "top": 805.9,
+            "right": 374,
+            "bottom": 1088.5,
+            "left": 16,
+            "visible": true,
+            "inViewport": false
+          }
+        ],
+        "critical": [
+          {
+            "selector": "#gachaSingleBtn",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 162,
+            "height": 68.9,
+            "top": 608.6,
+            "right": 191,
+            "bottom": 677.5,
+            "left": 29,
+            "visible": true,
+            "inViewport": true
+          },
+          {
+            "selector": "#gachaTenBtn",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 162,
+            "height": 68.9,
+            "top": 608.6,
+            "right": 361,
+            "bottom": 677.5,
+            "left": 199,
+            "visible": true,
+            "inViewport": true
+          },
+          {
+            "selector": ".gacha-terminal-panel .gacha-stage",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 332,
+            "height": 262,
+            "top": 336.6,
+            "right": 361,
+            "bottom": 598.6,
+            "left": 29,
+            "visible": true,
+            "inViewport": true
+          }
+        ],
+        "criticalInViewport": true,
+        "horizontalOverflowPx": 0,
+        "hasHorizontalOverflow": false,
+        "overflowingElements": [],
+        "imageCount": 31,
+        "brokenImages": [],
+        "renderFailed": false,
+        "textSample": "← 返回商城 STARLIGHT WISH 星辉召唤台 用金币召唤基础形态伙伴。生肖灵兽不会进入野外捕捉池，只能通过合成或星辉召唤获得。 STAR POOL 候选池 稀有度越高概率越低；抽到的伙伴会直接进入精灵仓库。 234 基础形态池 5 稀有度 10 连续翻牌 SUMMON TERMINAL 召唤台 金币 0 召唤一次 1 · 十连 9 READY 选择召唤次数 翻牌会按稀有度播放不同光效和音效。 召唤一次 1 金币 · 单次翻牌 "
+      }
+    },
+    {
+      "ok": true,
+      "scenario": "equipment",
+      "viewport": "mobile-ios",
+      "screenshot": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/shop-gacha-layout-screenshots-2026-06-06/equipment-mobile-ios.png",
+      "measurement": {
+        "viewport": {
+          "id": "mobile-ios",
+          "label": "iPhone logical 390x844",
+          "width": 390,
+          "height": 844,
+          "devicePixelRatio": 3
+        },
+        "document": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "bodyScrollWidth": 390,
+          "scrollHeight": 2775
+        },
+        "roots": [
+          {
+            "selector": "#shopView",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 382,
+            "height": 2682.6,
+            "top": 4,
+            "right": 386,
+            "bottom": 2686.6,
+            "left": 4,
+            "visible": true,
+            "inViewport": false
+          },
+          {
+            "selector": ".equipment-shop-page",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 382,
+            "height": 2682.6,
+            "top": 4,
+            "right": 386,
+            "bottom": 2686.6,
+            "left": 4,
+            "visible": true,
+            "inViewport": false
+          },
+          {
+            "selector": ".equipment-rpg-screen",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 382,
+            "height": 2473.6,
+            "top": 203,
+            "right": 386,
+            "bottom": 2676.6,
+            "left": 4,
+            "visible": true,
+            "inViewport": false
+          },
+          {
+            "selector": ".equipment-market-panel",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 366,
+            "height": 1265.6,
+            "top": 435,
+            "right": 378,
+            "bottom": 1700.6,
+            "left": 12,
+            "visible": true,
+            "inViewport": false
+          },
+          {
+            "selector": ".equipment-tool-panel",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 366,
+            "height": 960,
+            "top": 1708.6,
+            "right": 378,
+            "bottom": 2668.6,
+            "left": 12,
+            "visible": true,
+            "inViewport": false
+          }
+        ],
+        "critical": [
+          {
+            "selector": ".equipment-game-hud",
+            "found": true,
+            "display": "grid",
+            "visibility": "visible",
+            "width": 382,
+            "height": 183,
+            "top": 4,
+            "right": 386,
+            "bottom": 187,
+            "left": 4,
+            "visible": true,
+            "inViewport": true
+          },
+          {
+            "selector": ".star-shop-buy-btn",
+            "found": true,
+            "display": "block",
+            "visibility": "visible",
+            "width": 332,
+            "height": 38.9,
+            "top": 787.8,
+            "right": 361,
+            "bottom": 826.7,
+            "left": 29,
+            "visible": true,
+            "inViewport": true
+          }
+        ],
+        "criticalInViewport": true,
+        "horizontalOverflowPx": 0,
+        "hasHorizontalOverflow": false,
+        "overflowingElements": [],
+        "imageCount": 113,
+        "brokenImages": [],
+        "renderFailed": false,
+        "textSample": "返回 星辉装备库 装备商城 🪙 0 LOADOUT 装备部位 9部件 1 头盔 2 铠甲 3 护胫 4 靴子 5 武器 6 护肩 7 吊坠 8 戒指 9 面具 SET MARKET 套装 全部 稀有度⌄ 职业⌄ 仅显示未拥有 传说 神火·传说套 🪙 100 购买 史诗 魔焰·史诗套 🪙 75 购买 稀有 深海·稀有套 🪙 50 购买 良品 翠光·优品套 🪙 25 购买 普通 新星·普通套 🪙 10 购买 SUPPLY 金币充"
+      }
+    }
+  ],
+  "networkFailures": [],
+  "consoleErrors": [],
+  "runtimeExceptions": [],
+  "criteria": {
+    "horizontalOverflowPxMax": 2,
+    "gacha": "single pull button, ten pull button, and stage must be visible in the viewport.",
+    "equipment": "HUD, set grid, and first buy button must be visible in the viewport.",
+    "images": "visible #shopView images must resolve with natural dimensions; lazy images below the fold are not treated as broken."
+  },
+  "notes": [
+    "This is layout and asset evidence for the MacBook Air shop/gacha complaint.",
+    "It does not replace manual Happy Path animation/reward/feel review."
+  ]
+}

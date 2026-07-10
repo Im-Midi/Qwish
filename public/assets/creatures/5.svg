@@ -1,0 +1,40 @@
+<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <!-- 岩石龟 岩石/地面 -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1; 0 0" dur="2.6s" repeatCount="indefinite"/>
+    <!-- 龟壳顶 -->
+    <rect x="20" y="20" width="4" height="4" fill="#604030"/>
+    <rect x="24" y="16" width="40" height="4" fill="#604030"/>
+    <rect x="64" y="20" width="4" height="4" fill="#604030"/>
+    <!-- 龟壳 -->
+    <rect x="16" y="24" width="4" height="20" fill="#604030"/>
+    <rect x="68" y="24" width="4" height="20" fill="#604030"/>
+    <rect x="20" y="20" width="48" height="24" fill="#808080"/>
+    <rect x="24" y="24" width="40" height="16" fill="#b0b0b0"/>
+    <!-- 壳花纹 -->
+    <rect x="28" y="28" width="8" height="8" fill="#808080"/>
+    <rect x="40" y="28" width="8" height="8" fill="#808080"/>
+    <rect x="52" y="28" width="8" height="8" fill="#808080"/>
+    <rect x="32" y="32" width="4" height="4" fill="#604030"/>
+    <rect x="44" y="32" width="4" height="4" fill="#604030"/>
+    <rect x="56" y="32" width="4" height="4" fill="#604030"/>
+    <!-- 壳底边 -->
+    <rect x="20" y="44" width="48" height="4" fill="#604030"/>
+    <!-- 头 -->
+    <rect x="64" y="32" width="4" height="4" fill="#604030"/>
+    <rect x="68" y="28" width="12" height="4" fill="#604030"/>
+    <rect x="80" y="32" width="4" height="8" fill="#604030"/>
+    <rect x="68" y="32" width="12" height="8" fill="#a08060"/>
+    <rect x="68" y="40" width="12" height="4" fill="#604030"/>
+    <!-- 眼 -->
+    <rect x="76" y="32" width="4" height="4" fill="#202020"/>
+    <!-- 腿 -->
+    <rect x="20" y="48" width="12" height="12" fill="#604030"/>
+    <rect x="24" y="48" width="8" height="8" fill="#a08060"/>
+    <rect x="52" y="48" width="12" height="12" fill="#604030"/>
+    <rect x="56" y="48" width="8" height="8" fill="#a08060"/>
+    <!-- 尾巴 -->
+    <rect x="12" y="36" width="4" height="4" fill="#604030"/>
+    <rect x="8" y="32" width="4" height="4" fill="#604030"/>
+  </g>
+</svg>

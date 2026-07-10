@@ -1,0 +1,141 @@
+{
+  "identifier": "QWISHLAUNCH20260605",
+  "nonRenewingSubscriptions": [
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "QWISHV1M",
+      "localizations": [
+        {
+          "description": "One month of Qwish V1 membership benefits.",
+          "displayName": "Qwish V1 Membership",
+          "locale": "en_US"
+        },
+        {
+          "description": "One month of Qwish V1 membership benefits.",
+          "displayName": "Qwish V1 Membership",
+          "locale": "zh_Hans"
+        }
+      ],
+      "productID": "com.qwish.membership.v1",
+      "referenceName": "Qwish V1 Membership",
+      "subscriptionPeriod": "P1M",
+      "type": "NonRenewingSubscription"
+    },
+    {
+      "displayPrice": "9.99",
+      "familyShareable": false,
+      "internalID": "QWISHV2M",
+      "localizations": [
+        {
+          "description": "One month of Qwish V2 membership benefits.",
+          "displayName": "Qwish V2 Membership",
+          "locale": "en_US"
+        },
+        {
+          "description": "One month of Qwish V2 membership benefits.",
+          "displayName": "Qwish V2 Membership",
+          "locale": "zh_Hans"
+        }
+      ],
+      "productID": "com.qwish.membership.v2",
+      "referenceName": "Qwish V2 Membership",
+      "subscriptionPeriod": "P1M",
+      "type": "NonRenewingSubscription"
+    },
+    {
+      "displayPrice": "19.99",
+      "familyShareable": false,
+      "internalID": "QWISHV3M",
+      "localizations": [
+        {
+          "description": "One month of Qwish V3 membership benefits.",
+          "displayName": "Qwish V3 Membership",
+          "locale": "en_US"
+        },
+        {
+          "description": "One month of Qwish V3 membership benefits.",
+          "displayName": "Qwish V3 Membership",
+          "locale": "zh_Hans"
+        }
+      ],
+      "productID": "com.qwish.membership.v3",
+      "referenceName": "Qwish V3 Membership",
+      "subscriptionPeriod": "P1M",
+      "type": "NonRenewingSubscription"
+    }
+  ],
+  "products": [
+    {
+      "displayPrice": "0.99",
+      "familyShareable": false,
+      "internalID": "QWISH100",
+      "localizations": [
+        {
+          "description": "Adds 100 Qwish coins after Apple IAP backend verification.",
+          "displayName": "Qwish 100 Coin Pack",
+          "locale": "en_US"
+        },
+        {
+          "description": "Adds 100 Qwish coins after Apple IAP backend verification.",
+          "displayName": "Qwish 100 Coin Pack",
+          "locale": "zh_Hans"
+        }
+      ],
+      "productID": "com.qwish.coin_pack.100",
+      "referenceName": "Qwish 100 Coin Pack",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "QWISHSET",
+      "localizations": [
+        {
+          "description": "Unlocks the launch common Star Shop set after backend verification.",
+          "displayName": "Qwish Star Shop Common Set",
+          "locale": "en_US"
+        },
+        {
+          "description": "Unlocks the launch common Star Shop set after backend verification.",
+          "displayName": "Qwish Star Shop Common Set",
+          "locale": "zh_Hans"
+        }
+      ],
+      "productID": "com.qwish.starshop.set.common",
+      "referenceName": "Qwish Star Shop Common Set",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "0.99",
+      "familyShareable": false,
+      "internalID": "QWISHREN",
+      "localizations": [
+        {
+          "description": "Adds one rename card after Apple IAP backend verification.",
+          "displayName": "Qwish Rename Card",
+          "locale": "en_US"
+        },
+        {
+          "description": "Adds one rename card after Apple IAP backend verification.",
+          "displayName": "Qwish Rename Card",
+          "locale": "zh_Hans"
+        }
+      ],
+      "productID": "com.qwish.item.rename_card",
+      "referenceName": "Qwish Rename Card",
+      "type": "Consumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_timeRate": 0
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

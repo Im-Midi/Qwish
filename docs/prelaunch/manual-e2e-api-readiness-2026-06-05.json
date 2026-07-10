@@ -1,0 +1,301 @@
+{
+  "ok": true,
+  "status": "ready",
+  "createdAt": "2026-06-05T05:57:54.154Z",
+  "baseUrl": "http://127.0.0.1:54955",
+  "tempDataDir": null,
+  "reportFile": "docs/prelaunch/manual-e2e-api-readiness-2026-06-05.json",
+  "replacesManualEvidence": false,
+  "replacesManualSignoff": false,
+  "fixtureReport": {
+    "ok": true,
+    "file": "temp/manual-e2e-fixtures.json",
+    "hpReadinessSummary": {
+      "total": 17,
+      "passed": 17,
+      "failed": 0,
+      "failedIds": []
+    },
+    "invariants": {
+      "creatureTotal": 438,
+      "regularCreaturePool": 426,
+      "zodiacFusionOnlyCount": 12,
+      "zodiacPetsInFixtures": 0,
+      "noGifRuntimeAssetsRequired": true,
+      "replacesManualEvidence": false,
+      "replacesManualSignoff": false
+    }
+  },
+  "checkSummary": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0,
+    "failedIds": []
+  },
+  "checks": [
+    {
+      "id": "HP-01-register-reserved-phone",
+      "description": "Reserved HP-01 phone can register in the prepared temp DB.",
+      "ok": true,
+      "details": {
+        "response": {
+          "status": 200,
+          "user": {
+            "id": 6,
+            "username": "qa_new_manual_api",
+            "phone": "13800000001",
+            "pokemonCount": 0,
+            "bagCount": 1,
+            "totalAnswered": 0,
+            "openedStarterBall": false
+          }
+        },
+        "user": {
+          "id": 6,
+          "phone": "13800000001",
+          "username": "qa_new_manual_api",
+          "openedStarterBall": false
+        }
+      }
+    },
+    {
+      "id": "auth-login-bound-fixture",
+      "description": "qa_bound_001 can log in with the documented QA password.",
+      "ok": true,
+      "details": {
+        "response": {
+          "status": 200,
+          "user": {
+            "id": 2,
+            "username": "qa_bound_001",
+            "phone": "13800000002",
+            "pokemonCount": 5,
+            "bagCount": 7,
+            "totalAnswered": 20,
+            "openedStarterBall": true
+          }
+        }
+      }
+    },
+    {
+      "id": "HP-09-active-switch",
+      "description": "Warehouse active-pet switch returns exactly one active pet matching the chosen instance.",
+      "ok": true,
+      "details": {
+        "chosenInstanceId": "qa-2-bound-b",
+        "response": {
+          "status": 200,
+          "user": {
+            "id": 2,
+            "username": "qa_bound_001",
+            "phone": "13800000002",
+            "pokemonCount": 5,
+            "bagCount": 7,
+            "totalAnswered": 20,
+            "openedStarterBall": true
+          }
+        },
+        "activePets": [
+          {
+            "instanceId": "qa-2-bound-b",
+            "pokemonId": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "HP-10-username-duplicate",
+      "description": "Username collision fixture returns 409 before consuming rename-card state.",
+      "ok": true,
+      "details": {
+        "response": {
+          "status": 409,
+          "error": "该用户名已被使用"
+        }
+      }
+    },
+    {
+      "id": "HP-11-pokedex-total",
+      "description": "Pokedex API returns all 438 original creatures and captured fixture entries.",
+      "ok": true,
+      "details": {
+        "summary": {
+          "seenCount": 5,
+          "caughtCount": 5,
+          "total": 438
+        },
+        "entryCount": 5
+      }
+    },
+    {
+      "id": "HP-12-signin-repeat-guard",
+      "description": "Signin can be claimed once and repeat claim is rejected.",
+      "ok": true,
+      "details": {
+        "before": {
+          "streak": 0,
+          "totalSignIns": 0,
+          "canSignToday": true,
+          "claimedCount": 0
+        },
+        "claim": {
+          "status": 200,
+          "dayClaimed": 1,
+          "streak": 1
+        },
+        "repeat": {
+          "status": 409,
+          "error": "今日已签到"
+        }
+      }
+    },
+    {
+      "id": "HP-12-streak-tier-claim",
+      "description": "Endgame fixture can claim tier-3 streak reward once and repeat claim is rejected.",
+      "ok": true,
+      "details": {
+        "login": {
+          "status": 200,
+          "user": {
+            "id": 3,
+            "username": "qa_endgame_001",
+            "phone": "13800000003",
+            "pokemonCount": 3,
+            "bagCount": 7,
+            "totalAnswered": 120,
+            "openedStarterBall": true
+          }
+        },
+        "before": {
+          "streak": 3,
+          "tier3": {
+            "tier": 3,
+            "reward": {
+              "items": [
+                {
+                  "name": "poke-ball",
+                  "qty": 1
+                },
+                {
+                  "name": "exp-candy-s",
+                  "qty": 1
+                }
+              ],
+              "coins": 0
+            },
+            "claimed": false,
+            "canClaim": true
+          }
+        },
+        "claim": {
+          "status": 200,
+          "newStreak": 3
+        },
+        "repeat": {
+          "status": 409,
+          "error": "该阶梯已领取"
+        }
+      }
+    },
+    {
+      "id": "HP-06-wild-encounters-no-zodiac",
+      "description": "Wild encounter API samples regular creatures only; 12 zodiac/fusion-only pets stay out of wild capture.",
+      "ok": true,
+      "details": {
+        "sampleCount": 12,
+        "sampledCreatureIds": [
+          268,
+          166,
+          217,
+          320,
+          265,
+          10,
+          68,
+          160,
+          237,
+          32,
+          127,
+          93
+        ],
+        "zodiacWildIds": [],
+        "failedResponses": []
+      }
+    },
+    {
+      "id": "HP-06-wild-catch-current-encounter-required",
+      "description": "Wild catch rejects stale or missing encounter state.",
+      "ok": true,
+      "details": {
+        "response": {
+          "status": 409,
+          "error": "只能捕捉当前野外遭遇"
+        }
+      }
+    },
+    {
+      "id": "cross-cutting-gacha-info",
+      "description": "Gacha info API exposes pool size, prices and rarity weights for UI disclosure.",
+      "ok": true,
+      "details": {
+        "body": {
+          "status": 200,
+          "pool": 234,
+          "singleCost": 1,
+          "tenCost": 9,
+          "rarityWeight": {
+            "common": 60,
+            "uncommon": 25,
+            "rare": 10,
+            "epic": 4,
+            "legendary": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "HP-15-logout-login-recovery",
+      "description": "Logout clears session and phone login restores persisted pet/bag/learning state.",
+      "ok": true,
+      "details": {
+        "logout": {
+          "status": 200
+        },
+        "afterLogout": {
+          "user": null,
+          "csrfToken": "a7be52254807c91069c2fdb039c7dee8"
+        },
+        "reloginUser": {
+          "pokemonCount": 5,
+          "bagCount": 7,
+          "totalAnswered": 20
+        }
+      }
+    },
+    {
+      "id": "fixture-readiness-summary",
+      "description": "Manual E2E fixture report remains fully ready and explicitly non-replacing.",
+      "ok": true,
+      "details": {
+        "hpReadinessSummary": {
+          "total": 17,
+          "passed": 17,
+          "failed": 0,
+          "failedIds": []
+        },
+        "invariants": {
+          "creatureTotal": 438,
+          "regularCreaturePool": 426,
+          "zodiacFusionOnlyCount": 12,
+          "zodiacPetsInFixtures": 0,
+          "noGifRuntimeAssetsRequired": true,
+          "replacesManualEvidence": false,
+          "replacesManualSignoff": false
+        }
+      }
+    }
+  ],
+  "diagnostics": {
+    "serverLogsTail": ""
+  },
+  "errors": []
+}

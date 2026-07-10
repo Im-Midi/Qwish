@@ -1,0 +1,269 @@
+{
+  "ok": false,
+  "status": "blocked",
+  "checkedAt": "2026-06-05T19:27:42.667Z",
+  "xcode": {
+    "appPath": "/Applications/Xcode.app",
+    "appInstalled": false,
+    "developerDir": {
+      "ok": true,
+      "value": "/Library/Developer/CommandLineTools",
+      "source": "xcode-select -p",
+      "stdoutTail": "/Library/Developer/CommandLineTools\n",
+      "stderrTail": "",
+      "error": null
+    },
+    "activeFullXcode": false,
+    "version": {
+      "ok": false,
+      "value": null,
+      "source": "xcodebuild -version",
+      "stdoutTail": "",
+      "stderrTail": "xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n",
+      "error": "Command failed: xcodebuild -version\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n"
+    }
+  },
+  "project": {
+    "ok": false,
+    "source": "xcodebuild -list",
+    "schemes": [],
+    "targets": [],
+    "configurations": [],
+    "hasQwishScheme": false,
+    "hasQwishTarget": false,
+    "stdoutTail": "",
+    "stderrTail": "xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n",
+    "error": "Command failed: xcodebuild -list -project /Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/QwishNative.xcodeproj -json\nxcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance\n"
+  },
+  "simulators": {
+    "ok": false,
+    "skipped": false,
+    "source": "xcrun simctl list devices available -j",
+    "availableIphones": [],
+    "stdoutTail": "",
+    "stderrTail": "xcrun: error: unable to find utility \"simctl\", not a developer tool or in PATH\n",
+    "error": "Command failed: xcrun simctl list devices available -j\nxcrun: error: unable to find utility \"simctl\", not a developer tool or in PATH\n"
+  },
+  "screenshots": {
+    "directory": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05",
+    "required": [
+      "login",
+      "home",
+      "warehouse",
+      "wild",
+      "gacha",
+      "gacha-single",
+      "gacha-ten",
+      "shop",
+      "shop-membership",
+      "shop-coins",
+      "shop-starshop",
+      "profile"
+    ],
+    "missing": [
+      "login",
+      "home",
+      "warehouse",
+      "wild",
+      "gacha",
+      "gacha-single",
+      "gacha-ten",
+      "shop",
+      "shop-membership",
+      "shop-coins",
+      "shop-starshop",
+      "profile"
+    ],
+    "invalid": [],
+    "valid": 0,
+    "total": 12,
+    "minimumDimensions": {
+      "width": 320,
+      "height": 568
+    },
+    "items": [
+      {
+        "screen": "login",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-login.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "home",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-home.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "warehouse",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-warehouse.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "wild",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-wild.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "gacha",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-gacha.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "gacha-single",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-gacha-single.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "gacha-ten",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-gacha-ten.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "shop",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-shop.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "shop-membership",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-shop-membership.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "shop-coins",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-shop-coins.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "shop-starshop",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-shop-starshop.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      },
+      {
+        "screen": "profile",
+        "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-05/ios-native-ui-profile.png",
+        "exists": false,
+        "bytes": 0,
+        "sha256": null,
+        "validSignature": false,
+        "width": 0,
+        "height": 0,
+        "dimensionsOk": false,
+        "ok": false,
+        "error": null
+      }
+    ]
+  },
+  "nativeUiEvidence": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-evidence-2026-06-05.json",
+  "nativeUiEvidenceErrors": [
+    "xcodebuild project readiness did not pass: xcodebuild project readiness check was skipped",
+    "missing simulator/device screenshots: login, home, warehouse, wild, gacha, gacha-single, gacha-ten, shop, shop-membership, shop-coins, shop-starshop, profile",
+    "native UI readiness attestation failed: native UI readiness ok must be true; native UI readiness device must match --device iPhone 15 Pro; native UI readiness baseUrl must match --base-url https://metal-ways-hunt.loca.lt; native UI readiness reviewedAt must be an ISO timestamp; native UI readiness checks must be true: nativeSwiftUiConfirmed, noWebViewWrapperConfirmed, safeAreaAndNavigationConfirmed, loginSessionFlowConfirmed, apiBackedDataConfirmed, zodiacWildCaptureRuleVisible, gachaProbabilityDisclosureVisible, shopAppleIapDisclosureVisible, minorPaymentLimitVisible, shopGachaControlsVisible, screenshotsMatchNativeRun; native UI readiness defects must be false: webViewOrBrowserPreview, croppedOrOverflowingLayout, missingCommerceDisclosure, missingZodiacRule, brokenImages, blurredWarehouseSprite, thirdPartyPaymentEntry, deadNavigationOrBackStack; native UI readiness screenReviews invalid: login screenReview.reviewed must be true; login screenshot sha256 is unavailable for screenReview binding; login screenReview.operatorNote must describe the native UI observation; home screenReview.reviewed must be true; home screenshot sha256 is unavailable for screenReview binding; home screenReview.operatorNote must describe the native UI observation; warehouse screenReview.reviewed must be true; warehouse screenshot sha256 is unavailable for screenReview binding; warehouse screenReview.operatorNote must describe the native UI observation; wild screenReview.reviewed must be true; wild screenshot sha256 is unavailable for screenReview binding; wild screenReview.operatorNote must describe the native UI observation; gacha screenReview.reviewed must be true; gacha screenshot sha256 is unavailable for screenReview binding; gacha screenReview.operatorNote must describe the native UI observation; gacha-single screenReview.reviewed must be true; gacha-single screenshot sha256 is unavailable for screenReview binding; gacha-single screenReview.operatorNote must describe the native UI observation; gacha-ten screenReview.reviewed must be true; gacha-ten screenshot sha256 is unavailable for screenReview binding; gacha-ten screenReview.operatorNote must describe the native UI observation; shop screenReview.reviewed must be true; shop screenshot sha256 is unavailable for screenReview binding; shop screenReview.operatorNote must describe the native UI observation; shop-membership screenReview.reviewed must be true; shop-membership screenshot sha256 is unavailable for screenReview binding; shop-membership screenReview.operatorNote must describe the native UI observation; shop-coins screenReview.reviewed must be true; shop-coins screenshot sha256 is unavailable for screenReview binding; shop-coins screenReview.operatorNote must describe the native UI observation; shop-starshop screenReview.reviewed must be true; shop-starshop screenshot sha256 is unavailable for screenReview binding; shop-starshop screenReview.operatorNote must describe the native UI observation; profile screenReview.reviewed must be true; profile screenshot sha256 is unavailable for screenReview binding; profile screenReview.operatorNote must describe the native UI observation"
+  ],
+  "recommendations": [
+    "Install full Xcode from the Mac App Store or Apple Developer downloads; Command Line Tools alone cannot produce iOS launch evidence.",
+    "Switch Terminal to full Xcode: sudo xcode-select -s /Applications/Xcode.app/Contents/Developer",
+    "Open Xcode once, accept the license, and run xcodebuild -runFirstLaunch if Xcode requests setup.",
+    "Open ios-native/QwishNative.xcodeproj in Xcode and confirm scheme/target Qwish are listed.",
+    "Install at least one iPhone simulator runtime in Xcode Settings > Platforms.",
+    "Capture missing native UI screenshots: ios-native-ui-login.png, ios-native-ui-home.png, ios-native-ui-warehouse.png, ios-native-ui-wild.png, ios-native-ui-gacha.png, ios-native-ui-gacha-single.png, ios-native-ui-gacha-ten.png, ios-native-ui-shop.png, ios-native-ui-shop-membership.png, ios-native-ui-shop-coins.png, ios-native-ui-shop-starshop.png, ios-native-ui-profile.png",
+    "Latest native UI evidence errors: xcodebuild project readiness did not pass: xcodebuild project readiness check was skipped; missing simulator/device screenshots: login, home, warehouse, wild, gacha, gacha-single, gacha-ten, shop, shop-membership, shop-coins, shop-starshop, profile; native UI readiness attestation failed: native UI readiness ok must be true; native UI readiness device must match --device iPhone 15 Pro; native UI readiness baseUrl must match --base-url https://metal-ways-hunt.loca.lt; native UI readiness reviewedAt must be an ISO timestamp; native UI readiness checks must be true: nativeSwiftUiConfirmed, noWebViewWrapperConfirmed, safeAreaAndNavigationConfirmed, loginSessionFlowConfirmed, apiBackedDataConfirmed, zodiacWildCaptureRuleVisible, gachaProbabilityDisclosureVisible, shopAppleIapDisclosureVisible, minorPaymentLimitVisible, shopGachaControlsVisible, screenshotsMatchNativeRun; native UI readiness defects must be false: webViewOrBrowserPreview, croppedOrOverflowingLayout, missingCommerceDisclosure, missingZodiacRule, brokenImages, blurredWarehouseSprite, thirdPartyPaymentEntry, deadNavigationOrBackStack; native UI readiness screenReviews invalid: login screenReview.reviewed must be true; login screenshot sha256 is unavailable for screenReview binding; login screenReview.operatorNote must describe the native UI observation; home screenReview.reviewed must be true; home screenshot sha256 is unavailable for screenReview binding; home screenReview.operatorNote must describe the native UI observation; warehouse screenReview.reviewed must be true; warehouse screenshot sha256 is unavailable for screenReview binding; warehouse screenReview.operatorNote must describe the native UI observation; wild screenReview.reviewed must be true; wild screenshot sha256 is unavailable for screenReview binding; wild screenReview.operatorNote must describe the native UI observation; gacha screenReview.reviewed must be true; gacha screenshot sha256 is unavailable for screenReview binding; gacha screenReview.operatorNote must describe the native UI observation; gacha-single screenReview.reviewed must be true; gacha-single screenshot sha256 is unavailable for screenReview binding; gacha-single screenReview.operatorNote must describe the native UI observation; gacha-ten screenReview.reviewed must be true; gacha-ten screenshot sha256 is unavailable for screenReview binding; gacha-ten screenReview.operatorNote must describe the native UI observation; shop screenReview.reviewed must be true; shop screenshot sha256 is unavailable for screenReview binding; shop screenReview.operatorNote must describe the native UI observation; shop-membership screenReview.reviewed must be true; shop-membership screenshot sha256 is unavailable for screenReview binding; shop-membership screenReview.operatorNote must describe the native UI observation; shop-coins screenReview.reviewed must be true; shop-coins screenshot sha256 is unavailable for screenReview binding; shop-coins screenReview.operatorNote must describe the native UI observation; shop-starshop screenReview.reviewed must be true; shop-starshop screenshot sha256 is unavailable for screenReview binding; shop-starshop screenReview.operatorNote must describe the native UI observation; profile screenReview.reviewed must be true; profile screenshot sha256 is unavailable for screenReview binding; profile screenReview.operatorNote must describe the native UI observation",
+    "After Xcode and screenshots are ready, rerun ios:native-ui-evidence and then ios:gate."
+  ],
+  "nextCommand": [
+    "npm run ios:native-ui-evidence -- \\",
+    "  --operator \"NG\" \\",
+    "  --device \"iPhone simulator or real iPhone\" \\",
+    "  --base-url https://qwish.example.com \\",
+    "  --screenshots-dir docs/prelaunch/ios-native-ui-screenshots-YYYY-MM-DD \\",
+    "  --operator-checklist docs/prelaunch/ios-native-ui-operator-checklist-YYYY-MM-DD.md \\",
+    "  --report docs/prelaunch/ios-native-ui-evidence-YYYY-MM-DD.json \\",
+    "  --json"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "ok": false,
+  "createdAt": "2026-06-04T15:27:59.265Z",
+  "checklist": {
+    "items": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "satisfiedByThisEvidence": false
+  },
+  "operator": "Codex",
+  "device": "MacBook SwiftUI app smoke; simulator screenshots pending",
+  "baseUrl": "https://metal-ways-hunt.loca.lt/",
+  "noWebViewWrapper": true,
+  "appEntry": {
+    "hasMainApp": true,
+    "hasWindowGroup": true,
+    "hasRootView": true,
+    "hasBundleIdentifier": true,
+    "hasLaunchConfiguration": true
+  },
+  "screens": {
+    "login": true,
+    "home": true,
+    "warehouse": true,
+    "wild": true,
+    "gacha": true,
+    "shop": true,
+    "profile": true
+  },
+  "appSmoke": {
+    "ok": true,
+    "skipped": false,
+    "stdoutTail": "QwishAppSmoke passed\n",
+    "stderrTail": "[0/1] Planning build\nBuilding for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\nBuild of product 'QwishAppSmoke' complete! (0.33s)\n",
+    "error": null
+  },
+  "smoke": {
+    "ok": true,
+    "skipped": false,
+    "stdoutTail": "QwishUISmoke passed\n",
+    "stderrTail": "Another instance of SwiftPM (PID: 63834) is already running using '/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/.build', waiting until that process has finished execution...Building for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\nBuild of product 'QwishUISmoke' complete! (0.26s)\n",
+    "error": null
+  },
+  "screenshotsDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-04",
+  "screenshots": [
+    {
+      "screen": "login",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-04/ios-native-ui-login.png",
+      "present": false,
+      "width": 0,
+      "height": 0,
+      "ok": false
+    },
+    {
+      "screen": "home",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-04/ios-native-ui-home.png",
+      "present": false,
+      "width": 0,
+      "height": 0,
+      "ok": false
+    },
+    {
+      "screen": "warehouse",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-04/ios-native-ui-warehouse.png",
+      "present": false,
+      "width": 0,
+      "height": 0,
+      "ok": false
+    },
+    {
+      "screen": "wild",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-04/ios-native-ui-wild.png",
+      "present": false,
+      "width": 0,
+      "height": 0,
+      "ok": false
+    },
+    {
+      "screen": "gacha",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-04/ios-native-ui-gacha.png",
+      "present": false,
+      "width": 0,
+      "height": 0,
+      "ok": false
+    },
+    {
+      "screen": "shop",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-04/ios-native-ui-shop.png",
+      "present": false,
+      "width": 0,
+      "height": 0,
+      "ok": false
+    },
+    {
+      "screen": "profile",
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-native-ui-screenshots-2026-06-04/ios-native-ui-profile.png",
+      "present": false,
+      "width": 0,
+      "height": 0,
+      "ok": false
+    }
+  ],
+  "sourceFiles": {
+    "app": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishApp/QwishApp.swift",
+    "appSupport": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAppSupport/QwishAppLaunchConfiguration.swift",
+    "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+    "appSmoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAppSmoke/main.swift",
+    "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUISmoke/main.swift",
+    "package": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Package.swift"
+  },
+  "wrapperMatches": [],
+  "errors": [
+    "missing simulator/device screenshots: login, home, warehouse, wild, gacha, shop, profile"
+  ]
+}

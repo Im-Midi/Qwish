@@ -1,0 +1,2092 @@
+{
+  "subject": "english",
+  "templates": [
+    {
+      "id": "vocab-color",
+      "kind": "english-vocab-color",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "vocab-en-zh-g1",
+      "kind": "english-vocab-color",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "vocab-en-zh-g2",
+      "kind": "english-vocab-color",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "vocab-en-zh-g3",
+      "kind": "english-vocab-color",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "vocab-en-zh-g4",
+      "kind": "english-vocab-color",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "vocab-cn",
+      "kind": "english-vocab-cn",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "vocab-zh-en-g1",
+      "kind": "english-vocab-cn",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "vocab-zh-en-g2",
+      "kind": "english-vocab-cn",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "vocab-zh-en-g3",
+      "kind": "english-vocab-cn",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "vocab-zh-en-g4",
+      "kind": "english-vocab-cn",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "vocab-zh-en-g5",
+      "kind": "english-vocab-cn",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "vocab-zh-en-g6",
+      "kind": "english-vocab-cn",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "article",
+      "kind": "english-article",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "article-g2-basic",
+      "kind": "english-article",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "article-g3-mid",
+      "kind": "english-article",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "article-g4-extend",
+      "kind": "english-article",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "article-g5-deep",
+      "kind": "english-article",
+      "minGrade": 5,
+      "difficulty": "hard"
+    },
+    {
+      "id": "plural",
+      "kind": "english-plural",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "plural-g2-regular",
+      "kind": "english-plural",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "plural-g3-irregular",
+      "kind": "english-plural",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "plural-g4-extend",
+      "kind": "english-plural",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "plural-g5-deep",
+      "kind": "english-plural",
+      "minGrade": 5,
+      "difficulty": "hard"
+    },
+    {
+      "id": "sentence",
+      "kind": "english-sentence",
+      "minGrade": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": "sentence-g3-basic",
+      "kind": "english-sentence",
+      "minGrade": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": "sentence-g4-mid",
+      "kind": "english-sentence",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "sentence-g5-extend",
+      "kind": "english-sentence",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "sentence-g6-deep",
+      "kind": "english-sentence",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "vocab-fill-g2",
+      "kind": "english-vocab-fill",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "vocab-fill-g4",
+      "kind": "english-vocab-fill",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "vocab-fill-g6",
+      "kind": "english-vocab-fill",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "plural-fill-g3",
+      "kind": "english-plural-fill",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "plural-fill-g5",
+      "kind": "english-plural-fill",
+      "minGrade": 5,
+      "difficulty": "hard"
+    },
+    {
+      "id": "vocab-tf-g2",
+      "kind": "english-vocab-tf",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "vocab-tf-g4",
+      "kind": "english-vocab-tf",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "vocab-tf-g6",
+      "kind": "english-vocab-tf",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "sentence-sa-g4",
+      "kind": "english-sentence-sa",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "sentence-sa-g6",
+      "kind": "english-sentence-sa",
+      "minGrade": 6,
+      "difficulty": "hard"
+    },
+    {
+      "id": "vocab-g7-core",
+      "kind": "english-vocab-g7",
+      "minGrade": 7,
+      "difficulty": "medium"
+    },
+    {
+      "id": "vocab-g8-extend",
+      "kind": "english-vocab-g7",
+      "minGrade": 8,
+      "difficulty": "hard"
+    },
+    {
+      "id": "tense-g7-choice",
+      "kind": "english-tense-g7",
+      "minGrade": 7,
+      "difficulty": "medium"
+    },
+    {
+      "id": "tense-g8-deep",
+      "kind": "english-tense-g7",
+      "minGrade": 8,
+      "difficulty": "hard"
+    },
+    {
+      "id": "cloze-g8-context",
+      "kind": "english-cloze-g8",
+      "minGrade": 8,
+      "difficulty": "hard"
+    },
+    {
+      "id": "translation-g9-long",
+      "kind": "english-translation-g9",
+      "minGrade": 9,
+      "difficulty": "hard"
+    }
+  ],
+  "words": [
+    {
+      "en": "red",
+      "zh": "红色"
+    },
+    {
+      "en": "blue",
+      "zh": "蓝色"
+    },
+    {
+      "en": "green",
+      "zh": "绿色"
+    },
+    {
+      "en": "yellow",
+      "zh": "黄色"
+    },
+    {
+      "en": "book",
+      "zh": "书"
+    },
+    {
+      "en": "school",
+      "zh": "学校"
+    },
+    {
+      "en": "friend",
+      "zh": "朋友"
+    },
+    {
+      "en": "family",
+      "zh": "家庭",
+      "plural": "families"
+    },
+    {
+      "en": "apple",
+      "zh": "苹果"
+    },
+    {
+      "en": "orange",
+      "zh": "橙子"
+    },
+    {
+      "en": "city",
+      "zh": "城市",
+      "plural": "cities"
+    },
+    {
+      "en": "story",
+      "zh": "故事",
+      "plural": "stories"
+    },
+    {
+      "en": "science",
+      "zh": "科学"
+    },
+    {
+      "en": "question",
+      "zh": "问题"
+    },
+    {
+      "en": "answer",
+      "zh": "答案"
+    },
+    {
+      "en": "evolution",
+      "zh": "进化"
+    },
+    {
+      "en": "apple",
+      "zh": "苹果",
+      "plural": "apples",
+      "id": "english-material-17"
+    },
+    {
+      "en": "orange",
+      "zh": "橙子",
+      "plural": "oranges",
+      "id": "english-material-18"
+    },
+    {
+      "en": "egg",
+      "zh": "鸡蛋",
+      "plural": "eggs",
+      "id": "english-material-19"
+    },
+    {
+      "en": "umbrella",
+      "zh": "雨伞",
+      "plural": "umbrellas",
+      "id": "english-material-20"
+    },
+    {
+      "en": "school",
+      "zh": "学校",
+      "plural": "schools",
+      "id": "english-material-21"
+    },
+    {
+      "en": "teacher",
+      "zh": "老师",
+      "plural": "teachers",
+      "id": "english-material-22"
+    },
+    {
+      "en": "student",
+      "zh": "学生",
+      "plural": "students",
+      "id": "english-material-23"
+    },
+    {
+      "en": "book",
+      "zh": "书",
+      "plural": "books",
+      "id": "english-material-24"
+    },
+    {
+      "en": "pencil",
+      "zh": "铅笔",
+      "plural": "pencils",
+      "id": "english-material-25"
+    },
+    {
+      "en": "window",
+      "zh": "窗户",
+      "plural": "windows",
+      "id": "english-material-26"
+    },
+    {
+      "en": "river",
+      "zh": "河流",
+      "plural": "rivers",
+      "id": "english-material-27"
+    },
+    {
+      "en": "mountain",
+      "zh": "山",
+      "plural": "mountains",
+      "id": "english-material-28"
+    },
+    {
+      "en": "friend",
+      "zh": "朋友",
+      "plural": "friends",
+      "id": "english-material-29"
+    },
+    {
+      "en": "animal",
+      "zh": "动物",
+      "plural": "animals",
+      "id": "english-material-30"
+    },
+    {
+      "en": "flower",
+      "zh": "花",
+      "plural": "flowers",
+      "id": "english-material-31"
+    },
+    {
+      "en": "black",
+      "zh": "黑色"
+    },
+    {
+      "en": "white",
+      "zh": "白色"
+    },
+    {
+      "en": "pink",
+      "zh": "粉色"
+    },
+    {
+      "en": "purple",
+      "zh": "紫色"
+    },
+    {
+      "en": "orange",
+      "zh": "橙色"
+    },
+    {
+      "en": "brown",
+      "zh": "棕色"
+    },
+    {
+      "en": "grey",
+      "zh": "灰色"
+    },
+    {
+      "en": "gold",
+      "zh": "金色"
+    },
+    {
+      "en": "cat",
+      "zh": "猫",
+      "plural": "cats"
+    },
+    {
+      "en": "dog",
+      "zh": "狗",
+      "plural": "dogs"
+    },
+    {
+      "en": "bird",
+      "zh": "鸟",
+      "plural": "birds"
+    },
+    {
+      "en": "fish",
+      "zh": "鱼",
+      "plural": "fish"
+    },
+    {
+      "en": "rabbit",
+      "zh": "兔子",
+      "plural": "rabbits"
+    },
+    {
+      "en": "tiger",
+      "zh": "老虎",
+      "plural": "tigers"
+    },
+    {
+      "en": "lion",
+      "zh": "狮子",
+      "plural": "lions"
+    },
+    {
+      "en": "panda",
+      "zh": "熊猫",
+      "plural": "pandas"
+    },
+    {
+      "en": "monkey",
+      "zh": "猴子",
+      "plural": "monkeys"
+    },
+    {
+      "en": "elephant",
+      "zh": "大象",
+      "plural": "elephants"
+    },
+    {
+      "en": "horse",
+      "zh": "马",
+      "plural": "horses"
+    },
+    {
+      "en": "cow",
+      "zh": "奶牛",
+      "plural": "cows"
+    },
+    {
+      "en": "sheep",
+      "zh": "羊",
+      "plural": "sheep"
+    },
+    {
+      "en": "duck",
+      "zh": "鸭子",
+      "plural": "ducks"
+    },
+    {
+      "en": "chicken",
+      "zh": "鸡",
+      "plural": "chickens"
+    },
+    {
+      "en": "pen",
+      "zh": "钢笔",
+      "plural": "pens"
+    },
+    {
+      "en": "pencil",
+      "zh": "铅笔",
+      "plural": "pencils"
+    },
+    {
+      "en": "ruler",
+      "zh": "尺子",
+      "plural": "rulers"
+    },
+    {
+      "en": "eraser",
+      "zh": "橡皮",
+      "plural": "erasers"
+    },
+    {
+      "en": "desk",
+      "zh": "书桌",
+      "plural": "desks"
+    },
+    {
+      "en": "chair",
+      "zh": "椅子",
+      "plural": "chairs"
+    },
+    {
+      "en": "classroom",
+      "zh": "教室",
+      "plural": "classrooms"
+    },
+    {
+      "en": "teacher",
+      "zh": "老师",
+      "plural": "teachers"
+    },
+    {
+      "en": "student",
+      "zh": "学生",
+      "plural": "students"
+    },
+    {
+      "en": "bag",
+      "zh": "书包",
+      "plural": "bags"
+    },
+    {
+      "en": "blackboard",
+      "zh": "黑板",
+      "plural": "blackboards"
+    },
+    {
+      "en": "library",
+      "zh": "图书馆",
+      "plural": "libraries"
+    },
+    {
+      "en": "banana",
+      "zh": "香蕉",
+      "plural": "bananas"
+    },
+    {
+      "en": "grape",
+      "zh": "葡萄",
+      "plural": "grapes"
+    },
+    {
+      "en": "pear",
+      "zh": "梨",
+      "plural": "pears"
+    },
+    {
+      "en": "peach",
+      "zh": "桃子",
+      "plural": "peaches"
+    },
+    {
+      "en": "watermelon",
+      "zh": "西瓜",
+      "plural": "watermelons"
+    },
+    {
+      "en": "rice",
+      "zh": "米饭"
+    },
+    {
+      "en": "noodle",
+      "zh": "面条",
+      "plural": "noodles"
+    },
+    {
+      "en": "bread",
+      "zh": "面包"
+    },
+    {
+      "en": "cake",
+      "zh": "蛋糕",
+      "plural": "cakes"
+    },
+    {
+      "en": "milk",
+      "zh": "牛奶"
+    },
+    {
+      "en": "egg",
+      "zh": "鸡蛋",
+      "plural": "eggs"
+    },
+    {
+      "en": "meat",
+      "zh": "肉"
+    },
+    {
+      "en": "one",
+      "zh": "一"
+    },
+    {
+      "en": "two",
+      "zh": "二"
+    },
+    {
+      "en": "three",
+      "zh": "三"
+    },
+    {
+      "en": "four",
+      "zh": "四"
+    },
+    {
+      "en": "five",
+      "zh": "五"
+    },
+    {
+      "en": "six",
+      "zh": "六"
+    },
+    {
+      "en": "seven",
+      "zh": "七"
+    },
+    {
+      "en": "eight",
+      "zh": "八"
+    },
+    {
+      "en": "nine",
+      "zh": "九"
+    },
+    {
+      "en": "ten",
+      "zh": "十"
+    },
+    {
+      "en": "morning",
+      "zh": "早上"
+    },
+    {
+      "en": "noon",
+      "zh": "中午"
+    },
+    {
+      "en": "afternoon",
+      "zh": "下午"
+    },
+    {
+      "en": "evening",
+      "zh": "晚上"
+    },
+    {
+      "en": "night",
+      "zh": "夜晚"
+    },
+    {
+      "en": "today",
+      "zh": "今天"
+    },
+    {
+      "en": "yesterday",
+      "zh": "昨天"
+    },
+    {
+      "en": "tomorrow",
+      "zh": "明天"
+    },
+    {
+      "en": "Monday",
+      "zh": "星期一"
+    },
+    {
+      "en": "Tuesday",
+      "zh": "星期二"
+    },
+    {
+      "en": "Wednesday",
+      "zh": "星期三"
+    },
+    {
+      "en": "Thursday",
+      "zh": "星期四"
+    },
+    {
+      "en": "Friday",
+      "zh": "星期五"
+    },
+    {
+      "en": "Saturday",
+      "zh": "星期六"
+    },
+    {
+      "en": "Sunday",
+      "zh": "星期日"
+    },
+    {
+      "en": "sunny",
+      "zh": "晴朗的"
+    },
+    {
+      "en": "rainy",
+      "zh": "下雨的"
+    },
+    {
+      "en": "cloudy",
+      "zh": "多云的"
+    },
+    {
+      "en": "windy",
+      "zh": "有风的"
+    },
+    {
+      "en": "snowy",
+      "zh": "下雪的"
+    },
+    {
+      "en": "hot",
+      "zh": "热的"
+    },
+    {
+      "en": "cold",
+      "zh": "冷的"
+    },
+    {
+      "en": "warm",
+      "zh": "温暖的"
+    },
+    {
+      "en": "cool",
+      "zh": "凉爽的"
+    },
+    {
+      "en": "father",
+      "zh": "父亲",
+      "plural": "fathers"
+    },
+    {
+      "en": "mother",
+      "zh": "母亲",
+      "plural": "mothers"
+    },
+    {
+      "en": "brother",
+      "zh": "兄弟",
+      "plural": "brothers"
+    },
+    {
+      "en": "sister",
+      "zh": "姐妹",
+      "plural": "sisters"
+    },
+    {
+      "en": "grandfather",
+      "zh": "祖父",
+      "plural": "grandfathers"
+    },
+    {
+      "en": "grandmother",
+      "zh": "祖母",
+      "plural": "grandmothers"
+    },
+    {
+      "en": "baby",
+      "zh": "宝宝",
+      "plural": "babies"
+    },
+    {
+      "en": "head",
+      "zh": "头",
+      "plural": "heads"
+    },
+    {
+      "en": "eye",
+      "zh": "眼睛",
+      "plural": "eyes"
+    },
+    {
+      "en": "ear",
+      "zh": "耳朵",
+      "plural": "ears"
+    },
+    {
+      "en": "nose",
+      "zh": "鼻子",
+      "plural": "noses"
+    },
+    {
+      "en": "mouth",
+      "zh": "嘴巴",
+      "plural": "mouths"
+    },
+    {
+      "en": "hand",
+      "zh": "手",
+      "plural": "hands"
+    },
+    {
+      "en": "foot",
+      "zh": "脚",
+      "plural": "feet"
+    },
+    {
+      "en": "arm",
+      "zh": "手臂",
+      "plural": "arms"
+    },
+    {
+      "en": "leg",
+      "zh": "腿",
+      "plural": "legs"
+    },
+    {
+      "en": "sun",
+      "zh": "太阳"
+    },
+    {
+      "en": "moon",
+      "zh": "月亮"
+    },
+    {
+      "en": "star",
+      "zh": "星星",
+      "plural": "stars"
+    },
+    {
+      "en": "sky",
+      "zh": "天空"
+    },
+    {
+      "en": "tree",
+      "zh": "树",
+      "plural": "trees"
+    },
+    {
+      "en": "flower",
+      "zh": "花",
+      "plural": "flowers"
+    },
+    {
+      "en": "river",
+      "zh": "河流",
+      "plural": "rivers"
+    },
+    {
+      "en": "mountain",
+      "zh": "山",
+      "plural": "mountains"
+    },
+    {
+      "en": "sea",
+      "zh": "海"
+    },
+    {
+      "en": "lake",
+      "zh": "湖",
+      "plural": "lakes"
+    },
+    {
+      "en": "cloud",
+      "zh": "云",
+      "plural": "clouds"
+    },
+    {
+      "en": "rain",
+      "zh": "雨"
+    },
+    {
+      "en": "snow",
+      "zh": "雪"
+    },
+    {
+      "en": "wind",
+      "zh": "风"
+    },
+    {
+      "en": "umbrella",
+      "zh": "雨伞",
+      "plural": "umbrellas"
+    },
+    {
+      "en": "window",
+      "zh": "窗户",
+      "plural": "windows"
+    },
+    {
+      "en": "door",
+      "zh": "门",
+      "plural": "doors"
+    },
+    {
+      "en": "house",
+      "zh": "房子",
+      "plural": "houses"
+    },
+    {
+      "en": "car",
+      "zh": "汽车",
+      "plural": "cars"
+    },
+    {
+      "en": "bike",
+      "zh": "自行车",
+      "plural": "bikes"
+    },
+    {
+      "en": "bus",
+      "zh": "公交车",
+      "plural": "buses"
+    },
+    {
+      "en": "train",
+      "zh": "火车",
+      "plural": "trains"
+    },
+    {
+      "en": "plane",
+      "zh": "飞机",
+      "plural": "planes"
+    },
+    {
+      "en": "ship",
+      "zh": "船",
+      "plural": "ships"
+    },
+    {
+      "en": "animal",
+      "zh": "动物",
+      "plural": "animals"
+    },
+    {
+      "en": "silver",
+      "zh": "银色"
+    },
+    {
+      "en": "violet",
+      "zh": "紫罗兰色"
+    },
+    {
+      "en": "navy",
+      "zh": "藏青色"
+    },
+    {
+      "en": "olive",
+      "zh": "橄榄绿"
+    },
+    {
+      "en": "crimson",
+      "zh": "深红色"
+    },
+    {
+      "en": "ivory",
+      "zh": "象牙色"
+    },
+    {
+      "en": "turquoise",
+      "zh": "青绿色"
+    },
+    {
+      "en": "scarlet",
+      "zh": "猩红色"
+    },
+    {
+      "en": "magenta",
+      "zh": "品红色"
+    },
+    {
+      "en": "beige",
+      "zh": "米色"
+    },
+    {
+      "en": "indigo",
+      "zh": "靛蓝色"
+    },
+    {
+      "en": "maroon",
+      "zh": "栗色"
+    },
+    {
+      "en": "khaki",
+      "zh": "卡其色"
+    },
+    {
+      "en": "coral",
+      "zh": "珊瑚色"
+    },
+    {
+      "en": "amber",
+      "zh": "琥珀色"
+    },
+    {
+      "en": "azure",
+      "zh": "天蓝色"
+    },
+    {
+      "en": "rosy",
+      "zh": "玫瑰色的"
+    },
+    {
+      "en": "emerald",
+      "zh": "翠绿色"
+    },
+    {
+      "en": "lavender",
+      "zh": "薰衣草色"
+    },
+    {
+      "en": "bronze",
+      "zh": "古铜色"
+    },
+    {
+      "en": "strawberry",
+      "zh": "草莓",
+      "plural": "strawberries"
+    },
+    {
+      "en": "pineapple",
+      "zh": "菠萝",
+      "plural": "pineapples"
+    },
+    {
+      "en": "mango",
+      "zh": "芒果",
+      "plural": "mangoes"
+    },
+    {
+      "en": "cherry",
+      "zh": "樱桃",
+      "plural": "cherries"
+    },
+    {
+      "en": "lemon",
+      "zh": "柠檬",
+      "plural": "lemons"
+    },
+    {
+      "en": "tomato",
+      "zh": "番茄",
+      "plural": "tomatoes"
+    },
+    {
+      "en": "potato",
+      "zh": "土豆",
+      "plural": "potatoes"
+    },
+    {
+      "en": "carrot",
+      "zh": "胡萝卜",
+      "plural": "carrots"
+    },
+    {
+      "en": "cabbage",
+      "zh": "卷心菜",
+      "plural": "cabbages"
+    },
+    {
+      "en": "onion",
+      "zh": "洋葱",
+      "plural": "onions"
+    },
+    {
+      "en": "salt",
+      "zh": "盐"
+    },
+    {
+      "en": "sugar",
+      "zh": "糖"
+    },
+    {
+      "en": "juice",
+      "zh": "果汁"
+    },
+    {
+      "en": "tea",
+      "zh": "茶"
+    },
+    {
+      "en": "coffee",
+      "zh": "咖啡"
+    },
+    {
+      "en": "water",
+      "zh": "水"
+    },
+    {
+      "en": "soup",
+      "zh": "汤"
+    },
+    {
+      "en": "fish",
+      "zh": "鱼肉"
+    },
+    {
+      "en": "chicken",
+      "zh": "鸡肉"
+    },
+    {
+      "en": "beef",
+      "zh": "牛肉"
+    },
+    {
+      "en": "wolf",
+      "zh": "狼",
+      "plural": "wolves"
+    },
+    {
+      "en": "fox",
+      "zh": "狐狸",
+      "plural": "foxes"
+    },
+    {
+      "en": "deer",
+      "zh": "鹿",
+      "plural": "deer"
+    },
+    {
+      "en": "goat",
+      "zh": "山羊",
+      "plural": "goats"
+    },
+    {
+      "en": "mouse",
+      "zh": "老鼠",
+      "plural": "mice"
+    },
+    {
+      "en": "owl",
+      "zh": "猫头鹰",
+      "plural": "owls"
+    },
+    {
+      "en": "eagle",
+      "zh": "老鹰",
+      "plural": "eagles"
+    },
+    {
+      "en": "snake",
+      "zh": "蛇",
+      "plural": "snakes"
+    },
+    {
+      "en": "frog",
+      "zh": "青蛙",
+      "plural": "frogs"
+    },
+    {
+      "en": "turtle",
+      "zh": "乌龟",
+      "plural": "turtles"
+    },
+    {
+      "en": "uncle",
+      "zh": "叔叔",
+      "plural": "uncles"
+    },
+    {
+      "en": "aunt",
+      "zh": "阿姨",
+      "plural": "aunts"
+    },
+    {
+      "en": "cousin",
+      "zh": "表兄弟姐妹",
+      "plural": "cousins"
+    },
+    {
+      "en": "child",
+      "zh": "孩子",
+      "plural": "children"
+    },
+    {
+      "en": "son",
+      "zh": "儿子",
+      "plural": "sons"
+    },
+    {
+      "en": "daughter",
+      "zh": "女儿",
+      "plural": "daughters"
+    },
+    {
+      "en": "run",
+      "zh": "跑"
+    },
+    {
+      "en": "jump",
+      "zh": "跳"
+    },
+    {
+      "en": "swim",
+      "zh": "游泳"
+    },
+    {
+      "en": "dance",
+      "zh": "跳舞"
+    },
+    {
+      "en": "sing",
+      "zh": "唱歌"
+    },
+    {
+      "en": "read",
+      "zh": "读"
+    },
+    {
+      "en": "write",
+      "zh": "写"
+    },
+    {
+      "en": "draw",
+      "zh": "画"
+    },
+    {
+      "en": "eat",
+      "zh": "吃"
+    },
+    {
+      "en": "drink",
+      "zh": "喝"
+    },
+    {
+      "en": "sleep",
+      "zh": "睡"
+    },
+    {
+      "en": "wake",
+      "zh": "醒"
+    },
+    {
+      "en": "walk",
+      "zh": "走"
+    },
+    {
+      "en": "speak",
+      "zh": "说"
+    },
+    {
+      "en": "listen",
+      "zh": "听"
+    },
+    {
+      "en": "watch",
+      "zh": "观看",
+      "plural": "watches"
+    },
+    {
+      "en": "play",
+      "zh": "玩"
+    },
+    {
+      "en": "study",
+      "zh": "学习",
+      "plural": "studies"
+    },
+    {
+      "en": "work",
+      "zh": "工作"
+    },
+    {
+      "en": "help",
+      "zh": "帮助"
+    },
+    {
+      "en": "love",
+      "zh": "爱"
+    },
+    {
+      "en": "happy",
+      "zh": "高兴的"
+    },
+    {
+      "en": "sad",
+      "zh": "悲伤的"
+    },
+    {
+      "en": "angry",
+      "zh": "生气的"
+    },
+    {
+      "en": "tired",
+      "zh": "疲倦的"
+    },
+    {
+      "en": "hungry",
+      "zh": "饥饿的"
+    },
+    {
+      "en": "thirsty",
+      "zh": "口渴的"
+    },
+    {
+      "en": "big",
+      "zh": "大的"
+    },
+    {
+      "en": "small",
+      "zh": "小的"
+    },
+    {
+      "en": "tall",
+      "zh": "高的"
+    },
+    {
+      "en": "short",
+      "zh": "矮的/短的"
+    },
+    {
+      "en": "long",
+      "zh": "长的"
+    },
+    {
+      "en": "fast",
+      "zh": "快的"
+    },
+    {
+      "en": "slow",
+      "zh": "慢的"
+    },
+    {
+      "en": "new",
+      "zh": "新的"
+    },
+    {
+      "en": "old",
+      "zh": "旧的"
+    },
+    {
+      "en": "young",
+      "zh": "年轻的"
+    },
+    {
+      "en": "leaf",
+      "zh": "叶子",
+      "plural": "leaves"
+    },
+    {
+      "en": "knife",
+      "zh": "刀",
+      "plural": "knives"
+    },
+    {
+      "en": "tooth",
+      "zh": "牙齿",
+      "plural": "teeth"
+    },
+    {
+      "en": "man",
+      "zh": "男人",
+      "plural": "men"
+    },
+    {
+      "en": "woman",
+      "zh": "女人",
+      "plural": "women"
+    },
+    {
+      "en": "potato",
+      "zh": "土豆",
+      "plural": "potatoes"
+    },
+    {
+      "en": "box",
+      "zh": "盒子",
+      "plural": "boxes"
+    },
+    {
+      "en": "bench",
+      "zh": "长椅",
+      "plural": "benches"
+    },
+    {
+      "en": "brush",
+      "zh": "刷子",
+      "plural": "brushes"
+    },
+    {
+      "en": "country",
+      "zh": "国家",
+      "plural": "countries"
+    },
+    {
+      "en": "apologize",
+      "zh": "道歉"
+    },
+    {
+      "en": "exhibition",
+      "zh": "展览"
+    },
+    {
+      "en": "responsibility",
+      "zh": "责任",
+      "plural": "responsibilities"
+    },
+    {
+      "en": "environment",
+      "zh": "环境"
+    },
+    {
+      "en": "experience",
+      "zh": "经验"
+    },
+    {
+      "en": "imagination",
+      "zh": "想象力"
+    },
+    {
+      "en": "achievement",
+      "zh": "成就"
+    },
+    {
+      "en": "communicate",
+      "zh": "交流"
+    },
+    {
+      "en": "encourage",
+      "zh": "鼓励"
+    },
+    {
+      "en": "celebrate",
+      "zh": "庆祝"
+    },
+    {
+      "en": "competition",
+      "zh": "比赛"
+    },
+    {
+      "en": "performance",
+      "zh": "表演"
+    },
+    {
+      "en": "vocabulary",
+      "zh": "词汇"
+    },
+    {
+      "en": "knowledge",
+      "zh": "知识"
+    },
+    {
+      "en": "education",
+      "zh": "教育"
+    },
+    {
+      "en": "tradition",
+      "zh": "传统"
+    },
+    {
+      "en": "culture",
+      "zh": "文化"
+    },
+    {
+      "en": "discover",
+      "zh": "发现"
+    },
+    {
+      "en": "develop",
+      "zh": "发展"
+    },
+    {
+      "en": "improve",
+      "zh": "改善"
+    },
+    {
+      "en": "succeed",
+      "zh": "成功"
+    },
+    {
+      "en": "fail",
+      "zh": "失败"
+    },
+    {
+      "en": "decision",
+      "zh": "决定"
+    },
+    {
+      "en": "opportunity",
+      "zh": "机会"
+    },
+    {
+      "en": "challenge",
+      "zh": "挑战"
+    },
+    {
+      "en": "solution",
+      "zh": "解决方案"
+    },
+    {
+      "en": "problem",
+      "zh": "问题"
+    },
+    {
+      "en": "weather",
+      "zh": "天气"
+    },
+    {
+      "en": "pollution",
+      "zh": "污染"
+    },
+    {
+      "en": "protect",
+      "zh": "保护"
+    },
+    {
+      "en": "recycle",
+      "zh": "回收"
+    },
+    {
+      "en": "energy",
+      "zh": "能量"
+    },
+    {
+      "en": "electricity",
+      "zh": "电"
+    },
+    {
+      "en": "technology",
+      "zh": "技术"
+    },
+    {
+      "en": "computer",
+      "zh": "电脑"
+    },
+    {
+      "en": "internet",
+      "zh": "互联网"
+    },
+    {
+      "en": "message",
+      "zh": "信息"
+    },
+    {
+      "en": "telephone",
+      "zh": "电话"
+    },
+    {
+      "en": "address",
+      "zh": "地址"
+    },
+    {
+      "en": "language",
+      "zh": "语言"
+    },
+    {
+      "en": "society",
+      "zh": "社会",
+      "plural": "societies"
+    },
+    {
+      "en": "government",
+      "zh": "政府"
+    },
+    {
+      "en": "international",
+      "zh": "国际的"
+    },
+    {
+      "en": "national",
+      "zh": "国家的"
+    },
+    {
+      "en": "popular",
+      "zh": "受欢迎的"
+    },
+    {
+      "en": "famous",
+      "zh": "著名的"
+    },
+    {
+      "en": "difficult",
+      "zh": "困难的"
+    },
+    {
+      "en": "important",
+      "zh": "重要的"
+    },
+    {
+      "en": "necessary",
+      "zh": "必要的"
+    },
+    {
+      "en": "possible",
+      "zh": "可能的"
+    },
+    {
+      "en": "different",
+      "zh": "不同的"
+    },
+    {
+      "en": "similar",
+      "zh": "相似的"
+    },
+    {
+      "en": "interesting",
+      "zh": "有趣的"
+    },
+    {
+      "en": "exciting",
+      "zh": "令人激动的"
+    },
+    {
+      "en": "wonderful",
+      "zh": "极好的"
+    },
+    {
+      "en": "successful",
+      "zh": "成功的"
+    },
+    {
+      "en": "confident",
+      "zh": "自信的"
+    },
+    {
+      "en": "patient",
+      "zh": "有耐心的"
+    },
+    {
+      "en": "honest",
+      "zh": "诚实的"
+    },
+    {
+      "en": "polite",
+      "zh": "礼貌的"
+    },
+    {
+      "en": "kind",
+      "zh": "善良的"
+    },
+    {
+      "en": "brave",
+      "zh": "勇敢的"
+    },
+    {
+      "en": "clever",
+      "zh": "聪明的"
+    },
+    {
+      "en": "lazy",
+      "zh": "懒惰的"
+    },
+    {
+      "en": "active",
+      "zh": "活跃的"
+    },
+    {
+      "en": "serious",
+      "zh": "严肃的"
+    },
+    {
+      "en": "memory",
+      "zh": "记忆",
+      "plural": "memories"
+    },
+    {
+      "en": "discussion",
+      "zh": "讨论"
+    },
+    {
+      "en": "explanation",
+      "zh": "解释"
+    },
+    {
+      "en": "introduction",
+      "zh": "介绍"
+    },
+    {
+      "en": "conclusion",
+      "zh": "结论"
+    },
+    {
+      "en": "advantage",
+      "zh": "优点"
+    },
+    {
+      "en": "disadvantage",
+      "zh": "缺点"
+    },
+    {
+      "en": "purpose",
+      "zh": "目的"
+    },
+    {
+      "en": "method",
+      "zh": "方法"
+    },
+    {
+      "en": "process",
+      "zh": "过程"
+    },
+    {
+      "en": "result",
+      "zh": "结果"
+    },
+    {
+      "en": "effect",
+      "zh": "影响"
+    },
+    {
+      "en": "improvement",
+      "zh": "改进"
+    },
+    {
+      "en": "courage",
+      "zh": "勇气"
+    },
+    {
+      "en": "freedom",
+      "zh": "自由"
+    },
+    {
+      "en": "happiness",
+      "zh": "幸福"
+    },
+    {
+      "en": "kindness",
+      "zh": "善意"
+    },
+    {
+      "en": "friendship",
+      "zh": "友谊"
+    },
+    {
+      "en": "relationship",
+      "zh": "关系"
+    },
+    {
+      "en": "background",
+      "zh": "背景"
+    },
+    {
+      "en": "available",
+      "zh": "可用的"
+    },
+    {
+      "en": "necessary",
+      "zh": "必要的",
+      "id": "g8-necessary"
+    },
+    {
+      "en": "convenient",
+      "zh": "方便的"
+    },
+    {
+      "en": "comfortable",
+      "zh": "舒适的"
+    },
+    {
+      "en": "expensive",
+      "zh": "昂贵的"
+    },
+    {
+      "en": "cheap",
+      "zh": "便宜的"
+    },
+    {
+      "en": "ancient",
+      "zh": "古代的"
+    },
+    {
+      "en": "modern",
+      "zh": "现代的"
+    },
+    {
+      "en": "common",
+      "zh": "常见的"
+    },
+    {
+      "en": "ordinary",
+      "zh": "普通的"
+    },
+    {
+      "en": "particular",
+      "zh": "特别的"
+    },
+    {
+      "en": "various",
+      "zh": "各种各样的"
+    },
+    {
+      "en": "argue",
+      "zh": "争论"
+    },
+    {
+      "en": "suggest",
+      "zh": "建议"
+    },
+    {
+      "en": "consider",
+      "zh": "考虑"
+    },
+    {
+      "en": "realize",
+      "zh": "意识到"
+    },
+    {
+      "en": "support",
+      "zh": "支持"
+    },
+    {
+      "en": "manage",
+      "zh": "管理"
+    },
+    {
+      "en": "organize",
+      "zh": "组织"
+    },
+    {
+      "en": "produce",
+      "zh": "生产"
+    },
+    {
+      "en": "provide",
+      "zh": "提供"
+    },
+    {
+      "en": "require",
+      "zh": "需要"
+    },
+    {
+      "en": "represent",
+      "zh": "代表"
+    },
+    {
+      "en": "describe",
+      "zh": "描述"
+    },
+    {
+      "en": "express",
+      "zh": "表达",
+      "plural": "expresses"
+    },
+    {
+      "en": "explain",
+      "zh": "解释"
+    },
+    {
+      "en": "compare",
+      "zh": "比较"
+    },
+    {
+      "en": "contrast",
+      "zh": "对比"
+    },
+    {
+      "en": "imagine",
+      "zh": "想象"
+    },
+    {
+      "en": "create",
+      "zh": "创造"
+    },
+    {
+      "en": "environment",
+      "zh": "环境",
+      "plural": "environments"
+    },
+    {
+      "en": "technology",
+      "zh": "科技",
+      "plural": "technologies"
+    },
+    {
+      "en": "pollution",
+      "zh": "污染"
+    },
+    {
+      "en": "culture",
+      "zh": "文化",
+      "plural": "cultures"
+    },
+    {
+      "en": "experience",
+      "zh": "经验",
+      "plural": "experiences"
+    },
+    {
+      "en": "communicate",
+      "zh": "交流"
+    },
+    {
+      "en": "develop",
+      "zh": "发展"
+    },
+    {
+      "en": "discover",
+      "zh": "发现"
+    },
+    {
+      "en": "invention",
+      "zh": "发明",
+      "plural": "inventions"
+    },
+    {
+      "en": "achievement",
+      "zh": "成就",
+      "plural": "achievements"
+    },
+    {
+      "en": "opportunity",
+      "zh": "机会",
+      "plural": "opportunities"
+    },
+    {
+      "en": "knowledge",
+      "zh": "知识"
+    },
+    {
+      "en": "education",
+      "zh": "教育"
+    },
+    {
+      "en": "government",
+      "zh": "政府",
+      "plural": "governments"
+    },
+    {
+      "en": "society",
+      "zh": "社会",
+      "plural": "societies"
+    },
+    {
+      "en": "economy",
+      "zh": "经济",
+      "plural": "economies"
+    },
+    {
+      "en": "industry",
+      "zh": "工业",
+      "plural": "industries"
+    },
+    {
+      "en": "agriculture",
+      "zh": "农业"
+    },
+    {
+      "en": "transportation",
+      "zh": "交通"
+    },
+    {
+      "en": "communication",
+      "zh": "通讯"
+    },
+    {
+      "en": "responsibility",
+      "zh": "责任",
+      "plural": "responsibilities"
+    },
+    {
+      "en": "independence",
+      "zh": "独立"
+    },
+    {
+      "en": "confidence",
+      "zh": "自信"
+    },
+    {
+      "en": "tradition",
+      "zh": "传统",
+      "plural": "traditions"
+    },
+    {
+      "en": "celebration",
+      "zh": "庆祝",
+      "plural": "celebrations"
+    },
+    {
+      "en": "imagination",
+      "zh": "想象力"
+    },
+    {
+      "en": "creativity",
+      "zh": "创造力"
+    },
+    {
+      "en": "memory",
+      "zh": "记忆",
+      "plural": "memories"
+    },
+    {
+      "en": "century",
+      "zh": "世纪",
+      "plural": "centuries"
+    },
+    {
+      "en": "decade",
+      "zh": "十年",
+      "plural": "decades"
+    },
+    {
+      "en": "researcher",
+      "zh": "研究者",
+      "plural": "researchers"
+    },
+    {
+      "en": "scientist",
+      "zh": "科学家",
+      "plural": "scientists"
+    },
+    {
+      "en": "engineer",
+      "zh": "工程师",
+      "plural": "engineers"
+    },
+
+    { "_meta_v153_shenze": "v1.5.3 沈喆（NG 题库扩充）— english 40 词条，覆盖小学到 G9" },
+    { "en": "mountain", "zh": "山", "plural": "mountains" },
+    { "en": "ocean", "zh": "海洋", "plural": "oceans" },
+    { "en": "island", "zh": "岛屿", "plural": "islands" },
+    { "en": "forest", "zh": "森林", "plural": "forests" },
+    { "en": "desert", "zh": "沙漠", "plural": "deserts" },
+    { "en": "river", "zh": "河流", "plural": "rivers" },
+    { "en": "bridge", "zh": "桥梁", "plural": "bridges" },
+    { "en": "garden", "zh": "花园", "plural": "gardens" },
+    { "en": "hospital", "zh": "医院", "plural": "hospitals" },
+    { "en": "library", "zh": "图书馆", "plural": "libraries" },
+    { "en": "museum", "zh": "博物馆", "plural": "museums" },
+    { "en": "stadium", "zh": "体育场", "plural": "stadiums" },
+    { "en": "airport", "zh": "机场", "plural": "airports" },
+    { "en": "kitchen", "zh": "厨房", "plural": "kitchens" },
+    { "en": "garage", "zh": "车库", "plural": "garages" },
+    { "en": "balcony", "zh": "阳台", "plural": "balconies" },
+    { "en": "computer", "zh": "电脑", "plural": "computers" },
+    { "en": "keyboard", "zh": "键盘", "plural": "keyboards" },
+    { "en": "monitor", "zh": "显示器", "plural": "monitors" },
+    { "en": "printer", "zh": "打印机", "plural": "printers" },
+    { "en": "elephant", "zh": "大象", "plural": "elephants" },
+    { "en": "giraffe", "zh": "长颈鹿", "plural": "giraffes" },
+    { "en": "dolphin", "zh": "海豚", "plural": "dolphins" },
+    { "en": "butterfly", "zh": "蝴蝶", "plural": "butterflies" },
+    { "en": "umbrella", "zh": "雨伞", "plural": "umbrellas" },
+    { "en": "telescope", "zh": "望远镜", "plural": "telescopes" },
+    { "en": "calendar", "zh": "日历", "plural": "calendars" },
+    { "en": "chocolate", "zh": "巧克力", "plural": "chocolates" },
+    { "en": "vegetable", "zh": "蔬菜", "plural": "vegetables" },
+    { "en": "knowledge", "zh": "知识" },
+    { "en": "courage", "zh": "勇气" },
+    { "en": "wisdom", "zh": "智慧" },
+    { "en": "freedom", "zh": "自由" },
+    { "en": "experiment", "zh": "实验", "plural": "experiments" },
+    { "en": "research", "zh": "研究" },
+    { "en": "environment", "zh": "环境", "plural": "environments" },
+    { "en": "technology", "zh": "技术", "plural": "technologies" },
+    { "en": "vocabulary", "zh": "词汇", "plural": "vocabularies" },
+    { "en": "responsibility", "zh": "责任", "plural": "responsibilities" },
+    { "en": "opportunity", "zh": "机会", "plural": "opportunities" }
+  ]
+}

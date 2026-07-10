@@ -1,0 +1,33 @@
+{
+  "name": "校园宠物-Qwish",
+  "short_name": "Qwish",
+  "description": "校园宠物-Qwish · 本地优先的宠物学习乐园",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#67D7C4",
+  "background_color": "#FFF8EA",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/assets/ui/qiwsh-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/ui/qiwsh-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/ui/qiwsh-icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

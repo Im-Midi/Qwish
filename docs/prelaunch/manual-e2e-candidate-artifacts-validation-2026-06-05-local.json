@@ -1,0 +1,305 @@
+{
+  "ok": true,
+  "createdAt": "2026-06-05T12:18:05.830Z",
+  "operator": "Codex",
+  "checklist": {
+    "items": [
+      12
+    ],
+    "satisfiedByThisEvidence": false
+  },
+  "notLaunchEvidence": true,
+  "replacesManualEvidence": false,
+  "replacesManualSignoff": false,
+  "requiresHumanReadiness": true,
+  "artifactDir": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local",
+  "manifest": {
+    "ok": true,
+    "file": "docs/E2E_ARTIFACT_MANIFEST.json",
+    "version": 1,
+    "requiredCases": 15,
+    "cases": [
+      {
+        "id": "E2E-PP-HP-01",
+        "title": "新用户注册直接进首页（不绑定）",
+        "artifactBasename": "E2E-PP-HP-01"
+      },
+      {
+        "id": "E2E-PP-HP-02",
+        "title": "onboardingPrimary 开新手球",
+        "artifactBasename": "E2E-PP-HP-02"
+      },
+      {
+        "id": "E2E-PP-HP-03",
+        "title": "学习训练 10 题 → 升级",
+        "artifactBasename": "E2E-PP-HP-03"
+      },
+      {
+        "id": "E2E-PP-HP-04",
+        "title": "答错题 → 错题本复习",
+        "artifactBasename": "E2E-PP-HP-04"
+      },
+      {
+        "id": "E2E-PP-HP-05",
+        "title": "学习副本\"语文书院\"自动滚动 + 通关",
+        "artifactBasename": "E2E-PP-HP-05"
+      },
+      {
+        "id": "E2E-PP-HP-06",
+        "title": "野外初心草地 → PK 赢 → 捕捉",
+        "artifactBasename": "E2E-PP-HP-06"
+      },
+      {
+        "id": "E2E-PP-HP-07",
+        "title": "古代遗迹 → 寻找已进化 → 失败 → 剩余次数",
+        "artifactBasename": "E2E-PP-HP-07"
+      },
+      {
+        "id": "E2E-PP-HP-08",
+        "title": "失败 3 次 → 三按钮全锁",
+        "artifactBasename": "E2E-PP-HP-08"
+      },
+      {
+        "id": "E2E-PP-HP-09",
+        "title": "仓库切换 active → 学习用新 active",
+        "artifactBasename": "E2E-PP-HP-09"
+      },
+      {
+        "id": "E2E-PP-HP-10",
+        "title": "sidebar 改用户名 + 重名 409",
+        "artifactBasename": "E2E-PP-HP-10"
+      },
+      {
+        "id": "E2E-PP-HP-11",
+        "title": "图鉴 438 原创精灵 + 18 type 分组",
+        "artifactBasename": "E2E-PP-HP-11"
+      },
+      {
+        "id": "E2E-PP-HP-12",
+        "title": "每日签到 + 连胜阶梯",
+        "artifactBasename": "E2E-PP-HP-12"
+      },
+      {
+        "id": "E2E-PP-HP-13",
+        "title": "周末双倍 banner",
+        "artifactBasename": "E2E-PP-HP-13"
+      },
+      {
+        "id": "E2E-PP-HP-14",
+        "title": "view 切换保持 PC 布局",
+        "artifactBasename": "E2E-PP-HP-14"
+      },
+      {
+        "id": "E2E-PP-HP-15",
+        "title": "注销 → 重登 → state 恢复",
+        "artifactBasename": "E2E-PP-HP-15"
+      }
+    ],
+    "errors": []
+  },
+  "validation": {
+    "ok": true,
+    "requiredHappyPaths": 15,
+    "caseCount": 15,
+    "checked": [
+      {
+        "id": "E2E-PP-HP-01",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-01.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 388543,
+        "sha256": "4bc2b73b238b2ffcf266c3a208696f2fde590114377c5b62877fc63848a9f4e7",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-02",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-02.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 369802,
+        "sha256": "ec48be84441af75b5944aef1b7ed0a8ddc78a2b2725ab4b8fc8d4f868fdc1608",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-03",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-03.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 333873,
+        "sha256": "60b5f9bff65f05e660448397dc0ed8229e798730baea0e17b3f48a1394d69bae",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-04",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-04.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 200720,
+        "sha256": "34aee37e3131b8c731e4db347d8f8ab61326d967742bfc92b169491a0c767d85",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-05",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-05.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 252060,
+        "sha256": "937c491f1ef075edaf5afa767463c31d1cb1cb77fd1f113534e10af02be49d8f",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-06",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-06.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 556249,
+        "sha256": "8a78e6173163f40e2c5a0c565311f585674623a6b5768560165f6a632504c5b4",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-07",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-07.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 556016,
+        "sha256": "6a9869bef32783b1c0e6c96d070710461ef73f34d6d8d527cfa8f1f933df6463",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-08",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-08.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 556258,
+        "sha256": "fdfca8f53e1fba90157d54d8bdec9eba0d1d90a6118324dfdfd311a402d28023",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-09",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-09.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 357134,
+        "sha256": "511f9fd6ca3e6ae535c10807187f0f5a3ad43857c6f8b8e885ff4fd7f86317be",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-10",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-10.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 400206,
+        "sha256": "f7180a4452919e93e921570ff5acb46d808d71cafcde0df925c08ca0927da5f8",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-11",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-11.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 189108,
+        "sha256": "47af2dc7c2e2022eebaa0251e101106bb7ef8f2ac07275f2a2a7eba388e1157d",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-12",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-12.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 183779,
+        "sha256": "5394b3c69e676cb38e195f96b1cb66280f075010efb5cd3f81b8c5e8435d7978",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-13",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-13.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 400183,
+        "sha256": "ca71f28b54d2a02894c3931e83eb521be9dc1fbb3dc94fdf89854d3cdbffbf4f",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-14",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-14.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 400018,
+        "sha256": "a982c0387606f44a9241e4887f0725d0fe37ee68996b35c8cc16996bfe4fc515",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      },
+      {
+        "id": "E2E-PP-HP-15",
+        "artifact": "docs/prelaunch/manual-e2e-candidate-artifacts-2026-06-05-local/E2E-PP-HP-15.png",
+        "exists": true,
+        "valid": true,
+        "bytes": 382333,
+        "sha256": "bbeb85981e702c79cc562266d12dd639fde5188316cf63c0b32cca3d490704a0",
+        "width": 1440,
+        "height": 813,
+        "dimensionsOk": true,
+        "error": null
+      }
+    ],
+    "invalid": [],
+    "duplicateHashes": [],
+    "errors": []
+  },
+  "nextCommand": [
+    "npm run prelaunch:manual-e2e-evidence -- \\",
+    "  --operator \"<测试人>\" \\",
+    "  --url \"<正式或预发 URL>\" \\",
+    "  --browser \"<浏览器 / 设备>\" \\",
+    "  --all-pass \\",
+    "  --animation-reviewed \\",
+    "  --rewards-reviewed \\",
+    "  --feel-reviewed \\",
+    "  --artifact-dir docs/prelaunch/manual-e2e-artifacts-YYYY-MM-DD \\",
+    "  --require-artifacts \\",
+    "  --report docs/prelaunch/manual-e2e-evidence-YYYY-MM-DD.json \\",
+    "  --json"
+  ],
+  "errors": []
+}

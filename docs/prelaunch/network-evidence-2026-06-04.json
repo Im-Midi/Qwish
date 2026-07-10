@@ -1,0 +1,76 @@
+{
+  "ok": false,
+  "createdAt": "2026-06-13T08:46:05.186Z",
+  "checklist": {
+    "items": [
+      5
+    ],
+    "satisfiedByThisEvidence": false
+  },
+  "url": "https://metal-ways-hunt.loca.lt/",
+  "healthUrl": "https://metal-ways-hunt.loca.lt/api/health",
+  "https": true,
+  "publicUrl": {
+    "hostname": "metal-ways-hunt.loca.lt",
+    "temporaryTunnel": true,
+    "privateOrLocal": false,
+    "classification": "temporary-tunnel",
+    "productionReady": false,
+    "error": "temporary tunnel URLs are rehearsal-only; rerun on the final production domain before launch"
+  },
+  "healthcheck": false,
+  "dns": false,
+  "tls": false,
+  "firewall": {
+    "ok": true,
+    "port": 5188,
+    "mode": "reverse-proxy",
+    "evidence": "Temporary localtunnel HTTPS reverse proxy to isolated local production-profile service on 127.0.0.1:5188; no real user data exposed; use only as prelaunch rehearsal, final domain must rerun.",
+    "allowedModes": [
+      "reverse-proxy",
+      "direct-public",
+      "internal-only"
+    ],
+    "error": null
+  },
+  "probes": {
+    "health": {
+      "ok": false,
+      "url": "https://metal-ways-hunt.loca.lt/api/health",
+      "statusCode": 503,
+      "status": null,
+      "dataStore": null,
+      "latencyMs": 1006,
+      "error": "expected HTTP 200 + status ok, got HTTP 503 + status null"
+    },
+    "dns": {
+      "ok": false,
+      "required": false,
+      "skipped": true,
+      "hostname": "metal-ways-hunt.loca.lt",
+      "addresses": [],
+      "error": "DNS probe is required only for the final public HTTPS production domain"
+    },
+    "tls": {
+      "ok": false,
+      "required": false,
+      "skipped": true,
+      "hostname": "metal-ways-hunt.loca.lt",
+      "port": 443,
+      "authorized": false,
+      "authorizationError": null,
+      "subject": null,
+      "issuer": null,
+      "subjectaltname": null,
+      "validFrom": null,
+      "validTo": null,
+      "daysUntilExpiry": null,
+      "latencyMs": 0,
+      "error": "TLS certificate probe is required only for the final public HTTPS production domain"
+    }
+  },
+  "errors": [
+    "temporary tunnel URLs are rehearsal-only; rerun on the final production domain before launch",
+    "healthcheck failed: expected HTTP 200 + status ok, got HTTP 503 + status null"
+  ]
+}

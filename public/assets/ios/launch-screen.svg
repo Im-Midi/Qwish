@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  v1.4.26 叶澜（iOS 视觉素材 P0）：启动屏 Launch Screen
+  - viewBox 1170x2532（iPhone 14 Pro 基准），preserveAspectRatio="xMidYMid slice" 自适应
+  - 全屏紫粉渐变背景
+  - 中心 Qwish logo（精灵球放大版）+ 副标题 "校园宠物-Qwish"
+  - 底部 "Loading..." 浅白字
+  - 安全区：顶部 200px / 底部 200px 留 Apple 状态栏 + Home Indicator
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1170" height="2532" viewBox="0 0 1170 2532"
+     preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1170" y2="2532" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="0.5" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+
+    <radialGradient id="bgGlow1" cx="200" cy="400" r="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="1000" cy="2100" r="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fce7f3" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#fce7f3" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="ballGloss" cx="455" cy="1080" r="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ballBottom" x1="0" y1="1250" x2="0" y2="1620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+
+    <linearGradient id="qGrad" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dx="0" dy="8" result="offsetblur"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.5"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- 满铺背景 -->
+  <rect width="1170" height="2532" fill="url(#bg)"/>
+  <rect width="1170" height="2532" fill="url(#bgGlow1)"/>
+  <rect width="1170" height="2532" fill="url(#bgGlow2)"/>
+
+  <!-- 装饰星点 -->
+  <g fill="#ffffff" opacity="0.7">
+    <polygon points="200,500 210,524 236,528 217,547 222,573 200,560 178,573 183,547 164,528 190,524"/>
+    <polygon points="950,420 958,438 976,440 962,453 966,471 950,462 934,471 938,453 924,440 942,438" opacity="0.6"/>
+    <polygon points="120,1900 128,1918 146,1920 132,1933 136,1951 120,1942 104,1951 108,1933 94,1920 112,1918" opacity="0.5"/>
+    <polygon points="1020,2000 1026,2014 1040,2016 1030,2026 1032,2040 1020,2032 1008,2040 1010,2026 1000,2016 1014,2014" opacity="0.4"/>
+  </g>
+
+  <!-- 精灵球阴影 -->
+  <ellipse cx="585" cy="1700" rx="320" ry="38" fill="#000" opacity="0.25"/>
+
+  <!-- 精灵球主体 r=370，center (585, 1330) -->
+  <path d="M 215 1330 A 370 370 0 0 1 955 1330 Z" fill="#ffffff"/>
+  <path d="M 215 1330 A 370 370 0 0 0 955 1330 Z" fill="url(#ballBottom)"/>
+  <rect x="215" y="1312" width="740" height="36" fill="#1f2937"/>
+
+  <!-- 中心圆 -->
+  <circle cx="585" cy="1330" r="122" fill="#1f2937"/>
+  <circle cx="585" cy="1330" r="104" fill="#ffffff"/>
+  <text x="585" y="1385" text-anchor="middle"
+        font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', sans-serif"
+        font-weight="900" font-size="160" fill="url(#qGrad)"
+        style="letter-spacing: -5px;">Q</text>
+
+  <!-- 精灵球高光 + 描边 -->
+  <circle cx="585" cy="1330" r="370" fill="url(#ballGloss)"/>
+  <circle cx="585" cy="1330" r="370" fill="none" stroke="#1f2937" stroke-width="8" opacity="0.4"/>
+
+  <!-- 主标题 Qwish -->
+  <text x="585" y="1880" text-anchor="middle"
+        font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', sans-serif"
+        font-weight="900" font-size="160" fill="#ffffff"
+        filter="url(#textShadow)"
+        style="letter-spacing: 8px;">Qwish</text>
+
+  <!-- 副标题 -->
+  <text x="585" y="1990" text-anchor="middle"
+        font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif"
+        font-weight="500" font-size="56" fill="#ffffff" opacity="0.92"
+        style="letter-spacing: 8px;">校园宠物 · 学习伙伴岛</text>
+
+  <!-- 底部 Loading 文字 -->
+  <text x="585" y="2350" text-anchor="middle"
+        font-family="-apple-system, 'SF Pro Text', sans-serif"
+        font-weight="400" font-size="40" fill="#ffffff" opacity="0.7"
+        style="letter-spacing: 4px;">Loading...</text>
+
+  <!-- 底部 Loading 进度点（3 个） -->
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="555" cy="2410" r="8"/>
+    <circle cx="585" cy="2410" r="8" opacity="0.7"/>
+    <circle cx="615" cy="2410" r="8" opacity="0.4"/>
+  </g>
+</svg>

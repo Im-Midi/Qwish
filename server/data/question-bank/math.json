@@ -1,0 +1,743 @@
+{
+  "subject": "math",
+  "templates": [
+    {
+      "id": "add",
+      "kind": "math-add",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "add-g1-ten",
+      "kind": "math-add",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "add-g1-twenty",
+      "kind": "math-add",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "add-g2-carry",
+      "kind": "math-add",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "add-g2-hundred",
+      "kind": "math-add",
+      "minGrade": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": "add-g3-thousand",
+      "kind": "math-add",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "add-g4-large",
+      "kind": "math-add",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "sub",
+      "kind": "math-sub",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "sub-g1-ten",
+      "kind": "math-sub",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "sub-g1-twenty",
+      "kind": "math-sub",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "sub-g2-borrow",
+      "kind": "math-sub",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "sub-g2-hundred",
+      "kind": "math-sub",
+      "minGrade": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": "sub-g3-thousand",
+      "kind": "math-sub",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "sub-g4-large",
+      "kind": "math-sub",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "mul",
+      "kind": "math-mul",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "mul-g2-table",
+      "kind": "math-mul",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "mul-g3-two-digit",
+      "kind": "math-mul",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "mul-g4-three-digit",
+      "kind": "math-mul",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "mul-g5-large",
+      "kind": "math-mul",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "division",
+      "kind": "math-division",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "div-g2-basic",
+      "kind": "math-division",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "div-g3-quotient",
+      "kind": "math-division",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "div-g4-multi-digit",
+      "kind": "math-division",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "div-g5-large",
+      "kind": "math-division",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "word-apples",
+      "kind": "math-word-apples",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "word-apples-g1-easy",
+      "kind": "math-word-apples",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "word-apples-g2-base",
+      "kind": "math-word-apples",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "word-apples-g3-mid",
+      "kind": "math-word-apples",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "word-apples-g4-extend",
+      "kind": "math-word-apples",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "word-share",
+      "kind": "math-word-share",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "word-share-g2-easy",
+      "kind": "math-word-share",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "word-share-g3-base",
+      "kind": "math-word-share",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "word-share-g4-mid",
+      "kind": "math-word-share",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "word-share-g5-extend",
+      "kind": "math-word-share",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "area",
+      "kind": "math-area",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "area-g3-cm",
+      "kind": "math-area",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "area-g4-dm",
+      "kind": "math-area",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "area-g5-m",
+      "kind": "math-area",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "area-g6-large",
+      "kind": "math-area",
+      "minGrade": 6,
+      "difficulty": "medium"
+    },
+    {
+      "id": "perimeter",
+      "kind": "math-perimeter",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "perimeter-g3-cm",
+      "kind": "math-perimeter",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "perimeter-g4-dm",
+      "kind": "math-perimeter",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "perimeter-g5-m",
+      "kind": "math-perimeter",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "fraction",
+      "kind": "math-fraction",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "fraction-g4-base",
+      "kind": "math-fraction",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "fraction-g5-mid",
+      "kind": "math-fraction",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "fraction-g6-advanced",
+      "kind": "math-fraction",
+      "minGrade": 6,
+      "difficulty": "medium"
+    },
+    {
+      "id": "average",
+      "kind": "math-average",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "average-g4-three",
+      "kind": "math-average",
+      "minGrade": 4,
+      "difficulty": "medium"
+    },
+    {
+      "id": "average-g5-mid",
+      "kind": "math-average",
+      "minGrade": 5,
+      "difficulty": "medium"
+    },
+    {
+      "id": "average-g6-advanced",
+      "kind": "math-average",
+      "minGrade": 6,
+      "difficulty": "medium"
+    },
+    {
+      "id": "add-fill-g1",
+      "kind": "math-add-fill",
+      "minGrade": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "mul-fill-g3",
+      "kind": "math-mul-fill",
+      "minGrade": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "equation-tf-g2",
+      "kind": "math-equation-tf",
+      "minGrade": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "fraction-g7-extend",
+      "kind": "math-fraction-g7",
+      "minGrade": 7,
+      "difficulty": "hard",
+      "knowledgePoint": "math.fraction-decimal.fraction"
+    },
+    {
+      "id": "equation-g7-linear",
+      "kind": "math-equation-g7",
+      "minGrade": 7,
+      "difficulty": "hard",
+      "knowledgePoint": "math.algebra.linear-equation"
+    },
+    {
+      "id": "equation-system-g8",
+      "kind": "math-equation-system-g8",
+      "minGrade": 8,
+      "difficulty": "hard",
+      "knowledgePoint": "math.algebra.system-equation"
+    },
+    {
+      "id": "geometry-g8-pythagoras",
+      "kind": "math-pythagoras-g8",
+      "minGrade": 8,
+      "difficulty": "hard",
+      "knowledgePoint": "math.geometry.pythagoras"
+    },
+    {
+      "id": "quadratic-g9-basic",
+      "kind": "math-quadratic-g9",
+      "minGrade": 9,
+      "difficulty": "hard",
+      "knowledgePoint": "math.algebra.quadratic"
+    },
+    {
+      "id": "volume-g7-basic",
+      "kind": "math-volume-g7",
+      "minGrade": 7,
+      "difficulty": "hard",
+      "knowledgePoint": "math.geometry.volume"
+    },
+    {
+      "id": "average-g7-extend",
+      "kind": "math-average",
+      "minGrade": 7,
+      "difficulty": "hard"
+    }
+  ],
+  "words": [
+    {
+      "scene": "小明有 5 个苹果，又买了 3 个，一共有多少个？",
+      "items": "苹果",
+      "qty": 8,
+      "distractors": [7, 9, 2]
+    },
+    {
+      "scene": "小红有 12 颗糖，吃了 4 颗，还剩多少颗？",
+      "items": "糖",
+      "qty": 8,
+      "distractors": [7, 9, 16]
+    },
+    {
+      "scene": "妈妈买了 6 个鸡蛋，又买了 8 个，一共有多少个？",
+      "items": "鸡蛋",
+      "qty": 14,
+      "distractors": [13, 15, 2]
+    },
+    {
+      "scene": "教室里有 20 名同学，走了 5 名，还剩多少名？",
+      "items": "同学",
+      "qty": 15,
+      "distractors": [14, 16, 25]
+    },
+    {
+      "scene": "果园里有 9 棵苹果树和 7 棵梨树，一共有多少棵？",
+      "items": "树",
+      "qty": 16,
+      "distractors": [15, 17, 2]
+    },
+    {
+      "scene": "小华看了 15 页书，明天再看 12 页，两天一共看多少页？",
+      "items": "书页",
+      "qty": 27,
+      "distractors": [26, 28, 3]
+    },
+    {
+      "scene": "停车场原有 35 辆车，开走 17 辆，还剩多少辆？",
+      "items": "汽车",
+      "qty": 18,
+      "distractors": [17, 19, 52]
+    },
+    {
+      "scene": "商店进了 48 个皮球，卖出 26 个，还剩多少个？",
+      "items": "皮球",
+      "qty": 22,
+      "distractors": [21, 23, 74]
+    },
+    {
+      "scene": "图书馆有 120 本图书，借出 45 本，还剩多少本？",
+      "items": "图书",
+      "qty": 75,
+      "distractors": [74, 76, 165]
+    },
+    {
+      "scene": "果园采摘苹果 256 公斤，梨 178 公斤，一共多少公斤？",
+      "items": "水果",
+      "qty": 434,
+      "distractors": [433, 435, 78]
+    },
+    {
+      "scene": "小军每天读 25 页书，5 天能读多少页？",
+      "items": "书页",
+      "qty": 125,
+      "distractors": [120, 130, 30]
+    },
+    {
+      "scene": "一支铅笔 3 元，买 6 支需要多少元？",
+      "items": "铅笔",
+      "qty": 18,
+      "distractors": [16, 20, 9]
+    },
+    {
+      "scene": "运动会发奖牌 42 块，平均分给 6 个班，每班几块？",
+      "items": "奖牌",
+      "qty": 7,
+      "distractors": [6, 8, 48]
+    },
+    {
+      "scene": "幼儿园老师把 36 个橘子平均分给 9 个小朋友，每人几个？",
+      "items": "橘子",
+      "qty": 4,
+      "distractors": [3, 5, 45]
+    },
+    {
+      "scene": "工人 8 小时生产零件 240 个，平均每小时生产几个？",
+      "items": "零件",
+      "qty": 30,
+      "distractors": [28, 32, 248]
+    },
+    {
+      "scene": "学校买来 60 本图书，平均分给 5 个班级，每班几本？",
+      "items": "图书",
+      "qty": 12,
+      "distractors": [11, 13, 65]
+    },
+    {
+      "scene": "妈妈把 24 块巧克力平均分给 4 个孩子，每人几块？",
+      "items": "巧克力",
+      "qty": 6,
+      "distractors": [5, 7, 28]
+    },
+    {
+      "scene": "一袋大米 50 斤，5 袋一共多少斤？",
+      "items": "大米",
+      "qty": 250,
+      "distractors": [240, 260, 55]
+    },
+    {
+      "scene": "小明走 5 分钟 300 米，平均每分钟走多少米？",
+      "items": "米",
+      "qty": 60,
+      "distractors": [50, 70, 305]
+    },
+    {
+      "scene": "饲养场养鸡 184 只，养鸭比鸡少 27 只，养鸭多少只？",
+      "items": "鸭",
+      "qty": 157,
+      "distractors": [156, 158, 211]
+    },
+    {
+      "scene": "甲乙两地相距 360 千米，汽车 4 小时行完，平均每小时多少千米？",
+      "items": "千米",
+      "qty": 90,
+      "distractors": [80, 100, 364]
+    },
+    {
+      "scene": "果园里有桃树 45 棵，梨树是桃树的 3 倍，梨树多少棵？",
+      "items": "梨树",
+      "qty": 135,
+      "distractors": [130, 140, 48]
+    },
+    {
+      "scene": "妈妈买苹果用了 18 元，买梨用的钱是苹果的 2 倍，买梨用多少元？",
+      "items": "元",
+      "qty": 36,
+      "distractors": [34, 38, 20]
+    },
+    {
+      "scene": "工厂 6 天生产电视机 720 台，平均每天生产多少台？",
+      "items": "电视机",
+      "qty": 120,
+      "distractors": [115, 125, 726]
+    },
+    {
+      "scene": "小红 3 天读书 96 页，平均每天读多少页？",
+      "items": "书页",
+      "qty": 32,
+      "distractors": [30, 34, 99]
+    },
+    {
+      "scene": "一个长方形花坛长 8 米宽 5 米，面积是多少平方米？",
+      "items": "平方米",
+      "qty": 40,
+      "distractors": [26, 13, 35]
+    },
+    {
+      "scene": "一个正方形边长 6 厘米，周长是多少厘米？",
+      "items": "厘米",
+      "qty": 24,
+      "distractors": [20, 28, 36]
+    },
+    {
+      "scene": "长方形长 12 米宽 7 米，周长是多少米？",
+      "items": "米",
+      "qty": 38,
+      "distractors": [36, 40, 84]
+    },
+    {
+      "scene": "小军身高 142 厘米，比小华矮 8 厘米，小华身高多少厘米？",
+      "items": "厘米",
+      "qty": 150,
+      "distractors": [134, 148, 152]
+    },
+    {
+      "scene": "妈妈买 2 千克苹果用 16 元，每千克苹果多少元？",
+      "items": "元",
+      "qty": 8,
+      "distractors": [7, 9, 18]
+    },
+    {
+      "scene": "一桶油重 25 千克，4 桶共重多少千克？",
+      "items": "千克",
+      "qty": 100,
+      "distractors": [90, 110, 29]
+    },
+    {
+      "scene": "小明步行每分钟 60 米，10 分钟走多少米？",
+      "items": "米",
+      "qty": 600,
+      "distractors": [500, 700, 70]
+    },
+    {
+      "scene": "商店有 5 箱牛奶，每箱 24 瓶，一共多少瓶？",
+      "items": "瓶",
+      "qty": 120,
+      "distractors": [115, 125, 29]
+    },
+    {
+      "scene": "运动队 18 人，平均分成 3 组，每组多少人？",
+      "items": "人",
+      "qty": 6,
+      "distractors": [5, 7, 21]
+    },
+    {
+      "scene": "果园采摘苹果上午 35 筐下午 28 筐，一天共多少筐？",
+      "items": "筐",
+      "qty": 63,
+      "distractors": [62, 64, 7]
+    },
+    {
+      "scene": "图书馆原有 580 本书，又购进 220 本，现在共有多少本？",
+      "items": "书",
+      "qty": 800,
+      "distractors": [780, 820, 360]
+    },
+    {
+      "scene": "学校有男生 245 人，女生 198 人，一共多少人？",
+      "items": "人",
+      "qty": 443,
+      "distractors": [442, 444, 47]
+    },
+    {
+      "scene": "一支钢笔 12 元，买 8 支共多少元？",
+      "items": "元",
+      "qty": 96,
+      "distractors": [88, 104, 20]
+    },
+    {
+      "scene": "动物园有大象 6 头，长颈鹿是大象的 2 倍，长颈鹿多少头？",
+      "items": "长颈鹿",
+      "qty": 12,
+      "distractors": [10, 14, 8]
+    },
+    {
+      "scene": "果园有桃树 36 棵，是李树的 4 倍，李树有多少棵？",
+      "items": "李树",
+      "qty": 9,
+      "distractors": [8, 10, 144]
+    },
+    {
+      "scene": "小红有故事书 24 本，比小明多 6 本，小明有多少本？",
+      "items": "书",
+      "qty": 18,
+      "distractors": [17, 19, 30]
+    },
+    {
+      "scene": "一袋面粉重 25 千克，3 袋共重多少千克？",
+      "items": "千克",
+      "qty": 75,
+      "distractors": [70, 80, 28]
+    },
+    {
+      "scene": "工人 4 小时安装零件 96 个，平均每小时多少个？",
+      "items": "零件",
+      "qty": 24,
+      "distractors": [22, 26, 100]
+    },
+    {
+      "scene": "一辆汽车每小时行 80 千米，5 小时行多少千米？",
+      "items": "千米",
+      "qty": 400,
+      "distractors": [380, 420, 85]
+    },
+    {
+      "scene": "小华存钱 45 元，比小明多 18 元，小明存了多少元？",
+      "items": "元",
+      "qty": 27,
+      "distractors": [26, 28, 63]
+    },
+    {
+      "scene": "果园里苹果树 28 棵，梨树比苹果树多 12 棵，梨树多少棵？",
+      "items": "梨树",
+      "qty": 40,
+      "distractors": [38, 42, 16]
+    },
+    {
+      "scene": "一辆自行车 320 元，比一辆滑板车贵 150 元，滑板车多少元？",
+      "items": "元",
+      "qty": 170,
+      "distractors": [165, 175, 470]
+    },
+    {
+      "scene": "小军 3 次跳绳总数 270 下，平均每次多少下？",
+      "items": "下",
+      "qty": 90,
+      "distractors": [85, 95, 273]
+    },
+    {
+      "scene": "工厂 5 月份生产 1200 台机器，平均每天多少台？",
+      "items": "机器",
+      "qty": 40,
+      "distractors": [38, 42, 1205]
+    },
+    {
+      "scene": "学校种树 360 棵，5 个班级平均分，每班多少棵？",
+      "items": "棵",
+      "qty": 72,
+      "distractors": [70, 74, 365]
+    },
+    {
+      "scene": "把 1/2 与 1/3 相加，结果是多少？",
+      "items": "分数",
+      "qty": "5/6",
+      "distractors": ["2/5", "1/5", "2/6"]
+    },
+    {
+      "scene": "解方程：2x + 5 = 13，x 等于多少？",
+      "items": "x",
+      "qty": 4,
+      "distractors": [3, 5, 9]
+    },
+    {
+      "scene": "直角三角形两直角边 3 和 4，斜边长是多少？",
+      "items": "斜边",
+      "qty": 5,
+      "distractors": [6, 7, 25]
+    },
+    {
+      "scene": "解一元二次方程：x^2 - 5x + 6 = 0 的两根之和是多少？",
+      "items": "根之和",
+      "qty": 5,
+      "distractors": [6, -5, -6]
+    },
+    {
+      "scene": "圆的半径 r=7，圆面积约为多少（取 π=22/7）？",
+      "items": "面积",
+      "qty": 154,
+      "distractors": [44, 49, 308]
+    },
+
+    { "_meta_v153_shenze": "v1.5.3 沈喆（NG 题库扩充）— math 应用题 30 道，覆盖小学到 G9" },
+    { "scene": "小明有 24 本书，分给 6 个同学每人多少本？", "items": "本", "qty": 4, "distractors": [3, 5, 6] },
+    { "scene": "一辆汽车 3 小时行 240 公里，每小时多少公里？", "items": "公里", "qty": 80, "distractors": [60, 70, 90] },
+    { "scene": "一个长方形长 12 厘米宽 5 厘米，周长是多少？", "items": "厘米", "qty": 34, "distractors": [17, 60, 30] },
+    { "scene": "一个长方形长 12 厘米宽 5 厘米，面积是多少平方厘米？", "items": "平方厘米", "qty": 60, "distractors": [17, 34, 36] },
+    { "scene": "苹果原价 8 元打 7 折，现价多少元？", "items": "元", "qty": 5.6, "distractors": [5.0, 6.0, 7.0] },
+    { "scene": "一桶油 40 千克倒出 3/8 还剩多少千克？", "items": "千克", "qty": 25, "distractors": [15, 28, 30] },
+    { "scene": "鸡兔同笼共 30 只 84 只脚，鸡有几只？", "items": "只鸡", "qty": 18, "distractors": [12, 14, 20] },
+    { "scene": "甲数比乙数大 12，甲乙之和是 50，甲数是多少？", "items": "甲数", "qty": 31, "distractors": [19, 25, 38] },
+    { "scene": "一个数的 25% 是 60，这个数是多少？", "items": "数", "qty": 240, "distractors": [15, 150, 300] },
+    { "scene": "工程队 4 天修路 200 米，照此速度 7 天修多少米？", "items": "米", "qty": 350, "distractors": [280, 320, 400] },
+
+    { "scene": "一根绳子第一次用去 1/3，第二次用去剩下的 1/2，最后剩 8 米。原绳长多少米？", "items": "米", "qty": 24, "distractors": [16, 20, 32] },
+    { "scene": "三角形底 12 cm 高 8 cm，面积是多少？", "items": "平方厘米", "qty": 48, "distractors": [20, 40, 96] },
+    { "scene": "梯形上底 6 下底 10 高 4，面积是多少？", "items": "平方", "qty": 32, "distractors": [20, 24, 64] },
+    { "scene": "长方体长 5 宽 4 高 3，体积是多少？", "items": "立方", "qty": 60, "distractors": [12, 20, 47] },
+    { "scene": "圆柱底面半径 3 高 5（π≈3.14），体积约多少？", "items": "立方", "qty": 141.3, "distractors": [47.1, 94.2, 282.6] },
+    { "scene": "全班 40 人女生占 60%，女生有多少人？", "items": "女生", "qty": 24, "distractors": [16, 20, 30] },
+    { "scene": "存银行 5000 元年利率 2%，3 年利息多少元？", "items": "元", "qty": 300, "distractors": [100, 200, 500] },
+    { "scene": "一项工程甲单独做 6 天，乙 12 天，二人合作几天完成？", "items": "天", "qty": 4, "distractors": [3, 5, 9] },
+    { "scene": "两个数的比是 3:5 和为 64，较大的数是多少？", "items": "较大", "qty": 40, "distractors": [24, 36, 48] },
+
+    { "scene": "解方程 2x + 5 = 15，x = ?", "items": "x", "qty": 5, "distractors": [4, 6, 10] },
+    { "scene": "解方程 3(x - 2) = 12，x = ?", "items": "x", "qty": 6, "distractors": [4, 8, 14] },
+    { "scene": "解方程组 x+y=10, x-y=2 求 x", "items": "x", "qty": 6, "distractors": [4, 5, 8] },
+    { "scene": "二次方程 x² - 7x + 12 = 0 较大根是多少？", "items": "较大根", "qty": 4, "distractors": [-3, -4, 3] },
+    { "scene": "直角三角形两直角边 3 和 4，斜边长？", "items": "斜边", "qty": 5, "distractors": [6, 7, 12] },
+    { "scene": "已知 a:b = 2:3, a+b = 25, 求 b", "items": "b", "qty": 15, "distractors": [10, 12, 20] },
+    { "scene": "一元二次方程 x² = 49 的正根", "items": "正根", "qty": 7, "distractors": [-7, 14, 24.5] },
+    { "scene": "扇形圆心角 90° 半径 4（π≈3.14），扇形面积约？", "items": "平方", "qty": 12.56, "distractors": [6.28, 16, 50.24] },
+    { "scene": "等差数列首项 3 公差 5，第 10 项是多少？", "items": "第10项", "qty": 48, "distractors": [43, 50, 53] },
+    { "scene": "等比数列首项 2 公比 3，第 4 项是多少？", "items": "第4项", "qty": 54, "distractors": [18, 24, 162] },
+    { "scene": "函数 y = 2x - 3 当 x=5 时 y = ?", "items": "y", "qty": 7, "distractors": [5, 10, 13] }
+  ]
+}

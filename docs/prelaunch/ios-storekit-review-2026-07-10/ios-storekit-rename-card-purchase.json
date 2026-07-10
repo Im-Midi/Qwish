@@ -1,0 +1,59 @@
+{
+  "ok": false,
+  "template": true,
+  "notLaunchEvidence": true,
+  "replacesStoreKitEvidence": false,
+  "kind": "ios-storekit-rename-card-purchase",
+  "operator": "NG",
+  "device": "Pending Xcode 26 iPhone simulator",
+  "backendUrl": "https://qwish.example.com",
+  "createdAt": "2026-07-10T00:49:27.885Z",
+  "sourceOfTruth": "ios-native/StoreKit/QwishStoreKitProductCatalog.json",
+  "localStoreKit": "ios-native/StoreKit/QwishLaunchLocalStoreKit.json",
+  "productIds": [
+    "com.qwish.item.rename_card"
+  ],
+  "requiredFields": [
+    "ok=true",
+    "reviewedAt",
+    "productIds or productId",
+    "transactionId + originalTransactionId + orderId",
+    "signedTransactionInfoCaptured=true",
+    "delivered=true",
+    "fulfillment proof fields",
+    "idempotencyReviewed=true"
+  ],
+  "notes": [
+    "Record StoreKit 2 purchase transaction metadata and backend delivery result."
+  ],
+  "productId": "com.qwish.item.rename_card",
+  "transactionId": null,
+  "originalTransactionId": null,
+  "orderId": null,
+  "signedTransactionInfoCaptured": false,
+  "fulfillmentContract": {
+    "kind": "renameCard",
+    "itemId": "rename-card",
+    "quantity": 1,
+    "idempotencyRequired": true,
+    "proofFields": [
+      "transactionId",
+      "originalTransactionId",
+      "orderId",
+      "itemId",
+      "itemQuantity"
+    ]
+  },
+  "fulfillment": {
+    "productId": "com.qwish.item.rename_card",
+    "transactionId": null,
+    "originalTransactionId": null,
+    "orderId": null,
+    "signedTransactionInfoCaptured": false,
+    "fulfilled": false,
+    "idempotencyReviewed": false,
+    "itemId": "rename-card",
+    "itemQuantity": 1
+  },
+  "delivered": false
+}

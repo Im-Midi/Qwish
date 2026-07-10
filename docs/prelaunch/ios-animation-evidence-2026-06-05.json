@@ -1,0 +1,357 @@
+{
+  "ok": false,
+  "createdAt": "2026-06-05T16:09:07.613Z",
+  "checklist": {
+    "items": [
+      17,
+      18,
+      19
+    ],
+    "satisfiedByThisEvidence": false
+  },
+  "operator": "Codex",
+  "device": "iPhone 15 Pro Simulator / iOS 18",
+  "renderer": "SwiftUI Canvas",
+  "reviewManifest": {
+    "ok": true,
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Animation/QwishAnimationReviewManifest.json",
+    "bundleIdentifier": "com.qwish.petparadise",
+    "renderer": "SwiftUI Canvas",
+    "requiresSpriteSheet": true,
+    "requiresZeroGif": true,
+    "requiredReviewFiles": [
+      "ios-animation-movement",
+      "ios-animation-capture",
+      "ios-animation-battle",
+      "ios-animation-gacha"
+    ],
+    "visualQualityAttestationFile": "ios-animation-visual-quality.json",
+    "requiredQualityChecks": [
+      "nativeRendererConfirmed",
+      "zeroGifRuntimeConfirmed",
+      "spriteSheetTextureAtlasConfirmed",
+      "movementFrameClarityConfirmed",
+      "captureTimingReadable",
+      "battleLayeringReadable",
+      "gachaRevealReadable",
+      "controlsRemainVisible",
+      "reviewFilesMatchNativeRun"
+    ],
+    "requiredDefectFlags": [
+      "blurOrOverscaledSprite",
+      "blackLineArtifacts",
+      "retainedGhosting",
+      "frameJitter",
+      "gifFallback",
+      "webPreviewArtifact"
+    ],
+    "renderQualityContract": {
+      "minFramePaddingPixels": 2,
+      "maxSpritePointSize": 112,
+      "maxSpriteScale": 1.12,
+      "sourceRectPixelSnapping": true,
+      "nearestNeighborInterpolation": true,
+      "textureBleedGuard": true,
+      "reducedMotionRequired": true
+    },
+    "renderQualityErrors": [],
+    "missingReviews": [],
+    "mismatchedReviews": [],
+    "missingRequiredFiles": [],
+    "missingQualityChecks": [],
+    "missingDefectFlags": []
+  },
+  "spriteSheet": true,
+  "noGifInBundle": true,
+  "reviewed": {
+    "movement": false,
+    "capture": false,
+    "battle": false,
+    "gacha": false
+  },
+  "reviewFiles": {
+    "movement": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-movement.mp4",
+    "capture": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-capture.mp4",
+    "battle": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-battle.mp4",
+    "gacha": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-gacha.mp4"
+  },
+  "reviewFileStates": {
+    "movement": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-movement.mp4",
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "extension": ".mp4",
+      "mediaType": "video",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "capture": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-capture.mp4",
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "extension": ".mp4",
+      "mediaType": "video",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "battle": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-battle.mp4",
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "extension": ".mp4",
+      "mediaType": "video",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    },
+    "gacha": {
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-gacha.mp4",
+      "exists": false,
+      "valid": false,
+      "bytes": 0,
+      "sha256": null,
+      "extension": ".mp4",
+      "mediaType": "video",
+      "width": 0,
+      "height": 0,
+      "dimensionsOk": false,
+      "error": null
+    }
+  },
+  "duplicateReviews": [],
+  "visualQuality": {
+    "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-05/ios-animation-visual-quality.json",
+    "present": true,
+    "ok": false,
+    "reviewer": "Codex",
+    "device": "iPhone 15 Pro Simulator / iOS 18",
+    "renderer": "SwiftUI Canvas",
+    "reviewedAt": null,
+    "reviewedFiles": {
+      "movement": "ios-animation-movement",
+      "capture": "ios-animation-capture",
+      "battle": "ios-animation-battle",
+      "gacha": "ios-animation-gacha"
+    },
+    "fileReviews": {
+      "movement": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed media>",
+        "operatorNote": ""
+      },
+      "capture": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed media>",
+        "operatorNote": ""
+      },
+      "battle": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed media>",
+        "operatorNote": ""
+      },
+      "gacha": {
+        "reviewed": false,
+        "sha256": "<sha256 of the reviewed media>",
+        "operatorNote": ""
+      }
+    },
+    "checks": {
+      "nativeRendererConfirmed": false,
+      "zeroGifRuntimeConfirmed": false,
+      "spriteSheetTextureAtlasConfirmed": false,
+      "movementFrameClarityConfirmed": false,
+      "captureTimingReadable": false,
+      "battleLayeringReadable": false,
+      "gachaRevealReadable": false,
+      "controlsRemainVisible": false,
+      "reviewFilesMatchNativeRun": false
+    },
+    "defects": {
+      "blurOrOverscaledSprite": null,
+      "blackLineArtifacts": null,
+      "retainedGhosting": null,
+      "frameJitter": null,
+      "gifFallback": null,
+      "webPreviewArtifact": null
+    },
+    "errors": [
+      "visual quality attestation ok must be true",
+      "visual quality reviewedAt must be an ISO timestamp",
+      "visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation",
+      "visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun",
+      "visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact"
+    ]
+  },
+  "reviewDir": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-review-2026-06-05",
+  "operatorChecklist": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/docs/prelaunch/ios-animation-operator-checklist-2026-06-05.md",
+  "smoke": {
+    "ok": true,
+    "skipped": false,
+    "stdoutTail": "QwishAnimationSmoke passed\n",
+    "stderrTail": "[0/1] Planning build\nBuilding for debugging...\n[0/3] Write swift-version--1AB21518FC5DEDBE.txt\nBuild of product 'QwishAnimationSmoke' complete! (0.67s)\n",
+    "error": null
+  },
+  "source": {
+    "files": {
+      "animation": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAnimation/QwishSpriteSheetAnimation.swift",
+      "smoke": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAnimationSmoke/main.swift",
+      "ui": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishUI/QwishNativeScreens.swift",
+      "reviewManifest": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Animation/QwishAnimationReviewManifest.json",
+      "nativeSheetsManifest": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAnimation/Resources/CreatureSheets/QwishNativeCreatureSheets.json"
+    },
+    "reviewManifest": {
+      "ok": true,
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Animation/QwishAnimationReviewManifest.json",
+      "bundleIdentifier": "com.qwish.petparadise",
+      "renderer": "SwiftUI Canvas",
+      "requiresSpriteSheet": true,
+      "requiresZeroGif": true,
+      "requiredReviewFiles": [
+        "ios-animation-movement",
+        "ios-animation-capture",
+        "ios-animation-battle",
+        "ios-animation-gacha"
+      ],
+      "visualQualityAttestationFile": "ios-animation-visual-quality.json",
+      "requiredQualityChecks": [
+        "nativeRendererConfirmed",
+        "zeroGifRuntimeConfirmed",
+        "spriteSheetTextureAtlasConfirmed",
+        "movementFrameClarityConfirmed",
+        "captureTimingReadable",
+        "battleLayeringReadable",
+        "gachaRevealReadable",
+        "controlsRemainVisible",
+        "reviewFilesMatchNativeRun"
+      ],
+      "requiredDefectFlags": [
+        "blurOrOverscaledSprite",
+        "blackLineArtifacts",
+        "retainedGhosting",
+        "frameJitter",
+        "gifFallback",
+        "webPreviewArtifact"
+      ],
+      "renderQualityContract": {
+        "minFramePaddingPixels": 2,
+        "maxSpritePointSize": 112,
+        "maxSpriteScale": 1.12,
+        "sourceRectPixelSnapping": true,
+        "nearestNeighborInterpolation": true,
+        "textureBleedGuard": true,
+        "reducedMotionRequired": true
+      },
+      "renderQualityErrors": [],
+      "missingReviews": [],
+      "mismatchedReviews": [],
+      "missingRequiredFiles": [],
+      "missingQualityChecks": [],
+      "missingDefectFlags": []
+    },
+    "nativeAssetQuality": {
+      "ok": true,
+      "file": "/Users/ng/pet-paradise/pet-paradise/pet-paradise/ios-native/Sources/QwishAnimation/Resources/CreatureSheets/QwishNativeCreatureSheets.json",
+      "format": "png-sprite-sheet",
+      "generatedFrom": "webp-sheet",
+      "requiresZeroGif": true,
+      "includedCreatureIds": [
+        1,
+        12,
+        25,
+        101
+      ],
+      "requiredCreatureIds": [
+        1,
+        12,
+        25,
+        101
+      ],
+      "missingCreatureIds": [],
+      "missingQuality": [],
+      "failedQuality": [],
+      "assetQuality": {
+        "1": {
+          "ok": true,
+          "pngWidth": 586,
+          "pngHeight": 194,
+          "expectedGridWidth": 586,
+          "expectedGridHeight": 194,
+          "paddingOpaquePixels": 0,
+          "unusedFrameOpaquePixels": 0,
+          "transparentPaddingConfirmed": true,
+          "unusedFramesTransparentConfirmed": true,
+          "textureBleedGuardConfirmed": true,
+          "errors": []
+        },
+        "12": {
+          "ok": true,
+          "pngWidth": 586,
+          "pngHeight": 292,
+          "expectedGridWidth": 586,
+          "expectedGridHeight": 292,
+          "paddingOpaquePixels": 0,
+          "unusedFrameOpaquePixels": 0,
+          "transparentPaddingConfirmed": true,
+          "unusedFramesTransparentConfirmed": true,
+          "textureBleedGuardConfirmed": true,
+          "errors": []
+        },
+        "25": {
+          "ok": true,
+          "pngWidth": 586,
+          "pngHeight": 292,
+          "expectedGridWidth": 586,
+          "expectedGridHeight": 292,
+          "paddingOpaquePixels": 0,
+          "unusedFrameOpaquePixels": 0,
+          "transparentPaddingConfirmed": true,
+          "unusedFramesTransparentConfirmed": true,
+          "textureBleedGuardConfirmed": true,
+          "errors": []
+        },
+        "101": {
+          "ok": true,
+          "pngWidth": 586,
+          "pngHeight": 292,
+          "expectedGridWidth": 586,
+          "expectedGridHeight": 292,
+          "paddingOpaquePixels": 0,
+          "unusedFrameOpaquePixels": 0,
+          "transparentPaddingConfirmed": true,
+          "unusedFramesTransparentConfirmed": true,
+          "textureBleedGuardConfirmed": true,
+          "errors": []
+        }
+      },
+      "errors": []
+    },
+    "hasManifest": true,
+    "hasAnimator": true,
+    "hasCanvas": true,
+    "hasTimeline": true,
+    "hasFrameRect": true,
+    "hasPadding": true,
+    "hasRenderContract": true,
+    "hasPixelSnapAndNearest": true,
+    "hasReducedMotion": true,
+    "hasReviewScenes": true,
+    "smokeSource": true,
+    "wiredInUi": true
+  },
+  "gifFiles": [],
+  "errors": [
+    "missing visual review files: movement, capture, battle, gacha",
+    "visual quality attestation failed: visual quality attestation ok must be true; visual quality reviewedAt must be an ISO timestamp; visual quality fileReviews invalid: movement fileReview.reviewed must be true; movement review file sha256 is unavailable for fileReview binding; movement fileReview.operatorNote must describe the native animation observation; capture fileReview.reviewed must be true; capture review file sha256 is unavailable for fileReview binding; capture fileReview.operatorNote must describe the native animation observation; battle fileReview.reviewed must be true; battle review file sha256 is unavailable for fileReview binding; battle fileReview.operatorNote must describe the native animation observation; gacha fileReview.reviewed must be true; gacha review file sha256 is unavailable for fileReview binding; gacha fileReview.operatorNote must describe the native animation observation; visual quality checks must be true: nativeRendererConfirmed, zeroGifRuntimeConfirmed, spriteSheetTextureAtlasConfirmed, movementFrameClarityConfirmed, captureTimingReadable, battleLayeringReadable, gachaRevealReadable, controlsRemainVisible, reviewFilesMatchNativeRun; visual quality defects must be false: blurOrOverscaledSprite, blackLineArtifacts, retainedGhosting, frameJitter, gifFallback, webPreviewArtifact"
+  ]
+}
