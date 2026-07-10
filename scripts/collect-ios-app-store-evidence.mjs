@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 import { constants as fsConstants } from 'node:fs';
 import { access, mkdir, open, readFile, stat, writeFile } from 'node:fs/promises';
-import { execFile } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readImageMetadata } from './image-metadata.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REQUIRED_SCREENSHOTS = [1, 2, 3, 4, 5];
@@ -589,31 +589,8 @@ function hasPlaceholder(text) {
   return /\[NG 待填|待填|qwish\.example\.com|xxICP备|admin 邮箱占位/.test(text);
 }
 
-function execFilePromise(command, args, options = {}) {
-  return new Promise((resolve, reject) => {
-    execFile(command, args, options, (error, stdout, stderr) => {
-      if (error) {
-        error.stdout = stdout;
-        error.stderr = stderr;
-        reject(error);
-      } else {
-        resolve({ stdout, stderr });
-      }
-    });
-  });
-}
-
 async function imageDimensions(file) {
-  try {
-    const { stdout } = await execFilePromise('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', '-g', 'hasAlpha', file]);
-    const width = Number(stdout.match(/pixelWidth:\s*([0-9.]+)/)?.[1] || 0);
-    const height = Number(stdout.match(/pixelHeight:\s*([0-9.]+)/)?.[1] || 0);
-    const alphaValue = stdout.match(/hasAlpha:\s*(yes|no)/i)?.[1]?.toLowerCase();
-    const hasAlpha = alphaValue === 'yes' ? true : (alphaValue === 'no' ? false : null);
-    return { width, height, hasAlpha, ok: width > 0 && height > 0 };
-  } catch {
-    return { width: 0, height: 0, hasAlpha: null, ok: false };
-  }
+  return readImageMetadata(file);
 }
 
 async function readFileHeader(file, byteLength = 16) {

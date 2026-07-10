@@ -15227,3 +15227,30 @@ artifact pack 行为：
 - 提供最终公开 HTTPS backend/domain，并决定是否首发中国大陆；大陆首发的备案/审批不能由代码仓库代替。
 
 GitHub 推送补充：已创建基于 `origin/main` 的本地干净快照分支 `codex/ios-release-ready`，用于绕开历史提交中的 110.8 MB `package.zip`。代理推送会挂起，直连带宽约 30-60 KiB/s，预计需数小时，因此本轮不把未成功的远程推送写成完成项；最终封版提交后需要重新更新该快照分支。
+
+## 2026-07-10 当前对话续记：发布候选已上云并修复 Linux CI
+
+用户再次强调既有 Web 端早已完成，本轮不得把 Web 可运行当作新增成果；工作范围继续集中在原生 iOS 上架、发布候选远程交付和可独立复核的 CI。
+
+本轮完成：
+
+- 已把干净发布快照分支 `codex/ios-release-ready` 成功推送到 GitHub，并创建 Draft PR：`https://github.com/Im-Midi/Qwish/pull/1`。
+- 远程快照 commit 为 `70e50356af8fce5fd99580550b81871c4518edc7`，tree 与本地封版提交 `e3f9e0a4d39cf849e5983bd8d58da46696098468` 完全一致；它以 `origin/main` 为父提交，规避旧历史中的超大 `package.zip`，没有删减发布源码或资产。
+- 首次 Ubuntu CI 暴露 23 个跨平台失败：多个证据脚本依赖 macOS 专属 `sips` 读取 PNG/JPEG/SVG 尺寸与透明通道，Edge 诊断测试还依赖 `/usr/libexec/PlistBuddy`。
+- 新增纯 Node 图片元数据解析模块，严格解析 PNG IHDR/alpha、JPEG SOF 与 SVG `width`/`height`/`viewBox`；浏览器矩阵、Xcode、native UI、StoreKit、原生动画和 App Store 证据脚本已统一改用该模块。
+- 两个生成式 iOS review-pack helper 改为自包含的纯 Node PNG/JPEG 尺寸解析，不再把 `sips` 写入交付给操作者的脚本。
+- Edge 版本诊断保留 macOS `PlistBuddy` 首选路径，并在其他系统回退解析 XML plist；不会因 Ubuntu 缺少 Apple 工具而误判测试夹具。
+- 删除测试中未使用的 `sips` iPad 缩放 helper，正式 App Store 截图规则仍严格要求 1290x2796 iPhone PNG、2064x2752 iPad PNG、唯一 SHA 和同一原生 build 绑定，没有放宽门禁。
+
+本轮本地复核：
+
+- 受影响的 47 个证据/诊断测试：47/47 通过。
+- 全量 `npm test`：456/456 通过，0 fail、0 skip。
+- `npm run check`：438 creatures、438 PNG、438 WebP sheets、438 manifest entries、runtime GIF 0。
+- `npm run build`：Vite 8 production build 通过。
+- CI 对应的三个 `node --check` 全部通过。
+- `npm audit --omit=dev --audit-level=high`：0 vulnerabilities。
+- Swift Package app target 编译成功；该包没有 Tests target，因此 `swift test` 只报告 `no tests found`，项目正式使用的 `swift run QwishAppSmoke` 已通过。
+- `ios:gate` 继续为真实 `NO-GO 11/15`，4 个 blocker 未发生伪通过：`ios-native-ui`、`ios-storekit`、`ios-native-animation`、`ios-app-store-assets`。
+
+远程 CI 修复将在本次提交推送后由 GitHub Actions 的 Ubuntu runner 独立复核。通过后仍不能跳过完整 Xcode、真实 iPhone/iPad 截图和录屏、StoreKit sandbox/TestFlight、最终公网 HTTPS backend、签名团队及 App Store Connect 提审操作。

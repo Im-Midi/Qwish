@@ -5,6 +5,7 @@ import { execFile } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readImageMetadata } from './image-metadata.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PRELAUNCH_DIR = path.join(ROOT, 'docs/prelaunch');
@@ -287,15 +288,7 @@ async function probeSimulators(args) {
 }
 
 async function imageDimensions(file) {
-  try {
-    const result = await execFileProbe('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', file], { timeout: 10000 });
-    if (!result.ok) return { width: 0, height: 0, ok: false };
-    const width = Number(result.stdout.match(/pixelWidth:\s*([0-9.]+)/)?.[1] || 0);
-    const height = Number(result.stdout.match(/pixelHeight:\s*([0-9.]+)/)?.[1] || 0);
-    return { width, height, ok: width > 0 && height > 0 };
-  } catch {
-    return { width: 0, height: 0, ok: false };
-  }
+  return readImageMetadata(file);
 }
 
 async function readFileHeader(file, byteLength = 16) {

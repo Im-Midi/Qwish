@@ -305,7 +305,13 @@ async function plistVersion(appPath) {
   const plist = path.join(appPath, 'Contents/Info.plist');
   if (!(await pathExists(plist))) return null;
   const result = await execFilePromise('/usr/libexec/PlistBuddy', ['-c', 'Print:CFBundleShortVersionString', plist], { timeout: 10000 });
-  return result.ok ? result.stdout.trim() || null : null;
+  if (result.ok && result.stdout.trim()) return result.stdout.trim();
+  try {
+    const xml = await readFile(plist, 'utf8');
+    return xml.match(/<key>\s*CFBundleShortVersionString\s*<\/key>\s*<string>\s*([^<]+?)\s*<\/string>/i)?.[1]?.trim() || null;
+  } catch {
+    return null;
+  }
 }
 
 function rel(file) {

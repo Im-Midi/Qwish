@@ -585,7 +585,6 @@ function renderVisualQualityBindingHelper(args) {
   const helperCaptureSource = JSON.stringify(args.device ? `Xcode native capture on ${args.device}` : '<Xcode simulator | Xcode device | TestFlight device>');
   return `#!/usr/bin/env node
 import { access, open, readFile, stat, writeFile } from 'node:fs/promises';
-import { execFile } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -614,20 +613,6 @@ function sha256(buffer) {
 
 function rel(file) {
   return path.relative(ROOT, file).split(path.sep).join('/');
-}
-
-function execFilePromise(command, args, options = {}) {
-  return new Promise((resolve, reject) => {
-    execFile(command, args, options, (error, stdout, stderr) => {
-      if (error) {
-        error.stdout = stdout;
-        error.stderr = stderr;
-        reject(error);
-      } else {
-        resolve({ stdout, stderr });
-      }
-    });
-  });
 }
 
 function usableString(value) {
@@ -678,10 +663,31 @@ async function readReviewHeader(file) {
 
 async function imageDimensions(file) {
   try {
-    const { stdout } = await execFilePromise('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', file], { timeout: 10000 });
-    const width = Number(stdout.match(/pixelWidth:\\s*([0-9.]+)/)?.[1] || 0);
-    const height = Number(stdout.match(/pixelHeight:\\s*([0-9.]+)/)?.[1] || 0);
-    return { width, height };
+    const buffer = await readFile(file);
+    const isPng = buffer.length >= 24
+      && buffer.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))
+      && buffer.readUInt32BE(8) === 13
+      && buffer.subarray(12, 16).toString('ascii') === 'IHDR';
+    if (isPng) return { width: buffer.readUInt32BE(16), height: buffer.readUInt32BE(20) };
+
+    if (buffer.length >= 4 && buffer[0] === 0xff && buffer[1] === 0xd8) {
+      const startOfFrame = new Set([0xc0, 0xc1, 0xc2, 0xc3, 0xc5, 0xc6, 0xc7, 0xc9, 0xca, 0xcb, 0xcd, 0xce, 0xcf]);
+      let offset = 2;
+      while (offset + 3 < buffer.length) {
+        while (offset < buffer.length && buffer[offset] === 0xff) offset += 1;
+        const marker = buffer[offset];
+        offset += 1;
+        if (marker === 0xd8 || marker === 0x01) continue;
+        if (marker === 0xd9 || marker === 0xda || offset + 2 > buffer.length) break;
+        const segmentLength = buffer.readUInt16BE(offset);
+        if (segmentLength < 2 || offset + segmentLength > buffer.length) break;
+        if (startOfFrame.has(marker) && segmentLength >= 7) {
+          return { width: buffer.readUInt16BE(offset + 5), height: buffer.readUInt16BE(offset + 3) };
+        }
+        offset += segmentLength;
+      }
+    }
+    return { width: 0, height: 0 };
   } catch {
     return { width: 0, height: 0 };
   }

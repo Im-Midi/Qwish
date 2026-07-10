@@ -303,7 +303,6 @@ function renderBindReadinessHelper(args) {
   return `#!/usr/bin/env node
 import { createHash } from 'node:crypto';
 import { open, readFile, stat, writeFile } from 'node:fs/promises';
-import { execFile } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -319,20 +318,6 @@ const SCREENSHOT_SPECS = {
 async function sha256(file) {
   const buffer = await readFile(file);
   return createHash('sha256').update(buffer).digest('hex');
-}
-
-function execFilePromise(command, args, options = {}) {
-  return new Promise((resolve, reject) => {
-    execFile(command, args, options, (error, stdout, stderr) => {
-      if (error) {
-        error.stdout = stdout;
-        error.stderr = stderr;
-        reject(error);
-      } else {
-        resolve({ stdout, stderr });
-      }
-    });
-  });
 }
 
 async function readFileHeader(file) {
@@ -353,9 +338,13 @@ function hasPngSignature(header) {
 
 async function imageDimensions(file) {
   try {
-    const { stdout } = await execFilePromise('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', file], { timeout: 10000 });
-    const width = Number(stdout.match(/pixelWidth:\\s*([0-9.]+)/)?.[1] || 0);
-    const height = Number(stdout.match(/pixelHeight:\\s*([0-9.]+)/)?.[1] || 0);
+    const buffer = await readFile(file);
+    const validHeader = buffer.length >= 24
+      && buffer.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))
+      && buffer.readUInt32BE(8) === 13
+      && buffer.subarray(12, 16).toString('ascii') === 'IHDR';
+    const width = validHeader ? buffer.readUInt32BE(16) : 0;
+    const height = validHeader ? buffer.readUInt32BE(20) : 0;
     return { width, height };
   } catch {
     return { width: 0, height: 0 };

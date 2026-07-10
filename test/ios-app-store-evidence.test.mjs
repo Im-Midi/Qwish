@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { execFile, spawn } from 'node:child_process';
+import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -31,24 +31,6 @@ const requiredPrivacyManifestDataTypes = [
 
 function sha256(buffer) {
   return createHash('sha256').update(buffer).digest('hex');
-}
-
-function execFilePromise(command, args) {
-  return new Promise((resolve, reject) => {
-    execFile(command, args, (error, stdout, stderr) => {
-      if (error) {
-        error.stdout = stdout;
-        error.stderr = stderr;
-        reject(error);
-      } else {
-        resolve({ stdout, stderr });
-      }
-    });
-  });
-}
-
-async function writeIpadScreenshotFixture(sourceFile, outputFile) {
-  await execFilePromise('sips', ['-z', '2752', '2064', sourceFile, '--out', outputFile]);
 }
 
 async function writeValidSubmissionReadiness(file, {

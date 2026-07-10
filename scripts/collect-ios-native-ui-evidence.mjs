@@ -5,6 +5,7 @@ import { access, mkdir, open, readFile, readdir, stat, writeFile } from 'node:fs
 import { execFile } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readImageMetadata } from './image-metadata.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const IOS_ROOT = path.join(ROOT, 'ios-native');
@@ -611,14 +612,7 @@ function execFilePromise(command, args, options = {}) {
 }
 
 async function imageDimensions(file) {
-  try {
-    const { stdout } = await execFilePromise('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', file]);
-    const width = Number(stdout.match(/pixelWidth:\s*([0-9.]+)/)?.[1] || 0);
-    const height = Number(stdout.match(/pixelHeight:\s*([0-9.]+)/)?.[1] || 0);
-    return { width, height, ok: width > 0 && height > 0 };
-  } catch {
-    return { width: 0, height: 0, ok: false };
-  }
+  return readImageMetadata(file);
 }
 
 async function readFileHeader(file, byteLength = 16) {
