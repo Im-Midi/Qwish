@@ -29,6 +29,7 @@ const IOS_ANIMATION_REVIEWS = [
   'ios-animation-battle',
   'ios-animation-gacha',
 ];
+const REPO_PATH_DIRECTORIES = ['docs', 'ios-native', 'public', 'server', 'scripts', 'test'];
 
 const NEXT_COMMANDS = {
   web: {
@@ -851,8 +852,30 @@ async function supportingEvidenceFor(gateId) {
   return items;
 }
 
+export function repoRelativePath(file) {
+  if (!file) return null;
+  const source = String(file);
+  const normalized = source.replaceAll('\\', '/');
+  if (!path.isAbsolute(source) && !/^[A-Za-z]:[\\/]/.test(source)) {
+    return normalized.replace(/^\.\//, '');
+  }
+
+  const normalizedRoot = ROOT.replaceAll('\\', '/');
+  if (normalized === normalizedRoot) return '.';
+  if (normalized.startsWith(`${normalizedRoot}/`)) {
+    return normalized.slice(normalizedRoot.length + 1);
+  }
+
+  for (const directory of REPO_PATH_DIRECTORIES) {
+    const marker = `/${directory}/`;
+    const index = normalized.lastIndexOf(marker);
+    if (index >= 0) return normalized.slice(index + 1);
+  }
+  return path.relative(ROOT, source).split(path.sep).join('/');
+}
+
 function rel(file) {
-  return file ? path.relative(ROOT, file) : null;
+  return repoRelativePath(file);
 }
 
 function nativeDeliveryAuditSummary(gate) {

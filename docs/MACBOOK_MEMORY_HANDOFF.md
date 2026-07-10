@@ -15240,6 +15240,7 @@ GitHub 推送补充：已创建基于 `origin/main` 的本地干净快照分支 
 - 新增纯 Node 图片元数据解析模块，严格解析 PNG IHDR/alpha、JPEG SOF 与 SVG `width`/`height`/`viewBox`；浏览器矩阵、Xcode、native UI、StoreKit、原生动画和 App Store 证据脚本已统一改用该模块。
 - 两个生成式 iOS review-pack helper 改为自包含的纯 Node PNG/JPEG 尺寸解析，不再把 `sips` 写入交付给操作者的脚本。
 - Edge 版本诊断保留 macOS `PlistBuddy` 首选路径，并在其他系统回退解析 XML plist；不会因 Ubuntu 缺少 Apple 工具而误判测试夹具。
+- Launch unblock queue 会把历史证据中由其他 Mac/Linux workspace 写入的绝对仓库路径归一为 `docs/...`、`ios-native/...` 等可移植路径，避免同一份已跟踪证据在异机报告中变成 `../../Users/...`。
 - 删除测试中未使用的 `sips` iPad 缩放 helper，正式 App Store 截图规则仍严格要求 1290x2796 iPhone PNG、2064x2752 iPad PNG、唯一 SHA 和同一原生 build 绑定，没有放宽门禁。
 
 本轮本地复核：

@@ -4,6 +4,7 @@ import { spawn } from 'node:child_process';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import { repoRelativePath } from '../scripts/prepare-launch-unblock-queue.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 
@@ -21,6 +22,10 @@ async function runQueue(args) {
 }
 
 test('launch unblock queue combines Web and iOS blockers with next commands', async () => {
+  assert.equal(
+    repoRelativePath('/another-runner/work/Qwish/docs/E2E_ARTIFACT_MANIFEST.json'),
+    'docs/E2E_ARTIFACT_MANIFEST.json',
+  );
   const pkg = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'));
   const runbook = await readFile(path.join(root, 'docs/OPERATIONS_RUNBOOK.md'), 'utf8');
   const releaseNotes = await readFile(path.join(root, 'docs/RELEASE_NOTES_v1.0.md'), 'utf8');
